@@ -33,6 +33,7 @@ Check this before writing new posts. Do not repeat a topic key unless there is g
 | 27 | 2026-11-19 | 2026-11-27 09:00 | Video (29s, vertical) + caption | In tutorials, AI works first time. In production, it fails quietly. | Students: production lessons tutorials skip | Career & lessons | Scheduled in Buffer |
 | 28 | 2026-11-19 | 2026-11-28 11:42 | Video (31s, vertical) + caption | Most AI portfolios look the same. Here's how to stand out. | Students: AI portfolio projects that get remembered | Career & lessons | Scheduled in Buffer |
 | 29 | 2026-11-19 | 2026-11-29 10:22 | Video (32s, vertical) + caption | Your LLM demo is 1 box. Production is 7. | Students: architecture of a production LLM app | Design & architecture | Scheduled in Buffer |
+| 30 | 2026-11-23 | 2026-11-23 20:09 (posted now) | Text + photo | 310,000 people. One road. And somehow it felt effortless. | Dubai Run 2026: leadership by design at scale | Engineering Leadership | Posted via Buffer |
 
 ## Ideas backlog (researched, not yet used; re-verify before use)
 
