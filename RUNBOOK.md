@@ -31,6 +31,9 @@ Python needs `playwright` (preinstalled with Chromium), `numpy`, `pypdf`, `openp
 2. **Read the log.** Open `logs/linkedin-content-log.md`. Never repeat a topic, company angle or hook from the last 30 days. A genuinely new development on an old story is fine if the angle is new.
 3. **Research today's story.**
    - Use web search ("extended" mode) for AI news from the **last 24 hours**: model launches, big company moves, funding/deals, studies with real numbers, failures and incidents, regulation, UAE/GCC AI news.
+   - **Always also scan UAE/GCC AI news from the last 24 hours**, every day: WAM, The National, Gulf News, Khaleej Times, Gulf Business, Arabian Business, Middle East AI News, and announcements from the UAE AI Office, G42, Core42, MBZUAI, TII (Falcon), AI71, Presight, Hub71, Dubai Future Foundation, ADNOC, AD Ports, DP World and UAE government entities.
+   - **Pick a UAE story when it's as strong as the best global one.** Otherwise post the global story and add a genuine UAE angle where one exists (what it means for UAE companies, talent or the national AI strategy). Never force a UAE link that isn't real.
+   - Aim for at least 2 UAE-focused posts a week. Check the log to keep the balance.
    - Pick the one story most likely to go viral with senior tech leaders, engineers and students, and that fits the Jagged Intelligence lens (where AI is brilliant vs where it stumbles).
    - Confirm every fact and number from a primary source (company blog, filing, paper) or two reputable outlets. Quote people only with their exact words.
    - Avoid partisan politics and private-life details. No photos of real people, no company logos.
