@@ -20,7 +20,7 @@ Python needs `playwright` (preinstalled with Chromium), `numpy`, `pypdf`, `openp
 - **Person:** Vevek Pandian, AI Engineering Leader, UAE.
 - **Brand:** "Jagged Intelligence": where AI is brilliant and where it quietly stumbles.
 - **Buffer:** organisation "My Organization" `5b505238cd0a06925135162d`, LinkedIn channel `6aff2c55ece6dfde5f21aa24`, timezone Asia/Dubai (+04:00).
-- **Posting slots (UAE time), 7 days a week:** Mon 08:45, Tue 15:30, Wed 16:00, Thu 16:30, Fri 09:00, Sat 11:42, Sun 10:22. Always re-read the live slots with Buffer `get_channel` in case they changed.
+- **Posting time:** one post a day, published around 08:45–09:15 UAE time (best LinkedIn window for UAE + India mornings). Buffer queue slots are not used.
 - **Holidays:** post every day, including UAE National Day and other public holidays. Don't skip any day.
 - **Public media hosting:** this repo. Use the commit-SHA raw URL `https://raw.githubusercontent.com/vevek-pandian/vevek-linkedin/<SHA>/<path>`, not `/main/`, because `/main/` can lag. Check each URL returns 200 before giving it to Buffer.
 - **Git:** commit with `git -c user.name="Vevek Pandian" -c user.email="vevek-pandian@users.noreply.github.com" commit ...`, then push with `git -c push.negotiate=true push origin main`.
