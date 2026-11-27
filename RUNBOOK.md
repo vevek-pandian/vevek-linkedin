@@ -1,6 +1,6 @@
 # Jagged Intelligence content run: RUNBOOK
 
-This is the runbook for the scheduled task "Jagged Intelligence 9-day content run". It runs every 9 days. Each run researches the hottest AI news of the last 9 days, makes the next batch of LinkedIn content, queues it in Buffer, and updates the content log.
+This is the runbook for the scheduled task "Jagged Intelligence daily AI post". It runs **every day at 08:32 UAE time**. Each run finds the single most viral AI story of the last 24 hours, makes one LinkedIn post with a visual, **publishes it immediately** through Buffer (shareNow), and updates the content log. Nothing is queued in advance.
 
 Everything a fresh session needs is in this repo:
 
@@ -22,57 +22,28 @@ Python needs `playwright` (preinstalled with Chromium), `numpy`, `pypdf`, `openp
 - **Buffer:** organisation "My Organization" `5b505238cd0a06925135162d`, LinkedIn channel `6aff2c55ece6dfde5f21aa24`, timezone Asia/Dubai (+04:00).
 - **Posting slots (UAE time), 7 days a week:** Mon 08:45, Tue 15:30, Wed 16:00, Thu 16:30, Fri 09:00, Sat 11:42, Sun 10:22. Always re-read the live slots with Buffer `get_channel` in case they changed.
 - **Holidays:** post every day, including UAE National Day and other public holidays. Don't skip any day.
-- **Free plan limit:** Buffer's free plan holds at most 10 scheduled posts at once. Count the scheduled posts first and never go over 10.
 - **Public media hosting:** this repo. Use the commit-SHA raw URL `https://raw.githubusercontent.com/vevek-pandian/vevek-linkedin/<SHA>/<path>`, not `/main/`, because `/main/` can lag. Check each URL returns 200 before giving it to Buffer.
 - **Git:** commit with `git -c user.name="Vevek Pandian" -c user.email="vevek-pandian@users.noreply.github.com" commit ...`, then push with `git -c push.negotiate=true push origin main`.
 
-## Steps for each run
+## Steps for each run (daily)
 
 1. **Get the repo.** Attach `vevek-pandian/vevek-linkedin` with push access (add_repo, access "push"), then clone it.
-2. **Read the log.** Open `logs/linkedin-content-log.md` and read every past title and topic key. Never repeat a topic, company angle or hook.
-3. **Find the window.**
-   - Use Buffer `list_posts` (status scheduled, sorted by dueAt) to find the latest scheduled post.
-   - The window is the 9 days starting the day after that post. If nothing is scheduled, the window starts tomorrow.
-   - Fill every slot in the window (one post per day). That is usually 9 posts, capped so the total in Buffer stays at 10 or fewer. Runs are timed for the last day of the current queue, so normally 0–1 posts are still waiting.
-4. **Research.**
-   - Use web search to find the hottest AI news of the **last 9 days**. Look at model launches, big company moves, studies and surveys with real numbers, failures and incidents, regulation, and UAE/GCC AI news.
-   - Confirm every fact and number from a primary or reputable source.
-   - Quote people only with their exact words.
-   - No photos of real people and no company logos.
-5. **Plan the mix** across the window:
-   - About half are **text + image card** posts.
-   - One or two **carousels** (6 slides, PDF), on Wednesday if possible.
-   - Two **short videos** (25–35 s, vertical), one of them on Friday if possible.
-   - Weekend slots (Sat/Sun) suit lighter pieces: student lessons, a key-line card or a weekly recap.
-   - At least one piece in each run is for **students / early-career**: lessons from AI engineering leadership on tools, best practices, design and architecture.
-   - Alternate dark and light visuals.
-6. **Write the posts** in the house style:
-   - **Hook:** two short lines. A plain statement, then the punchline (for example, "AI tools change every few months. / The stack doesn't.").
-   - **Body:** short paragraphs, framed through jagged intelligence, with 3–5 **✅ green-tick** points, a one-line key line, and practical steps.
-   - **Close:** a specific question, never "Thoughts?".
-   - **Length:** about 900–1,800 characters.
-   - **Hashtags:** 5 at the end, CamelCase, starting with **#JaggedIntelligence**.
-   - **Never include** an AI-disclosure line, the employer name (Greenfield) or past employers.
-   - **Location:** always "UAE", never "Abu Dhabi".
-   - **Call to action** on visuals: **"Follow Vevek Pandian"**.
-7. **Make the visuals.**
-   - Cards go in `images/NN-topic.png` (keep numbering from the highest existing number).
-   - Carousels go in `carousels/Carousel_N_Topic.pdf`. Also save slide 1 as a PNG for the Buffer thumbnail.
-   - Videos go in `videos/NN-topic.mp4`. Give each video its own original soundtrack: a different key, instrument voice (piano, rhodes, marimba or bell) and tempo from recent videos. Keep it pleasant and calm.
-   - Look at every image and at least the video stills before using them. Fix any text overflow or bad line breaks.
-8. **Push** to GitHub and check every raw SHA URL returns 200.
-9. **Queue in Buffer** with `create_post`: `mode: customScheduled`, `dueAt` in +04:00, `schedulingType: automatic`.
-   - Image posts: `{image:{url, metadata:{altText}}}`.
-   - Videos: `{video:{url, metadata:{title}}}`.
-   - Carousels: `{document:{url, title, thumbnailUrl}}`.
-10. **Update the log.** Add one row per item:
-    `[created, "YYYY-MM-DD HH:MM", format, hook, topic key, companies, pillar, key facts + source, "Scheduled in Buffer", "Buffer + <repo path>"]`
-    - Rebuild with `build_log.py`, commit `logs/` and push.
-    - If the Projects tool is available, write `logs/linkedin-content-log.md` to project doc `claude/linkedin-content-log.md` (project_write with local_path).
-    - Send the xlsx to the user with SendUserFile.
-11. **Keep the schedule going.**
-    - Use list_triggers to check for upcoming runs of "Jagged Intelligence 9-day content run".
-    - If fewer than 2 future runs exist, create the next one-shot runs at 11:23 Asia/Dubai, 9 days apart after the latest one. Use the same prompt.
-12. **Report** with SendUserMessage: what was queued (date, format, hook), sources, the next run date, and anything that needs Vevek (for example, Buffer full).
+2. **Read the log.** Open `logs/linkedin-content-log.md`. Never repeat a topic, company angle or hook from the last 30 days. A genuinely new development on an old story is fine if the angle is new.
+3. **Research today's story.**
+   - Use web search ("extended" mode) for AI news from the **last 24 hours**: model launches, big company moves, funding/deals, studies with real numbers, failures and incidents, regulation, UAE/GCC AI news.
+   - Pick the one story most likely to go viral with senior tech leaders, engineers and students, and that fits the Jagged Intelligence lens (where AI is brilliant vs where it stumbles).
+   - Confirm every fact and number from a primary source (company blog, filing, paper) or two reputable outlets. Quote people only with their exact words.
+   - Avoid partisan politics and private-life details. No photos of real people, no company logos.
+4. **Pick the format for the day.**
+   - Default: **text + image card** (1080×1350, `toolkit/cards/`).
+   - **Wednesday:** a 6-slide **carousel** PDF if the story has enough depth (`toolkit/carousel/`).
+   - **Friday:** a 25–35 s vertical **video** (`templates/video/`) with its own original calm soundtrack (new key, voice and tempo).
+   - **Weekends:** lighter takes are fine, or a student-focused lesson tied to the day's news.
+5. **Write the post** in the house style: 2-line hook (statement, then punchline), short paragraphs with the jagged-intelligence framing, 3–5 ✅ points, a one-line key line, practical steps, a specific closing question, ~900–1,800 characters, 5 CamelCase hashtags starting with **#JaggedIntelligence**. No AI-disclosure line, no employer (Greenfield) or past employers, "UAE" never "Abu Dhabi", visual call to action "Follow Vevek Pandian".
+6. **Make the visual** per `toolkit/DESIGN_LANGUAGE.md` (blue theme, alternate dark/light). Look at it before using it; fix any overflow.
+7. **Push** media to GitHub and check the commit-SHA raw URL returns 200.
+8. **Publish now in Buffer** with `create_post`: `mode: shareNow`, `schedulingType: automatic`, channel `6aff2c55ece6dfde5f21aa24`. Image `{image:{url, metadata:{altText}}}`, video `{video:{url, metadata:{title}}}`, carousel `{document:{url, title, thumbnailUrl}}`. Then `get_post` to confirm status "sent" and capture the LinkedIn link.
+9. **Update the log**: one row `[today, "YYYY-MM-DD HH:MM (posted now)", format, hook, topic key, companies, pillar, key facts + sources, "Posted via Buffer", "Buffer + <repo path>"]` via `toolkit/log/add_row.py`, rebuild with `build_log.py`, commit and push. If the Projects tool is available, write `logs/linkedin-content-log.md` to project doc `claude/linkedin-content-log.md`.
+10. **Report** with SendUserMessage: the hook, format, LinkedIn link, and sources.
 
-If something blocks the run (Buffer or GitHub unreachable, the queue already full), don't guess. Do the research and drafts, save them under `drafts/<date>/` in the repo, push, and report what's waiting.
+If something blocks the run (no strong story, Buffer or GitHub unreachable, publish error), don't guess and don't post something weak: save the draft under `drafts/<date>/` in the repo, push, and report what's waiting.
