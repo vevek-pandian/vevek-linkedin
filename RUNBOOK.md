@@ -25,6 +25,19 @@ Python needs `playwright` (preinstalled with Chromium), `numpy`, `pypdf`, `openp
 - **Public media hosting:** this repo. Use the commit-SHA raw URL `https://raw.githubusercontent.com/vevek-pandian/vevek-linkedin/<SHA>/<path>`, not `/main/`, because `/main/` can lag. Check each URL returns 200 before giving it to Buffer.
 - **Git:** commit with `git -c user.name="Vevek Pandian" -c user.email="vevek-pandian@users.noreply.github.com" commit ...`, then push with `git -c push.negotiate=true push origin main`.
 
+## Two runs a day
+
+| Run | Starts (UAE) | Posts around | Audience |
+|---|---|---|---|
+| **Morning** ("Jagged Intelligence daily AI post") | 08:32 | ~09:00 UAE | UAE, GCC, India, Europe |
+| **Evening / US** ("Jagged Intelligence US evening post") | 21:07 | ~21:30 UAE = ~12:30pm ET / ~9:30am PT | United States and Canada |
+
+The evening run follows the same steps below, with these differences:
+- Research news from the **last 12–24 hours**, favouring what US tech leaders and engineers are talking about (US companies, US research, US policy and markets, Silicon Valley moves).
+- **Never repeat the story or angle of that day's morning post** (check the log for today's rows first). If the best story is the same, find a different angle or the next best story.
+- UAE stories are not required in the evening run. Skip the "#UAE" tag unless the story is about the UAE.
+- Two posts a day is the maximum. If a manual post already went out within the previous 3 hours, still post, but say so in the report.
+
 ## Steps for each run (daily)
 
 1. **Get the repo.** Attach `vevek-pandian/vevek-linkedin` with push access (add_repo, access "push"), then clone it.
