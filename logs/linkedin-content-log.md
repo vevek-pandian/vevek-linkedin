@@ -37,6 +37,7 @@ Check this before writing new posts. Do not repeat a topic key unless there is g
 | 31 | 2026-11-23 | 2026-11-23 22:00 | Text + image | 11 days ago, Nvidia's CEO resigned. Today, the board brought him back. | Nvidia CEO reinstated: guardrails that came back with him | Engineering Leadership | Scheduled in Buffer |
 | 32 | 2026-11-26 | 2026-11-26 22:19 (posted now) | Text + image | AI can write a thank-you note in seconds. It still can't mean it. | Thanksgiving 2026: gratitude to people, not tools | Career & lessons | Posted via Buffer |
 | 33 | 2026-11-28 | 2026-11-28 08:35 (posted now) | Text + image | 80,000 government employees. One new skill: working alongside AI agents. | UAE National Agentic AI Project: 9 partners, 80,000 federal staff trained | AI in UAE | Posted via Buffer |
+| 34 | 2026-11-28 | 2026-11-28 19:27 (posted now) | Text + image | 60,000 people were offered a way out. Their CEO calls it agency. | Microsoft 60k AI-reorg buyout: agency or ultimatum (debate) | Engineering Leadership | Posted via Buffer |
 
 ## Ideas backlog (researched, not yet used; re-verify before use)
 
