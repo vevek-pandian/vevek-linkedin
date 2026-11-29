@@ -40,6 +40,7 @@ Check this before writing new posts. Do not repeat a topic key unless there is g
 | 34 | 2026-11-28 | 2026-11-28 19:27 (posted now) | Text + image | 60,000 people were offered a way out. Their CEO calls it agency. | Microsoft 60k AI-reorg buyout: agency or ultimatum (debate) | Engineering Leadership | Posted via Buffer |
 | 35 | 2026-11-28 | 2026-11-29 00:00 | Text + image | AI just made our software more secure. It may also be making it less stable. | AI patch flood vs outages (debate) | Jagged Intelligence | Scheduled in Buffer |
 | 36 | 2026-11-29 | 2026-11-29 08:41 (posted now) | Text + image | AI can pass exams most experts would fail. Ask it the same easy question 16 times, and it slips. | DeepMind Humanity's First Exam: capability vs consistency on everyday tasks | Jagged Intelligence | Posted via Buffer |
+| 37 | 2026-11-29 | 2026-11-29 21:12 (posted now) | Text + image | Machines have checked a proof of the Riemann Hypothesis. All 17 million lines. Humans are still working out why it is true. | Claude-assisted Riemann proof: verified vs understood (AI-written code lesson) | Jagged Intelligence | Posted via Buffer |
 
 ## Ideas backlog (researched, not yet used; re-verify before use)
 
