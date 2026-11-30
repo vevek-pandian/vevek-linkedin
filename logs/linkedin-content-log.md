@@ -42,6 +42,7 @@ Check this before writing new posts. Do not repeat a topic key unless there is g
 | 36 | 2026-11-29 | 2026-11-29 08:41 (posted now) | Text + image | AI can pass exams most experts would fail. Ask it the same easy question 16 times, and it slips. | DeepMind Humanity's First Exam: capability vs consistency on everyday tasks | Jagged Intelligence | Posted via Buffer |
 | 37 | 2026-11-29 | 2026-11-29 21:12 (posted now) | Text + image | Machines have checked a proof of the Riemann Hypothesis. All 17 million lines. Humans are still working out why it is true. | Claude-assisted Riemann proof: verified vs understood (AI-written code lesson) | Jagged Intelligence | Posted via Buffer |
 | 38 | 2026-11-30 | 2026-11-30 08:35 (posted now) | Text + image | The internet decided AI had broken encryption. The cryptographers asked for proof. | AI crypto-break rumours: 21 cryptographers form Cryptography Incident Review Group (evidence vs hype, crypto-agility) | Jagged Intelligence | Posted via Buffer |
+| 39 | 2026-11-30 | 2026-11-30 21:11 (posted now) | Text + image | Amazon just launched its own Docs, Sheets and Slides. The AI writing is the least interesting part. | AWS Quick Docs/Sheets/Slides: context and decision memory, not drafting, is the jagged edge of AI at work | Jagged Intelligence | Posted via Buffer |
 
 ## Ideas backlog (researched, not yet used; re-verify before use)
 
