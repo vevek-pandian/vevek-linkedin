@@ -32,6 +32,10 @@ Build article.html with Python `markdown` (see the 2026-12-agent-rules folder fo
 - **Distribution:** articles reach far fewer people in the feed than posts (around 5x less, per 2026 vendor data), so (a) publish it as a **newsletter edition** where possible, because subscribers get a notification and an email, and (b) let the next few daily posts tease one idea from it, without links.
 - **Accuracy:** every fact verified from a primary source or two reputable outlets; exact quotes only.
 
+## Notification
+
+Always send a PushNotification when the article package is delivered ("This week's LinkedIn article is ready to publish: <title>"), in addition to the SendUserMessage.
+
 ## Cadence
 
 One article a week, prepared by the Sunday article run and delivered for Vevek to publish.

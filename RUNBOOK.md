@@ -43,6 +43,15 @@ The evening run follows the same steps below, with these differences:
 
 Never ask Vevek for input or approval during a run: no questions and no confirmation requests, and no pausing before web searches, page fetches, Buffer, GitHub or Projects calls. Make every decision yourself using this runbook. If a source can't be fetched, use another reputable source. Only stop for the blockers listed at the end (then save the draft and send a PushNotification explaining what's waiting).
 
+## Push notifications (mandatory)
+
+Every run must end with a **PushNotification** (summary inside `<routine_summary>` tags) whenever it produces something for Vevek. This is required even when a SendUserMessage was also sent:
+- **Every post that goes out** (morning or evening): right after `get_post` confirms "sent". Lead with the hook and format, then give the LinkedIn link and the main source.
+- **Every weekly article package:** lead with "This week's LinkedIn article is ready to publish:" and the title.
+- **Every weekly performance review:** lead with the single most important finding.
+- **Any failure or held draft:** say what's waiting and why.
+The only silent case is an evening run that deliberately skips.
+
 ## Steps for each run (daily)
 
 0. **Read this week's plan.** After cloning, read `logs/next-week.md` (written every Sunday at 20:37 UAE by the "Jagged Intelligence weekly performance review" task) and follow its instructions for the current week, as long as they stay inside the fixed rules in this runbook. The weekly review also updates `toolkit/HOOKS.md` and refreshes the hook and tag research on the first Sunday of each month, so the daily runs no longer do a Monday check.
