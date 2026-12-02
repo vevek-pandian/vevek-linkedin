@@ -46,6 +46,7 @@ Check this before writing new posts. Do not repeat a topic key unless there is g
 | 40 | 2026-12-01 | 2026-12-01 08:41 (posted now) | Text + image | Anthropic just delayed its next AI model by six weeks. Nothing broke. That's the whole point. | Anthropic delays next-model pretraining 6 weeks (Pace the Frontier Pt 2): ship at the speed of your safeguards | Jagged Intelligence | Posted via Buffer |
 | 41 | 2026-12-01 | 2026-12-01 21:23 (posted now) | Text + image | OpenAI wants a ceiling on how smart AI can get. The catch: AI isn't smart in a straight line. | OpenAI superintelligence limits essay: perplexity as model IQ vs jagged capability profile (US evening) | Jagged Intelligence | Posted via Buffer |
 | 42 | 2026-12-02 | 2026-12-02 08:36 (posted now) | Carousel (6 slides) | AI agents can talk their way past a prompt. They cannot talk their way past a rule they cannot see. | AWS Greenlight (re:Invent): agent rules enforced outside the model; 4-zone framework (prompt/training/boundary/human); UAE angle: 50% agentic govt target + Mira | Jagged Intelligence | Posted via Buffer |
+| 43 | 2026-12-02 | 2026-12-02 08:39 (posted now; requested for ~11:00 but already sending) | Text + image | Under 35 days from decision to deployment. It took years of groundwork to make that possible. | UAE National Day (55th Eid Al Etihad) leadership: speed is built early (TII Tactica AI <35 days; people first) | AI in UAE | Posted via Buffer |
 
 ## Ideas backlog (researched, not yet used; re-verify before use)
 
