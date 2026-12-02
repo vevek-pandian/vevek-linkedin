@@ -52,7 +52,8 @@ The evening run follows the same steps below, with these differences:
    - Avoid partisan politics and private-life details. No photos of real people, no company logos.
 4. **Pick the format for the day.**
    - Default: **text + image card** (1080×1350, `toolkit/cards/`).
-   - **Wednesday:** a 6-slide **carousel** PDF if the story has enough depth (`toolkit/carousel/`).
+   - **Monday, Wednesday and Thursday (morning run):** a 6-slide **carousel** PDF (`toolkit/carousel/`). Build it around a framework, a checklist or a set of real numbers; fall back to an image card only if the story is too thin for 6 slides. Always attach the PDF as a Buffer `document` asset (a real LinkedIn document post), never as text only.
+   - **Evening run:** image card by default, but use a carousel whenever the story has a framework or several numbers (aim for 1–2 evening carousels a week).
    - **Friday:** a 25–35 s vertical **video** (`templates/video/`) with its own original calm soundtrack (new key, voice and tempo).
    - **Weekends:** lighter takes are fine, or a student-focused lesson tied to the day's news.
 5. **Write the post** in the house style: 2-line hook (statement, then punchline), short paragraphs with the jagged-intelligence framing, 3–5 ✅ points, a one-line key line, practical steps, a specific closing question, ~900–1,800 characters, 5 CamelCase hashtags starting with **#JaggedIntelligence**. No AI-disclosure line, no employer (Greenfield) or past employers, "UAE" never "Abu Dhabi", visual call to action "Follow Vevek Pandian".
