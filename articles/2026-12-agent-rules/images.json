@@ -1,0 +1,5 @@
+{"cover":{"kicker":"jagged intelligence · article","title":"Your AI agent's rules live in the ==wrong place.==","sub":"// a field guide to agent guardrails"},
+ "inline":[
+  {"name":"framework","type":"grid","kicker":"the framework","title":"Where can an agent's rule ==live?==","sub":"same rule, four levels of certainty","tiles":[["ZONE 1 · PROMPT","A suggestion","Can be argued with, or forgotten."],["ZONE 2 · TRAINING","A habit","Usually holds. Fails on the odd case."],["ZONE 3 · ENGINE","A boundary","Checked on every action, outside the agent."],["ZONE 4 · HUMAN","A judgement","For cases no rule saw coming."]],"hi":2},
+  {"name":"flow","type":"flow","kicker":"how it works","title":"The rule sits ==between== the agent and the action","note":"the agent proposes. the engine decides. a human handles the exceptions.","nodes":[["robot","Agent","proposes a $201 refund"],["shield","Engine","checks: over $200 needs approval",true],["user","Human","approves or rejects"]]}
+ ]}
