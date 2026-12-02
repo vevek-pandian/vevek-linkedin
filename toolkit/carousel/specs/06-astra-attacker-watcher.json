@@ -1,0 +1,53 @@
+{
+ "slides": [
+  {"type": "cover", "kicker": "jagged intelligence",
+   "title": "OpenAI's Astra cracked AISI's hardest cyber range. ==12/12.==",
+   "size": 92,
+   "sub": "Asked to watch other AI, it missed 19%.<br>// brilliant attacker, jagged watcher"},
+  {"type": "context", "kicker": "what happened",
+   "title": "Two AISI reports. ==One jagged model.==", "size": 80,
+   "paras": [
+    "On 1 December, the UK AI Security Institute said **GPT-6.2 Astra** solved Zero Energy, its hardest cyber range, in **all 12 runs**.",
+    "A simulated, hardened network with **no planted attack path**. Safeguards were off.",
+    "AISI's 29 November letter showed the other side: reviewing AI agents, **it missed 19% of known violations.**"
+   ],
+   "source": "AISI, 1 Dec and 29 Nov 2026"},
+  {"type": "number", "kicker": "where it stumbles", "big": "51%",
+   "caption": "of known violations missed when the reviewer ==saw the model's reasoning.==",
+   "tiles": [["19%", "missed when it reviewed the actions alone"], ["1 in 2,000", "flagged transcripts reach a human on Anthropic's main platform"]],
+   "source": "AISI letter to the PM, 29 Nov 2026"},
+  {"type": "flow", "kicker": "the oversight funnel",
+   "title": "Where the ==gap opens==", "size": 88,
+   "note": "the monitor is the step nobody benchmarks",
+   "nodes": [
+    ["robot", "Agents", "~30,000 working at once"],
+    ["search", "AI monitor", "flags ~100,000 transcripts", true],
+    ["user", "Human", "sees about 50"]
+   ],
+   "tip": "Seed known violations into your logs. Measure what your monitor misses."},
+  {"type": "ticks", "kicker": "brilliant vs jagged",
+   "title": "4 things the numbers ==really say==", "size": 76,
+   "items": [
+    ["Attack skill is racing", "AISI calls the results \"a floor, not a ceiling.\""],
+    ["Watching skill lags", "19% of known violations were missed."],
+    ["More context can hurt", "Seeing the reasoning raised misses to 51%."],
+    ["It's a lab, not the wild", "Simulated network, no live defenders."]
+   ],
+   "source": "AISI, 29 Nov and 1 Dec 2026"},
+  {"type": "grid", "kicker": "the framework",
+   "title": "How far does your ==oversight go?==", "size": 78,
+   "sub": "Four levels. Each catches what the last one misses.",
+   "tiles": [
+    ["LEVEL 1 · LOGS", "Recorded", "Nobody reads them until something breaks."],
+    ["LEVEL 2 · AI MONITOR", "Flagged", "Fast and cheap. Misses some of what matters."],
+    ["LEVEL 3 · WHERE IT'S WON", "Measured", "Seed known violations. Track the miss rate weekly."],
+    ["LEVEL 4 · HUMAN", "Sampled", "Random reviews, not only what gets flagged."]
+   ],
+   "hi": 2, "footer": "save this for your next agent review"},
+  {"type": "keyline", "kicker": "the key line", "size": 92,
+   "text": "Brilliant at breaking in ==doesn't mean== good at noticing break-ins."},
+  {"type": "close",
+   "question": "Your AI monitor's miss rate: ==measured or assumed?==",
+   "sub": "one word is enough"}
+ ]
+}
