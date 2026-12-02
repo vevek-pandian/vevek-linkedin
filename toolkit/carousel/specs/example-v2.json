@@ -1,0 +1,131 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "jagged intelligence",
+   "title": "Your agent's rules live in the ==wrong place.==",
+   "sub": "4 zones. 1 framework.<br>// from prompt to boundary"
+  },
+  {
+   "type": "context",
+   "kicker": "what happened",
+   "title": "AWS just moved the rules ==outside the agent.==",
+   "paras": [
+    "At re:Invent on 1 December, AWS announced **Greenlight**, now in preview.",
+    "Teams write rules in plain English. Automated reasoning turns them into **fixed, machine-checkable rules**.",
+    "An engine outside the agent checks every action. **The agent can't see or change them.**"
+   ],
+   "source": "Amazon News, tbreak"
+  },
+  {
+   "type": "number",
+   "kicker": "the example",
+   "big": "$201",
+   "caption": "gets blocked when the rule says refunds ==over $200== need approval.",
+   "tiles": [
+    [
+     "10+ yrs",
+     "AWS has run automated reasoning in production"
+    ],
+    [
+     "Minutes",
+     "to hours to create rules, AWS says"
+    ]
+   ],
+   "source": "Amazon News, The Neuron"
+  },
+  {
+   "type": "flow",
+   "kicker": "zone 3 · where it's won",
+   "track": [
+    5,
+    3
+   ],
+   "title": "3/ Put the rule<br>==outside the agent.==",
+   "note": "a prompt can be argued with. a boundary can't.",
+   "nodes": [
+    [
+     "chat",
+     "Agent",
+     "proposes a $201 refund"
+    ],
+    [
+     "shield",
+     "Engine",
+     "checks the rule: over $200 needs approval",
+     true
+    ],
+    [
+     "user",
+     "Human",
+     "approves or rejects"
+    ]
+   ],
+   "tip": "Start with the one rule that would cost you most if broken."
+  },
+  {
+   "type": "ticks",
+   "kicker": "brilliant vs jagged",
+   "title": "4 things to know ==before you trust it==",
+   "items": [
+    [
+     "Rules live outside the model",
+     "A prompt can be argued with. An engine can't."
+    ],
+    [
+     "Checked by logic, not samples",
+     "Each action is verified against the rule."
+    ],
+    [
+     "It only sees what passes through",
+     "Actions that skip the engine aren't checked."
+    ],
+    [
+     "Single agents, for now",
+     "Multi-agent support is planned, not shipped."
+    ]
+   ],
+   "source": "Amazon News, 1 Dec 2026"
+  },
+  {
+   "type": "grid",
+   "kicker": "the framework",
+   "title": "Where should an agent's ==rules live?==",
+   "sub": "Same rule. Four very different levels of certainty.",
+   "tiles": [
+    [
+     "ZONE 1 · PROMPT",
+     "A suggestion",
+     "Can be persuaded, or forgotten."
+    ],
+    [
+     "ZONE 2 · TRAINING",
+     "A habit",
+     "Usually holds. Fails on the odd case."
+    ],
+    [
+     "ZONE 3 · WHERE IT'S WON",
+     "A boundary",
+     "Checked on every action."
+    ],
+    [
+     "ZONE 4 · A HUMAN",
+     "A judgement",
+     "For cases no rule saw coming."
+    ]
+   ],
+   "hi": 2,
+   "footer": "save this for your next agent review"
+  },
+  {
+   "type": "keyline",
+   "kicker": "the key line",
+   "text": "Let the model decide ==how.== Let something it can't argue with decide what's allowed."
+  },
+  {
+   "type": "close",
+   "question": "Which rule would you move out of your agent's prompt ==first?==",
+   "sub": "tell me in the comments"
+  }
+ ]
+}

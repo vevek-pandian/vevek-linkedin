@@ -2,6 +2,29 @@
 
 Use this for every LinkedIn visual: single-image post cards, carousels, newsletter covers and banners. The brand name on visuals is **Jagged Intelligence**. Standard theme: **blue**.
 
+## 0. Design v2: the standard from 3 December 2026 (overrides anything below that conflicts)
+
+The blue palette, Space Grotesk and Inter stay. v2 changes how slides are built so people read to the end (dwell time) and save them.
+
+| Element | Rule |
+|---|---|
+| **Code-note font** | JetBrains Mono 500/600 (`toolkit/assets/fonts/jetbrains-mono-*`). Use it for kickers, side notes, slide numbers, sources and the swipe cue, written as lowercase code comments: `// where it stumbles`. This replaces the uppercase letter-spaced kicker. |
+| **Highlighter** | Put the 1–3 most important words of a headline in a rounded marker block (`==text==` in the builders). On dark it's a blue `#5AA9FF` block with ink text; on light `#CFE3FF` with ink text; on the blue slide an ink block with blue text. **One highlight per headline**, and it replaces the old "second line in blue". |
+| **Texture** | Dark grounds get a faint dot grid (`#1E2633`, 36 px); light grounds get faint graph paper (`#E6E2D6`, 54 px). Nothing else in the background. |
+| **Progress tracker** | On framework or step carousels, numbered dots top-right (`"track": [total, current]`): done steps light blue, current step solid blue and larger, upcoming steps outlined, joined by dashed lines. Otherwise show `01 / 08` in mono. Videos show a progress bar plus a `01 / 06` scene counter. |
+| **Swipe cue** | `swipe →` in mono at the bottom right of every carousel slide except the last. |
+| **Icon flows** | Explain mechanisms with 3 circular line icons joined by dashed arrows (the builder's `flow` slide), with one circle filled blue for the step that matters. Prefer this to a paragraph. |
+| **Tip box** | One dashed-border box (3 px dashed blue, radius 22) holding the single action to take. One per slide at most. |
+| **Cover photo** | The cover shows Vevek's headshot large (380×440, radius 32, 4 px blue border, bottom right) with his name bottom left. Inner slides keep the 72 px round photo in the footer. Only Vevek's own photo, never anyone else's. |
+| **Carousel length** | 8 slides by default (cover, context, number, flow, ticks, 2×2 framework, blue key line, question + follow). 7–10 is fine. |
+| **Text density** | Max ~40 words of body text per slide. If a slide needs more, split it or turn it into an icon flow. |
+| **Not used** | No pastel palettes, handwriting fonts, sparkles or doodles: those belong to other creators' brands. No "watch on YouTube" or other off-LinkedIn call to action. |
+
+**Builders (use these, not hand-written HTML):**
+- Carousels: write a JSON spec (see `toolkit/carousel/specs/example-v2.json` for every slide type), then run `python3 toolkit/carousel/make_carousel.py toolkit/carousel/specs/<name>.json carousels/Carousel_N_Topic.pdf`. It writes the slides to `toolkit/carousel/<name>/`, warns on overflow, and `1.png` is the Buffer thumbnail.
+- Image cards: `toolkit/cards/make_cards.py` (v2 classes: `.hl`, `.code`, `.tip`, `.pillcta`; examples in `toolkit/cards/examples/`).
+- Video: `templates/video/engine.py` (v2 classes: `.hl`, `.code`, `.tip`, `.hero` for the hook photo; reference spec `templates/video/specs/example_v2.py`).
+
 ---
 
 ## 1. Formats and sizes
@@ -9,7 +32,7 @@ Use this for every LinkedIn visual: single-image post cards, carousels, newslett
 | Use | Size (px) | Notes |
 |---|---|---|
 | Post image (default) | 1080 × 1350 (4:5 portrait) | Takes the most feed space on mobile |
-| Carousel slide | 1080 × 1350 | Export as one PDF, 6–7 slides (max 10) |
+| Carousel slide | 1080 × 1350 | Export as one PDF, 8 slides by default (7–10) |
 | Square fallback | 1080 × 1080 | Only if a layout needs it |
 | Newsletter cover | 1200 × 627 | No photos of real public figures |
 
@@ -156,7 +179,7 @@ Top-right label reads "Jagged Intelligence". Alternate dark/light across the wee
 ## 11. Don'ts
 
 - No stock photos, no photos of real public figures, no company logos (company names as text are fine).
-- No gradients, glows or emoji on visuals.
+- No gradients, glows or emoji on visuals (the v2 dot and grid textures are the only background pattern).
 - No more than one highlighted tile per slide.
 - No text below 20 px.
 - Don't change the ✅ tick colour from green.

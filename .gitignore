@@ -1,3 +1,4 @@
 build/
 toolkit/carousel/example/*.png
 toolkit/carousel/example/*.pdf
+__pycache__/

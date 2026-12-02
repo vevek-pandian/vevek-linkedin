@@ -15,11 +15,19 @@ TICK = '<svg width="60" height="60" viewBox="0 0 52 52" style="flex-shrink:0"><c
 
 CSS = """
 *{box-sizing:border-box;margin:0}
-html,body{width:1080px;height:1920px;overflow:hidden;background:#0D1117;font-family:IN,sans-serif;color:#F3F1EA}
-#bgl{position:absolute;inset:0;background:#F4F2EC;opacity:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background-color:#0D1117;background-image:radial-gradient(#1E2633 2px,transparent 2px);background-size:36px 36px;font-family:IN,sans-serif;color:#F3F1EA}
+#bgl{position:absolute;inset:0;background-color:#F4F2EC;background-image:linear-gradient(#E6E2D6 1.5px,transparent 1.5px),linear-gradient(90deg,#E6E2D6 1.5px,transparent 1.5px);background-size:54px 54px;opacity:0}
 .scene{position:absolute;left:96px;right:96px;top:290px;bottom:320px;display:flex;flex-direction:column;justify-content:center;gap:40px;opacity:0}
 .a{opacity:0}
-.kick{font-family:SG;font-weight:600;font-size:34px;letter-spacing:.14em;text-transform:uppercase;color:#5AA9FF;display:flex;align-items:center;gap:16px}
+.kick{font-family:JB;font-weight:500;font-size:32px;color:#5AA9FF;display:flex;align-items:center;gap:16px}
+.hl{padding:0 16px;border-radius:12px;background:#5AA9FF;color:#0D1117;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.light .hl{background:#CFE3FF;color:#0D1117}
+.code{font-family:JB;font-weight:500;font-size:34px;line-height:1.5;color:#8FB8E8}
+.light .code{color:#1D5FBF}
+.tip{border:3px dashed #5AA9FF;border-radius:24px;padding:30px 36px;font-size:36px;line-height:1.4;background:#12202F}
+.light .tip{border-color:#1D5FBF;background:#fff}
+.hero{width:420px;height:500px;border-radius:36px;overflow:hidden;border:5px solid #5AA9FF;align-self:flex-end}
+.hero img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
 h1{font-family:SG;font-weight:700;font-size:120px;line-height:1.0;letter-spacing:-.03em}
 h2{font-family:SG;font-weight:700;font-size:88px;line-height:1.04;letter-spacing:-.025em}
 .blue{color:#5AA9FF}
@@ -30,7 +38,7 @@ h2{font-family:SG;font-weight:700;font-size:88px;line-height:1.04;letter-spacing
 .tile .t{font-family:SG;font-weight:600;font-size:42px;line-height:1.15;display:block}
 .tile .d{font-size:30px;line-height:1.35;color:#B4BBC6;display:block;margin-top:6px}
 .tile.hi{border:3px solid #5AA9FF;background:#12202F}
-.tag{font-family:SG;font-weight:600;font-size:24px;letter-spacing:.12em;color:#5AA9FF;display:block;margin-bottom:6px}
+.tag{font-family:JB;font-weight:600;font-size:23px;letter-spacing:.04em;color:#5AA9FF;display:block;margin-bottom:6px}
 .node{display:flex;align-items:center;gap:24px;padding:20px 30px;border-radius:20px;background:#161C25;border:2px solid #252D39}
 .node .t{font-family:SG;font-weight:600;font-size:38px}
 .node .d{font-size:27px;color:#9AA3AF;margin-left:auto;text-align:right}
@@ -52,7 +60,7 @@ h2{font-family:SG;font-weight:700;font-size:88px;line-height:1.04;letter-spacing
 .me{display:flex;align-items:center;gap:24px}
 .me b{font-family:SG;font-weight:600;font-size:36px;display:block}
 .me span{font-size:27px;opacity:.75;white-space:nowrap}
-#src{font-size:24px;color:#9AA3AF;text-align:right;line-height:1.35}
+#src{font-family:JB;font-size:22px;color:#9AA3AF;text-align:right;line-height:1.4}
 """
 
 JS = """
@@ -60,6 +68,7 @@ const ease=x=>1-Math.pow(1-Math.min(Math.max(x,0),1),3);
 const scenes=[...document.querySelectorAll('.scene')];
 function render(t){
   document.getElementById('prog').style.width=(888*Math.min(t/D,1))+'px';
+  {let k=scenes.findIndex(sc=>t>=+sc.dataset.a&&t<+sc.dataset.b);if(k<0)k=scenes.length-1;document.getElementById('scn').textContent=String(k+1).padStart(2,'0')+' / '+String(scenes.length).padStart(2,'0');}
   let light=0;
   scenes.forEach((sc,i)=>{
     const a=+sc.dataset.a,b=+sc.dataset.b,lt=t-a;
@@ -83,6 +92,7 @@ def fonts():
     s = ""
     for w in (500, 600, 700): s += f"@font-face{{font-family:SG;font-weight:{w};src:url(file://{FONTS}/space-grotesk-latin-{w}-normal.woff2)}}"
     for w in (400, 500, 600): s += f"@font-face{{font-family:IN;font-weight:{w};src:url(file://{FONTS}/inter-latin-{w}-normal.woff2)}}"
+    for w in (500, 600): s += f"@font-face{{font-family:JB;font-weight:{w};src:url(file://{FONTS}/jetbrains-mono-latin-{w}-normal.woff2)}}"
     return s
 
 def build_html(spec):
@@ -94,9 +104,10 @@ def build_html(spec):
     D = t
     html = f"""<!doctype html><html><head><meta charset="utf-8"><style>{fonts()}{CSS}</style></head><body>
 <div id="bgl"></div>
-<div id="top"><div class="kick" id="kick">{ZIG}<span>Jagged Intelligence</span></div><span id="tag" style="font-size:30px;font-weight:500">{spec.TAG}</span></div>
+<div id="top"><div class="kick" id="kick">{ZIG}<span>// jagged intelligence</span></div><span id="tag" style="font-family:JB;font-size:26px;font-weight:500">{spec.TAG}</span></div>
 <div id="progbg"></div><div id="prog"></div>
 {''.join(scenes)}
+<div id="scn" style="position:absolute;right:96px;top:228px;font-family:JB;font-size:24px;color:#9AA3AF"></div>
 <div id="foot"><div class="me"><img src="file://{PHOTO}"><div><b id="nm">Vevek Pandian</b><span id="ttl">AI Engineering Leader · UAE</span></div></div><span id="src">{spec.SOURCE}</span></div>
 <script>const D={D:.2f};{JS}window.render=render;</script></body></html>"""
     return html, D
