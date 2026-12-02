@@ -39,6 +39,10 @@ The evening run follows the same steps below, with these differences:
 - **The evening run is selective: post on roughly 3–4 nights a week, not every night.** Reach per post fell by about two-thirds when we moved to two posts a day (Nov 2026 Buffer data), so a second post must earn its slot. Post only when the story is genuinely strong (a major company or lab, a surprising real number, or broad stakes for US tech leaders and engineers) AND at least 8 hours have passed since the last post. Count this week's (Mon–Sun) evening rows in the log: once 4 have gone out, skip unless the story is exceptional. On a skip, publish nothing, save any draft under `drafts/<date>-evening/`, push, add no log row, and send no notification.
 - Two posts a day is the maximum. If a manual post already went out within the previous 8 hours, skip the evening post.
 
+## Run fully automatically
+
+Never ask Vevek for input or approval during a run: no questions and no confirmation requests, and no pausing before web searches, page fetches, Buffer, GitHub or Projects calls. Make every decision yourself using this runbook. If a source can't be fetched, use another reputable source. Only stop for the blockers listed at the end (then save the draft and send a PushNotification explaining what's waiting).
+
 ## Steps for each run (daily)
 
 0. **Monday morning only: performance check (do it right after step 1, once the repo is cloned).** Before researching, pull the last 7 days with Buffer `list_posts` (channel `6aff2c55ece6dfde5f21aa24`, status sent, `includeMetrics: true`; the result is large, so parse the saved file with Python). Append a dated section to `logs/performance.md` with impressions, reach, reactions, comments and engagement rate per post plus per format, and one line on what to do more or less of. Apply it to this week's choices, and include the 2-line summary in Monday's report.
@@ -70,7 +74,7 @@ The evening run follows the same steps below, with these differences:
 8. **Push** media to GitHub and check the commit-SHA raw URL returns 200.
 9. **Publish now in Buffer** with `create_post`: `mode: shareNow`, `schedulingType: automatic`, channel `6aff2c55ece6dfde5f21aa24`. Image `{image:{url, metadata:{altText}}}`, video `{video:{url, metadata:{title}}}`, carousel `{document:{url, title, thumbnailUrl}}`. Then `get_post` to confirm status "sent" and capture the LinkedIn link.
 10. **Update the log**: one row `[today, "YYYY-MM-DD HH:MM (posted now)", format, hook, topic key, companies, pillar, key facts + sources, "Posted via Buffer", "Buffer + <repo path>"]` via `toolkit/log/add_row.py`, rebuild with `build_log.py`, commit and push. If the Projects tool is available, write `logs/linkedin-content-log.md` to project doc `claude/linkedin-content-log.md`.
-11. **Report** with SendUserMessage: the hook, format, LinkedIn link, and sources, and a one-line reminder to reply to comments within the first 60 minutes (the test window that decides reach).
+11. **Notify and report.** Right after `get_post` confirms the post is sent, send a **PushNotification** wrapped in `<routine_summary>` tags: the first sentence is the hook plus the format, followed by the LinkedIn link and one line on sources. Then send a SendUserMessage with the hook, format, LinkedIn link, and sources, and a one-line reminder to reply to comments within the first 60 minutes (the test window that decides reach).
 
 If something blocks the run (no strong story, Buffer or GitHub unreachable, publish error), don't guess and don't post something weak: save the draft under `drafts/<date>/` in the repo, push, and report what's waiting.
 
