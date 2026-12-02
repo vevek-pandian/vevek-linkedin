@@ -45,6 +45,7 @@ Check this before writing new posts. Do not repeat a topic key unless there is g
 | 39 | 2026-11-30 | 2026-11-30 21:11 (posted now) | Text + image | Amazon just launched its own Docs, Sheets and Slides. The AI writing is the least interesting part. | AWS Quick Docs/Sheets/Slides: context and decision memory, not drafting, is the jagged edge of AI at work | Jagged Intelligence | Posted via Buffer |
 | 40 | 2026-12-01 | 2026-12-01 08:41 (posted now) | Text + image | Anthropic just delayed its next AI model by six weeks. Nothing broke. That's the whole point. | Anthropic delays next-model pretraining 6 weeks (Pace the Frontier Pt 2): ship at the speed of your safeguards | Jagged Intelligence | Posted via Buffer |
 | 41 | 2026-12-01 | 2026-12-01 21:23 (posted now) | Text + image | OpenAI wants a ceiling on how smart AI can get. The catch: AI isn't smart in a straight line. | OpenAI superintelligence limits essay: perplexity as model IQ vs jagged capability profile (US evening) | Jagged Intelligence | Posted via Buffer |
+| 42 | 2026-12-02 | 2026-12-02 08:36 (posted now) | Carousel (6 slides) | AI agents can talk their way past a prompt. They cannot talk their way past a rule they cannot see. | AWS Greenlight (re:Invent): agent rules enforced outside the model; 4-zone framework (prompt/training/boundary/human); UAE angle: 50% agentic govt target + Mira | Jagged Intelligence | Posted via Buffer |
 
 ## Ideas backlog (researched, not yet used; re-verify before use)
 
