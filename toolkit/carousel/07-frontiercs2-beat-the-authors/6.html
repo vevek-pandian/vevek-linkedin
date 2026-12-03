@@ -1,0 +1,49 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:'SG';font-weight:500;src:url(file:///home/claude/vevek-linkedin/toolkit/assets/fonts/space-grotesk-latin-500-normal.woff2)}@font-face{font-family:'SG';font-weight:600;src:url(file:///home/claude/vevek-linkedin/toolkit/assets/fonts/space-grotesk-latin-600-normal.woff2)}@font-face{font-family:'SG';font-weight:700;src:url(file:///home/claude/vevek-linkedin/toolkit/assets/fonts/space-grotesk-latin-700-normal.woff2)}@font-face{font-family:'IN';font-weight:400;src:url(file:///home/claude/vevek-linkedin/toolkit/assets/fonts/inter-latin-400-normal.woff2)}@font-face{font-family:'IN';font-weight:500;src:url(file:///home/claude/vevek-linkedin/toolkit/assets/fonts/inter-latin-500-normal.woff2)}@font-face{font-family:'IN';font-weight:600;src:url(file:///home/claude/vevek-linkedin/toolkit/assets/fonts/inter-latin-600-normal.woff2)}@font-face{font-family:'JB';font-weight:500;src:url(file:///home/claude/vevek-linkedin/toolkit/assets/fonts/jetbrains-mono-latin-500-normal.woff2)}@font-face{font-family:'JB';font-weight:600;src:url(file:///home/claude/vevek-linkedin/toolkit/assets/fonts/jetbrains-mono-latin-600-normal.woff2)}
+*{box-sizing:border-box}html,body{margin:0;width:1080px;height:1350px}
+.s{width:1080px;height:1350px;padding:88px 96px 80px;display:flex;flex-direction:column;justify-content:space-between;font-family:'IN';position:relative;overflow:hidden}
+.dark{background-color:#0D1117;color:#F3F1EA;background-image:radial-gradient(#1E2633 2px,transparent 2px);background-size:36px 36px}
+.light{background-color:#F4F2EC;color:#0D1117;background-image:linear-gradient(#E6E2D6 1.5px,transparent 1.5px),linear-gradient(90deg,#E6E2D6 1.5px,transparent 1.5px);background-size:54px 54px}
+.blue{background:#5AA9FF;color:#0D1117}
+.top{display:flex;justify-content:space-between;align-items:center}
+.code{font-family:'JB';font-weight:500;font-size:26px}
+.dark .code{color:#8FB8E8}.light .code{color:#1D5FBF}.blue .code{color:#0D1117}
+.num{font-family:'JB';font-weight:500;font-size:24px}.dark .num{color:#9AA3AF}.light .num{color:#5B6370}
+h1,h2{margin:0;font-family:'SG';font-weight:700;letter-spacing:-.03em}
+p{margin:0}
+.hl{padding:0 14px;border-radius:10px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.dark .hl{background:#5AA9FF;color:#0D1117}.light .hl{background:#CFE3FF}.blue .hl{background:#0D1117;color:#5AA9FF}
+.trk{display:flex;align-items:center}
+.trk .d{width:46px;height:46px;border-radius:23px;display:flex;align-items:center;justify-content:center;font-family:'JB';font-weight:600;font-size:20px}
+.light .trk .d{border:2.5px solid #0D1117;background:#fff;color:#0D1117}.dark .trk .d{border:2.5px solid #F3F1EA;background:#0D1117;color:#F3F1EA}
+.light .trk .d.done{background:#CFE3FF;border-color:#1D5FBF;color:#1D5FBF}.dark .trk .d.done{background:#12202F;border-color:#5AA9FF;color:#5AA9FF}
+.trk .d.on{width:56px;height:56px;border-radius:28px;font-size:24px}
+.light .trk .d.on{background:#1D5FBF;border-color:#1D5FBF;color:#fff}.dark .trk .d.on{background:#5AA9FF;border-color:#5AA9FF;color:#0D1117}
+.trk .l{width:16px;border-top:2.5px dashed #8A93A0}
+.swipe{font-family:'JB';font-size:24px;display:flex;align-items:center;gap:14px}
+.light .swipe{color:#1D5FBF}.dark .swipe{color:#8FB8E8}
+.me{display:flex;align-items:center;gap:18px}.me img{width:72px;height:72px;border-radius:36px;object-fit:cover;object-position:50% 22%;border:3px solid #1D5FBF}
+.dark .me img{border-color:#5AA9FF}
+.me b{font-family:'SG';font-weight:600;font-size:26px;display:block}.me span{font-size:20px;opacity:.75;white-space:nowrap}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:24px}
+.src{font-family:'JB';font-size:20px;text-align:right}.dark .src{color:#9AA3AF}.light .src{color:#5B6370}
+.node{display:flex;flex-direction:column;align-items:center;gap:18px;width:250px;text-align:center}
+.ic{width:120px;height:120px;border-radius:60px;display:flex;align-items:center;justify-content:center;border:3px solid #0D1117;background:#fff}
+.ic.on{background:#1D5FBF;border-color:#1D5FBF}
+.node b{font-family:'SG';font-weight:700;font-size:40px}.node span{font-size:28px;line-height:1.35;color:#3E4652}
+.tip{border:3px dashed #1D5FBF;border-radius:22px;padding:28px 34px;font-size:32px;line-height:1.4;background:#fff;color:#0D1117}
+.dark .tip{border-color:#5AA9FF;background:#12202F;color:#F3F1EA}
+.tile{padding:34px;border-radius:24px;display:flex;flex-direction:column;gap:12px}
+.dark .tile{background:#161C25;border:2px solid #252D39}.light .tile{background:#fff;border:2px solid #E3DFD3}
+.dark .tile.hi{background:#12202F;border:3px solid #5AA9FF}.light .tile.hi{border:3px solid #1D5FBF}
+.tile .lb{font-family:'JB';font-weight:600;font-size:21px;letter-spacing:.04em}
+.dark .tile .lb{color:#9AA3AF}.dark .tile.hi .lb{color:#5AA9FF}.light .tile .lb{color:#5B6370}.light .tile.hi .lb{color:#1D5FBF}
+.tile .t{font-family:'SG';font-weight:700;font-size:46px;letter-spacing:-.015em}
+.tile .ds{font-size:27px;line-height:1.4}.dark .tile .ds{color:#C9CED6}.light .tile .ds{color:#3E4652}
+.row{display:flex;gap:28px;align-items:flex-start;padding:28px 32px;border-radius:22px;background:#fff;border:2px solid #E3DFD3}
+.row b{font-family:'SG';font-weight:600;font-size:38px;line-height:1.15;display:block}.row span{font-size:28px;line-height:1.4;color:#3E4652}
+.pill{display:flex;align-items:center;gap:12px;padding:16px 26px;border-radius:999px;font-family:'SG';font-weight:700;font-size:27px}
+</style></head><body><div class="s dark"><div class="top"><span class="code">// the framework</span><span class="num">06 / 08</span></div><div style="display:flex;flex-direction:column;gap:18px">
+<h2 style="font-size:80px;line-height:1.02">Grade AI agents like <span class="hl">reviewers.</span></h2>
+<p style="font-size:32px;line-height:1.4;color:#B4BBC6">4 rules from FrontierCS 2 for any AI pilot.</p></div>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px"><div class="tile " style="min-height:290px"><span class="lb">RULE 1 · HIDE IT</span><span class="t">No answer key</span><span class="ds">Keep the reference private. Share dev feedback only.</span></div><div class="tile hi" style="min-height:290px"><span class="lb">RULE 2 · WHERE IT'S WON</span><span class="t">Worst case wins</span><span class="ds">Pass only if every workload beats the baseline.</span></div><div class="tile " style="min-height:290px"><span class="lb">RULE 3 · ONE SHOT</span><span class="t">Grade once</span><span class="ds">The agent picks one final version. Held-out test.</span></div><div class="tile " style="min-height:290px"><span class="lb">RULE 4 · THE BILL</span><span class="t">Cost per pass</span><span class="ds">Track dollars per success, not per run.</span></div></div>
+<div class="foot"><div class="me"><img src="file:///home/claude/vevek-linkedin/toolkit/assets/photo.jpg"><div><b>Vevek Pandian</b><span>AI Engineering Leader · UAE</span></div></div><div style="display:flex;flex-direction:column;align-items:flex-end;gap:10px"><div class="swipe">swipe <svg width="90" height="20" viewBox="0 0 90 20"><path d="M2 10h80M72 3l9 7-9 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div><span class="src">save this for your next AI pilot review</span></div></div></div></body></html>

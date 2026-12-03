@@ -1,0 +1,128 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "jagged intelligence",
+   "title": "48 research papers. AI beat the authors on ==28.==",
+   "sub": "On 16, all 12 agents tested failed.<br>// delete the paper, beat the authors"
+  },
+  {
+   "type": "context",
+   "kicker": "what happened",
+   "title": "Delete the code. ==Beat the authors.==",
+   "paras": [
+    "**FrontierCS 2** took 48 published computer science papers across 13 fields.",
+    "Each paper's key code was **deleted from its own repository**. Agents got five hours to write it back.",
+    "A pass means beating the authors' code **on every metric and every held-out workload**."
+   ],
+   "source": "BAIR blog, 2 Dec 2026"
+  },
+  {
+   "type": "number",
+   "kicker": "the scoreboard",
+   "big": "28/48",
+   "caption": "for the best agent. On ==16 tasks,== no run passed.",
+   "tiles": [
+    [
+     "58%",
+     "top pass rate: Claude Opus 5.5 in Claude Code"
+    ],
+    [
+     "~$3",
+     "a run for ~40% passes: GPT-6.1 Terra and Sol"
+    ]
+   ],
+   "source": "FrontierCS 2, UC Berkeley"
+  },
+  {
+   "type": "flow",
+   "kicker": "how the test works",
+   "title": "==One shot== to beat the authors.",
+   "note": "the agent never sees the original code or the reference score.",
+   "nodes": [
+    [
+     "doc",
+     "Delete",
+     "the paper's key code from its own repo"
+    ],
+    [
+     "robot",
+     "Rebuild",
+     "5 hours, dev-suite feedback on every patch",
+     true
+    ],
+    [
+     "check",
+     "Judge",
+     "one final patch, graded on a hidden suite"
+    ]
+   ],
+   "tip": "Copy this for your own AI pilots: hide the answer, grade once.",
+   "source": "BAIR blog"
+  },
+  {
+   "type": "ticks",
+   "kicker": "brilliant vs jagged",
+   "title": "Inventive. ==Not yet reliable.==",
+   "items": [
+    [
+     "Rediscovered a RAID-6 trick",
+     "Bytes per lookup fell from 1,760 to 1,280. Privacy unchanged."
+    ],
+    [
+     "1.84x faster FPGA queue",
+     "But one of the largest circuits. The score ignores size."
+    ],
+    [
+     "Top score, still a fail",
+     "Missed the reference accuracy on 2 of 24 articles."
+    ],
+    [
+     "Speed wasn't the problem",
+     "On the task no model passed, quality bands were."
+    ]
+   ],
+   "source": "BAIR blog, 2 Dec 2026"
+  },
+  {
+   "type": "grid",
+   "kicker": "the framework",
+   "title": "Grade AI agents like ==reviewers.==",
+   "sub": "4 rules from FrontierCS 2 for any AI pilot.",
+   "tiles": [
+    [
+     "RULE 1 · HIDE IT",
+     "No answer key",
+     "Keep the reference private. Share dev feedback only."
+    ],
+    [
+     "RULE 2 · WHERE IT'S WON",
+     "Worst case wins",
+     "Pass only if every workload beats the baseline."
+    ],
+    [
+     "RULE 3 · ONE SHOT",
+     "Grade once",
+     "The agent picks one final version. Held-out test."
+    ],
+    [
+     "RULE 4 · THE BILL",
+     "Cost per pass",
+     "Track dollars per success, not per run."
+    ]
+   ],
+   "hi": 1,
+   "footer": "save this for your next AI pilot review"
+  },
+  {
+   "type": "keyline",
+   "kicker": "the key line",
+   "text": "AI wins on the ==average.== Research is judged on the worst case."
+  },
+  {
+   "type": "close",
+   "question": "~$3 a run for 40%, or frontier price for 58%. Which do you ==ship?==",
+   "sub": "tell me in the comments"
+  }
+ ]
+}
