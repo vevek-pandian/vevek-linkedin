@@ -1,0 +1,127 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "jagged intelligence",
+   "title": "370 flags. 121 confirmed. 1 early-stage ==cancer.==",
+   "sub": "The AI wasn't the hero. The workflow was.<br>// a randomized trial, ~50,000 patients"
+  },
+  {
+   "type": "context",
+   "kicker": "what happened",
+   "title": "AI as the ==second reader.==",
+   "paras": [
+    "**University Hospitals** in Ohio ran a randomized trial on chest X-rays from nearly **50,000 patients**.",
+    "Half got radiologist reads **plus an FDA-cleared AI** in the background. Half got radiologists only.",
+    "Interim results, to 30 April 2026, were **presented at RSNA this week**."
+   ],
+   "source": "RSNA Daily Bulletin, Dec 2026"
+  },
+  {
+   "type": "number",
+   "kicker": "the number",
+   "big": "370",
+   "caption": "more X-rays flagged for nodules than ==radiologists found.==",
+   "tiles": [
+    [
+     "121",
+     "confirmed by an expert reviewer"
+    ],
+    [
+     "24,751",
+     "patients in the AI-assisted arm"
+    ]
+   ],
+   "source": "RSNA Daily Bulletin, interim data"
+  },
+  {
+   "type": "flow",
+   "kicker": "how the safety net works",
+   "title": "AI reads second.<br>==A human decides.==",
+   "note": "only disagreements reach the expert.",
+   "nodes": [
+    [
+     "user",
+     "Radiologist",
+     "reads the X-ray as usual"
+    ],
+    [
+     "search",
+     "AI",
+     "flags what the read missed",
+     true
+    ],
+    [
+     "shield",
+     "Expert",
+     "reviews only the disagreements"
+    ]
+   ],
+   "tip": "Route your best reviewer to the disagreements, not every case."
+  },
+  {
+   "type": "ticks",
+   "kicker": "brilliant vs jagged",
+   "title": "From 370 flags to ==1 cancer==",
+   "items": [
+    [
+     "370 extra flags",
+     "AI saw nodules the first read did not."
+    ],
+    [
+     "121 confirmed, 41 need follow-up",
+     "An expert filtered the flags down."
+    ],
+    [
+     "16 nodules on 20 scans",
+     "Additional imaging done by 30 April."
+    ],
+    [
+     "1 early-stage lung cancer",
+     "Missed by radiologists. Full follow-up still pending."
+    ]
+   ],
+   "source": "RSNA Daily Bulletin, interim data"
+  },
+  {
+   "type": "grid",
+   "kicker": "the framework",
+   "title": "4 rules for an AI ==safety net==",
+   "sub": "Works for X-rays, code review and fraud checks alike.",
+   "tiles": [
+    [
+     "RULE 1 · ORDER",
+     "AI reads second",
+     "The human owns the decision."
+    ],
+    [
+     "RULE 2 · WHERE IT'S WON",
+     "Review disagreements",
+     "Your expert sees only the gaps."
+    ],
+    [
+     "RULE 3 · PROOF",
+     "Keep a control arm",
+     "Measure the win, don't assume it."
+    ],
+    [
+     "RULE 4 · FUNNEL",
+     "Report to the outcome",
+     "Flags are cheap. Outcomes count."
+    ]
+   ],
+   "hi": 1,
+   "footer": "save this for your next AI rollout"
+  },
+  {
+   "type": "keyline",
+   "kicker": "the key line",
+   "text": "An AI safety net is only as good as ==the people== who check what it catches."
+  },
+  {
+   "type": "close",
+   "question": "Which number would you show your board: the 370 or ==the 1?==",
+   "sub": "tell me in the comments"
+  }
+ ]
+}
