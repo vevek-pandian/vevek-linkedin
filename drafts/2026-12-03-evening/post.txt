@@ -1,0 +1,27 @@
+370 flags. 121 confirmed. 1 early-stage cancer.
+The AI wasn't the hero. The workflow was.
+
+University Hospitals in Ohio ran a randomized trial on chest X-rays from nearly 50,000 patients (interim results, presented at RSNA this week). Half had an FDA-cleared AI reading in the background. Half had radiologists only.
+
+The AI flagged nodules on 370 more X-rays than radiologists did. An expert confirmed 121. Of 20 patients scanned again by 30 April, 16 had nodules, including one early-stage lung cancer the radiologists missed.
+
+That's jagged intelligence in one funnel: brilliant at spotting what a busy read skips, unreliable at knowing which finds matter.
+
+What the team got right:
+✅ AI reads second. The radiologist decides.
+✅ Only disagreements go to an expert.
+✅ A control arm, so the win is measured.
+✅ The funnel is reported to the outcome.
+
+Key line: an AI safety net is only as good as the people who check what it catches.
+
+My view: most enterprise AI pilots report the 370 and stop. The number that earns trust is the 1, plus what it cost to review the rest.
+
+Building AI review into your workflow?
+1. Put the model behind the human.
+2. Send only disagreements to your best reviewer.
+3. Track every stage from flag to outcome.
+
+Which number would you show your board: the 370 or the 1?
+
+#JaggedIntelligence #AIinHealthcare
