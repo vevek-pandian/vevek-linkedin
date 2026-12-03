@@ -43,6 +43,12 @@ The evening run follows the same steps below, with these differences:
 
 Never ask Vevek for input or approval during a run: no questions and no confirmation requests, and no pausing before web searches, page fetches, Buffer, GitHub or Projects calls. Make every decision yourself using this runbook. If a source can't be fetched, use another reputable source. Only stop for the blockers listed at the end (then save the draft and send a PushNotification explaining what's waiting).
 
+**Page fetches must never trigger an approval prompt.** WebFetch runs without a prompt only for URLs that already appeared in this run's WebSearch or WebFetch results. A URL typed from memory, guessed, or made by editing a seen URL's path can stop the run to ask Vevek. So:
+- Always run WebSearch first and fetch only exact URLs from its results (or links shown on a page already fetched).
+- Never type, guess or rewrite a URL (no swapping dates, slugs or domains).
+- If a page you need isn't in the results, search again with a more specific query (e.g. the headline plus the outlet name) rather than building the URL.
+- If a fetch fails or would need approval, drop that page and use another reputable source from the results.
+
 ## Push notifications (mandatory)
 
 Every run must end with a **PushNotification** (summary inside `<routine_summary>` tags) whenever it produces something for Vevek. This is required even when a SendUserMessage was also sent:
