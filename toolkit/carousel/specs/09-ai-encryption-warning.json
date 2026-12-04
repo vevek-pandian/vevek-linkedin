@@ -1,0 +1,127 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "jagged intelligence",
+   "title": "8 tech rivals. One encryption ==warning.==",
+   "sub": "The NSA says it's not an immediate threat. Move anyway.<br>// AI, cryptography and your 2030 deadline"
+  },
+  {
+   "type": "context",
+   "kicker": "what happened",
+   "title": "AI labs told the NSA ==something new.==",
+   "paras": [
+    "On 2 December the NSA said AI companies disclosed **recent discoveries** that affect some cryptography in use today.",
+    "A joint NSA, CISA and White House cyber office statement said they are **not an immediate and widespread threat.**",
+    "The details are **not public**."
+   ],
+   "source": "The Record, Reuters via The National"
+  },
+  {
+   "type": "number",
+   "kicker": "the number",
+   "big": "8",
+   "caption": "rivals backed moving to post-quantum ==as soon as possible.==",
+   "tiles": [
+    [
+     "2030",
+     "US deadline: post-quantum key exchange on high-value systems"
+    ],
+    [
+     "2035",
+     "US deadline: every federal agency fully migrated"
+    ]
+   ],
+   "source": "The Record, Al Jazeera, Dec 2026"
+  },
+  {
+   "type": "flow",
+   "kicker": "where the clock really runs",
+   "title": "AI finds it fast.<br>==Fixing it is slow.==",
+   "note": "discovery moved at AI speed. migration didn't.",
+   "nodes": [
+    [
+     "search",
+     "Discover",
+     "AI spots weaknesses in the maths"
+    ],
+    [
+     "data",
+     "Inventory",
+     "find every key, certificate and library",
+     true
+    ],
+    [
+     "lock",
+     "Migrate",
+     "swap to NIST post-quantum standards"
+    ]
+   ],
+   "tip": "Your bottleneck is the middle step. Start it this quarter."
+  },
+  {
+   "type": "ticks",
+   "kicker": "brilliant vs jagged",
+   "title": "4 things to know ==before you panic==",
+   "items": [
+    [
+     "Not broken, not public",
+     "Agencies haven't said which systems or how."
+    ],
+    [
+     "The guidance still says move",
+     "Find and replace methods not approved for government use."
+    ],
+    [
+     "There's a stopgap",
+     "Bigger keys, such as 3,072-bit RSA, buy time."
+    ],
+    [
+     "The UAE already asks for plans",
+     "Government entities need approved post-quantum transition plans."
+    ]
+   ],
+   "source": "The Record; Gulf Today, Nov 2025"
+  },
+  {
+   "type": "grid",
+   "kicker": "the framework",
+   "title": "Your post-quantum plan in ==4 moves==",
+   "sub": "Order matters. Inventory always comes first.",
+   "tiles": [
+    [
+     "MOVE 1 · WHERE IT'S WON",
+     "Inventory",
+     "Every key, cert and library, vendors too."
+    ],
+    [
+     "MOVE 2 · RANK",
+     "Shelf life",
+     "Data that must stay secret longest goes first."
+    ],
+    [
+     "MOVE 3 · DESIGN",
+     "Make it swappable",
+     "Crypto behind one interface, not scattered calls."
+    ],
+    [
+     "MOVE 4 · BUY",
+     "Vendor dates",
+     "Get every supplier's post-quantum date in writing."
+    ]
+   ],
+   "hi": 0,
+   "footer": "save this for your next security review"
+  },
+  {
+   "type": "keyline",
+   "kicker": "the key line",
+   "text": "AI shortened the time to ==find the flaw.== It didn't shorten the time to fix it."
+  },
+  {
+   "type": "close",
+   "question": "Where would your team start: inventory or ==vendor dates?==",
+   "sub": "tell me in the comments"
+  }
+ ]
+}
