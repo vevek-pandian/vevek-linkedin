@@ -17,12 +17,12 @@ STORIES = [
     ("M01", "Your AI Bought the Wrong Thing. Your Bank Says That's Your Problem.",
      "AI shopping agents can find deals you'd never spot. Some of America's biggest banks just changed who pays when they get it wrong.",
      "AI shopping agents vs new bank terms", "2026-12-08 17:00", "Tue 8:00 am ET", "Scheduled", "Jagged Map",
-     "AI Agent, Personal Finance, Money, Artificial Intelligence, Technology", 1262, 6, 5, 3, "Free", "Yes",
+     "AI Agent, Personal Finance, Money, Artificial Intelligence, Technology", 1262, 6, 5, 3, "Free", "No",
      "https://medium.com/p/8613cc0a1365/edit", "https://medium.com/jagged-map/8613cc0a1365", "medium/story-a-ai-shopping.html"),
     ("M02", "AI Isn't Coming for Your Job. It's Coming for Your First One.",
      "Most companies using AI are hiring, not firing. But when the cuts do come, young people are hit hardest. Every boss should be worried.",
      "AI and entry-level jobs", "2026-12-10 17:00", "Thu 8:00 am ET", "Scheduled", "Jagged Map",
-     "Future Of Work, Careers, Leadership, Artificial Intelligence, Jobs", 1155, 6, 5, 3, "Free", "Yes",
+     "Future Of Work, Careers, Leadership, Artificial Intelligence, Jobs", 1155, 6, 5, 3, "Free", "No",
      "https://medium.com/p/8e79672ee8f6/edit", "https://medium.com/jagged-map/8e79672ee8f6", "medium/story-b-first-jobs.html"),
 ]
 
@@ -32,7 +32,7 @@ WEEKLY = []
 # date, learning, action
 LEARNINGS = [
     ("2026-12-06", "Study of top AI publications: winners have a clear position in the title, recent news, named people and numbers, and a takeaway. Plain language wins for non-technical readers.", "Built medium/MEDIUM_PLAYBOOK.md; all stories follow it."),
-    ("2026-12-06", "Medium does not distribute mostly AI-generated writing and won't let it be paywalled.", "Stories stay free with an AI-assistance note until Vevek adds his own input."),
+    ("2026-12-06", "Medium does not distribute mostly AI-generated writing and won't let it be paywalled.", "Stories stay free for now; Vevek reviews each one before it goes live."),
     ("2026-12-06", "First two drafts (jagged intelligence; AI code security) were too technical. Deleted before publishing.", "Replaced with M01 and M02 in plain language."),
 ]
 

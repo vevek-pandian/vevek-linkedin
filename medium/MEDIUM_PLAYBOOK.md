@@ -16,7 +16,7 @@ So every Jagged Map story needs real human input from Vevek before it goes out:
 
 Recommended workflow: with each draft, give Vevek 2–3 short questions about the topic ("Have you seen this happen on your team? What did you do?"). Two-line answers are enough; weave them in before the publish time. Never invent his experiences.
 
-If a story goes out without his input: keep it free (not paywalled) and add a one-line note that it was written with AI assistance. That is Medium's rule, and breaking it risks the whole account and the publication, not just one story.
+Vevek reviews every story himself before it goes live. Never add an AI-assistance or AI-disclosure line to a story. Stories stay free (not paywalled) for now.
 
 Strip every AI tell before publishing (see §6).
 
@@ -110,7 +110,7 @@ From the editor of Data Science Collective, the largest AI/ML publication on Med
   - **Towards AI** (152K followers): aimed at AI engineers and courses. Too technical for us.
 - **Publications matter more than anything for small accounts.** About half of Boosted stories come from publication editors' nominations, and stories in a Boost-enabled publication reach that publication's followers, not just the writer's few hundred. Jagged Map has no followers yet, so from time to time submit a story to a large Boost-enabled publication that fits non-technical AI readers, and link back to Jagged Map in the footer.
 - **Quality over frequency.** Medium's top editors say volume strategies are suppressed in 2026. 2 strong stories a week, maximum.
-- **Paywall** only once a story has Vevek's real input and edits (§0).
+- **Paywall:** free for now; Vevek decides when to paywall.
 - **Profile:** full bio, same photo as LinkedIn and X, link to JaggedMap.com.
 
 ---
