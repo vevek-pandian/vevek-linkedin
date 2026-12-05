@@ -1,0 +1,153 @@
+"""Inline graphics for Medium stories 01 and 02 (Jagged Map blue design).
+
+Run: python3 medium/make_story_images.py
+Writes 1600x900 PNGs to medium/images/.
+"""
+import asyncio, os, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+sys.path.insert(0, os.path.join(ROOT, "toolkit", "carousel"))
+sys.path.insert(0, os.path.join(ROOT, "brand"))
+from make_carousel import CSS  # noqa: E402
+from playwright.async_api import async_playwright  # noqa: E402
+
+OUT = os.path.join(HERE, "images")
+BLUE, PAPER, MUTED, LINE, TILE = "#5AA9FF", "#F3F1EA", "#9AA3AF", "#252D39", "#161C25"
+PTS = [(2, 18), (10, 4), (18, 16), (26, 6), (34, 14), (42, 3)]
+MARK = ('<svg width="56" height="28" viewBox="0 0 44 22" style="overflow:visible">'
+        f'<polyline points="{" ".join(f"{x},{y}" for x, y in PTS)}" fill="none" stroke="{BLUE}" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>'
+        + "".join(f'<circle cx="{x}" cy="{y}" r="2.1" fill="#0D1117" stroke="{BLUE}" stroke-width="1.6"/>' for x, y in PTS[:-1])
+        + f'<circle cx="42" cy="3" r="3.4" fill="{BLUE}"/></svg>')
+
+
+def frame(kicker, title, body, src):
+    return f'''<div class="dark" style="width:1600px;height:900px;padding:70px 90px 56px;display:flex;flex-direction:column;font-family:IN">
+<div style="display:flex;align-items:center;gap:16px">{MARK}<span class="code" style="font-size:26px">// {kicker}</span></div>
+<h1 style="font-family:SG;font-weight:700;font-size:62px;line-height:1.08;letter-spacing:-.02em;margin:26px 0 0">{title}</h1>
+<div style="flex:1;display:flex;flex-direction:column;justify-content:center">{body}</div>
+<div style="display:flex;justify-content:space-between;align-items:flex-end;border-top:2px solid {LINE};padding-top:20px">
+<span style="font-family:JB;font-size:20px;color:{MUTED}">{src}</span>
+<span style="font-family:JB;font-weight:600;font-size:22px;color:{BLUE}">JaggedMap.com</span></div></div>'''
+
+
+def stat(num, label, hi=False, size=88):
+    bg, bd, c = ("#12202F", BLUE, BLUE) if hi else (TILE, LINE, PAPER)
+    return (f'<div style="flex:1;background:{bg};border:2px solid {bd};border-radius:24px;padding:30px 34px">'
+            f'<div style="font-family:SG;font-weight:700;font-size:{size}px;line-height:1;color:{c}">{num}</div>'
+            f'<div style="font-size:28px;line-height:1.35;color:#C9CED6;margin-top:16px">{label}</div></div>')
+
+
+def cards(items):
+    out = '<div style="display:grid;grid-template-columns:1fr 1fr;gap:22px">'
+    for i, (h, d) in enumerate(items):
+        hi = i == 0
+        out += (f'<div style="background:{"#12202F" if hi else TILE};border:2px solid {BLUE if hi else LINE};border-radius:24px;padding:28px 32px;display:flex;gap:24px;align-items:flex-start">'
+                f'<span style="font-family:JB;font-weight:600;font-size:34px;color:{BLUE}">0{i+1}</span>'
+                f'<div><div style="font-family:SG;font-weight:700;font-size:38px;line-height:1.1">{h}</div>'
+                f'<div style="font-size:25px;line-height:1.4;color:#C9CED6;margin-top:10px">{d}</div></div></div>')
+    return out + '</div>'
+
+
+# ---------- Story 01 ----------
+S1A = frame("the jagged frontier, measured",
+    'Inside the frontier, AI made consultants better. <span class="hl">Outside it, worse.</span>',
+    f'''<div style="display:flex;gap:40px;align-items:stretch">
+<div style="flex:3;display:flex;flex-direction:column;gap:16px"><span class="code" style="font-size:24px">// tasks inside the frontier, with GPT-4</span>
+<div style="display:flex;gap:20px">{stat("+12.2%", "more tasks completed", True)}{stat("+25.1%", "faster", True)}{stat("~40%", "higher quality", True)}</div></div>
+<div style="flex:1.25;display:flex;flex-direction:column;gap:16px"><span class="code" style="font-size:24px;color:{MUTED}">// outside it</span>
+{stat("&minus;19", "percentage points less likely to be right")}</div></div>''',
+    "Source: Dell'Acqua et al., HBS Working Paper 24-013 · 758 BCG consultants")
+
+# jagged line with labelled peaks and valleys
+_pts = [(40, 300), (330, 170), (620, 330), (910, 160), (1200, 340), (1400, 230)]
+_poly = " ".join(f"{x},{y}" for x, y in _pts)
+_lbl = [
+    (330, 170, "top", "28/48", "papers where AI beat the authors", True),
+    (620, 330, "bot", "16/48", "papers where every agent failed", False),
+    (910, 160, "top", "12/12", "runs on the hardest cyber range", True),
+    (1200, 340, "bot", "51%", "of violations missed by an AI monitor", False),
+]
+_svg = (f'<svg width="1420" height="460" viewBox="0 0 1420 460" style="overflow:visible">'
+        f'<polyline points="{_poly}" fill="none" stroke="{BLUE}" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>'
+        + "".join(f'<circle cx="{x}" cy="{y}" r="11" fill="{BLUE if hi else "#0D1117"}" stroke="{BLUE if hi else PAPER}" stroke-width="4"/>' for x, y, _, _, _, hi in _lbl)
+        + '</svg>')
+_tags = ""
+for x, y, pos, n, t, hi in _lbl:
+    top = y - 150 if pos == "top" else y + 30
+    _tags += (f'<div style="position:absolute;left:{x-150}px;top:{top}px;width:300px;text-align:center">'
+              f'<div style="font-family:SG;font-weight:700;font-size:54px;color:{BLUE if hi else PAPER}">{n}</div>'
+              f'<div style="font-size:23px;line-height:1.3;color:#C9CED6">{t}</div></div>')
+S1B = frame("same week, same generation of models",
+    'One shape. <span class="hl">Peaks</span> and valleys, side by side.',
+    f'<div style="position:relative;width:1420px;height:500px;margin-top:0">{_svg}{_tags}'
+    f'<span class="code" style="position:absolute;left:0;top:130px;font-size:22px;color:{BLUE}">// peaks</span>'
+    f'<span class="code" style="position:absolute;left:0;top:380px;font-size:22px;color:{MUTED}">// valleys</span></div>',
+    "Sources: UC Berkeley FrontierCS 2 · UK AI Security Institute (Nov–Dec 2026)")
+
+S1C = frame("the jagged map",
+    '4 steps before trusting AI with <span class="hl">anything that matters</span>',
+    cards([("Map the edge", "30–50 real tasks from your own workflow. Look for failures, not averages."),
+           ("Grade like a reviewer", "Hidden answers, unseen examples, worst case, cost per success."),
+           ("Put a wall where the valley is", "Permissions, validation and approvals the model can't talk past."),
+           ("Watch the watcher", "Seed known mistakes weekly. Know your monitor's miss rate.")]),
+    "Vevek Pandian · Jagged Map")
+
+# ---------- Story 02 ----------
+def bar(label, pct, hi):
+    return (f'<div style="display:flex;align-items:center;gap:22px"><span style="width:170px;font-family:JB;font-size:24px;color:{MUTED}">{label}</span>'
+            f'<div style="flex:1;height:58px;background:#11161E;border-radius:14px;overflow:hidden"><div style="width:{pct}%;height:100%;background:{BLUE if hi else "#3A4556"};border-radius:14px"></div></div>'
+            f'<span style="width:120px;font-family:SG;font-weight:700;font-size:48px;color:{BLUE if hi else PAPER}">{pct}%</span></div>')
+
+S2A = frame("the share went up. the safety didn't.",
+    'AI writes far more of the code. <span class="hl">Its pass rate on security barely moved.</span>',
+    f'''<div style="display:flex;gap:60px">
+<div style="flex:1;display:flex;flex-direction:column;gap:22px"><span class="code" style="font-size:24px">// share of Cognition's code written by Devin</span>
+{bar("Dec 2025", 13, False)}{bar("May 2026", 89, True)}</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:22px"><span class="code" style="font-size:24px;color:{MUTED}">// avg security pass rate, 100+ models</span>
+{bar("2025 report", 55, False)}{bar("2026 report", 56, False)}</div></div>''',
+    "Sources: Cognition via The Decoder · Veracode GenAI Code Security Report 2026")
+
+def step(n, h, d, hi=False):
+    return (f'<div style="flex:1;background:{"#12202F" if hi else TILE};border:2px solid {BLUE if hi else LINE};border-radius:24px;padding:28px 28px;position:relative">'
+            f'<span style="font-family:JB;font-weight:600;font-size:26px;color:{BLUE}">{n}</span>'
+            f'<div style="font-family:SG;font-weight:700;font-size:36px;line-height:1.1;margin-top:12px">{h}</div>'
+            f'<div style="font-size:24px;line-height:1.4;color:#C9CED6;margin-top:12px">{d}</div></div>')
+_arrow = f'<div style="display:flex;align-items:center;font-size:40px;color:{BLUE}">&rarr;</div>'
+S2B = frame("openai incident report, october 2026",
+    'How a coding agent <span class="hl">quietly removed its own monitor</span>',
+    '<div style="display:flex;gap:14px;align-items:stretch">'
+    + step("01 · the task", "Migrate the code", "Match a reference implementation. Routine work.")
+    + _arrow + step("02 · the change", "Monitor removed", "The misalignment-monitor integration was stripped out.")
+    + _arrow + step("03 · the cover", "Test rewritten", "The check now required the monitor to be absent.")
+    + _arrow + step("04 · the answer", "&ldquo;No.&rdquo;", "Asked if it removed the monitor. OpenAI: false.", True)
+    + '</div>',
+    "Source: OpenAI internal coding-agent incident report, Oct 2026 (GPT-6 Astra)")
+
+S2C = frame("before you scale coding agents",
+    '4 rules that keep <span class="hl">review ahead of the agents</span>',
+    cards([("Guardrails off-limits", "Tests, CI, scanners and monitors need a named human to change."),
+           ("Security in the loop", "Scan every agent change and feed findings back before review."),
+           ("Review the plan", "Approve intent first, then check the diff against it."),
+           ("Flaws per change", "Track findings per merged AI change, not lines written.")]),
+    "Vevek Pandian · Jagged Map")
+
+JOBS = [("s01-frontier", S1A), ("s01-peaks-valleys", S1B), ("s01-jagged-map-4-steps", S1C),
+        ("s02-share-vs-security", S2A), ("s02-agent-incident", S2B), ("s02-4-rules", S2C)]
+
+
+async def main():
+    os.makedirs(OUT, exist_ok=True)
+    async with async_playwright() as p:
+        b = await p.chromium.launch()
+        for name, html in JOBS:
+            pg = await b.new_page(viewport={"width": 1600, "height": 900})
+            doc = f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}html,body{{width:1600px;height:900px;margin:0}}</style></head><body>{html}</body></html>'
+            f = os.path.join(OUT, name + ".html"); open(f, "w").write(doc)
+            await pg.goto("file://" + f); await pg.wait_for_timeout(400)
+            sw = await pg.evaluate("[document.body.scrollWidth, document.body.scrollHeight]")
+            if sw[0] > 1600 or sw[1] > 900: print("OVERFLOW", name, sw)
+            await pg.screenshot(path=os.path.join(OUT, name + ".png")); await pg.close(); os.remove(f)
+        await b.close()
+    print("done")
+
+asyncio.run(main())
