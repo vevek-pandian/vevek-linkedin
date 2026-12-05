@@ -1,5 +1,7 @@
 # X (Twitter) playbook: @vevek_pandian
 
+Read `toolkit/VIRAL.md` too: how X ranks posts in 2026 and the pre-publish checklist.
+
 Every LinkedIn post that goes out (morning run and evening run) is also published to X, at the same moment, with the same design. Updated 5 Dec 2026 for X Plus (long posts). Researched December 2026; refresh this file on the first Sunday of each month (weekly review).
 
 ## Channel

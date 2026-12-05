@@ -11,6 +11,7 @@ Everything a fresh session needs is in this repo:
 | `toolkit/cards/make_cards.py` + `toolkit/cards/examples/` | Post image cards, 1080×1350 PNG. Copy the script, replace the `cards[...]` entries, run it. Output goes to `images/`. |
 | `toolkit/carousel/make_carousel.py` + `toolkit/carousel/specs/example-v2.json` | Carousels (design v2). Write a JSON spec in `toolkit/carousel/specs/<NN-topic>.json` (copy the example, which shows every slide type), then run `python3 toolkit/carousel/make_carousel.py toolkit/carousel/specs/<NN-topic>.json carousels/Carousel_N_Topic.pdf`. Use `toolkit/carousel/<NN-topic>/1.png` as the thumbnail. |
 | `templates/video/engine.py` + `templates/video/specs/` | Videos. Write a new spec next to the others (NAME, TAG, SOURCE, SEED, MUSIC, SCENES), then run `cd templates/video && python3 engine.py <spec> stills` and check the stills in `build/<NAME>/`. Then run `python3 engine.py <spec> full`. Output goes to `videos/<NAME>.mp4`. |
+| `toolkit/VIRAL.md` | **What makes posts travel on LinkedIn and X** (2026 research + our own data). Read it before writing every post and score the draft with its pre-publish checklist (publish at 15+/20). |
 | `toolkit/X.md` | **X (Twitter) playbook.** Every LinkedIn post is also published to X (@vevek_pandian) at the same moment, same design: long single post by default (X Plus), 6–7 post thread on Saturday mornings. |
 | `toolkit/log/build_log.py`, `add_row.py` | The content log. `python3 toolkit/log/add_row.py '<json list of 10 fields>'`, then `python3 toolkit/log/build_log.py`. This writes `logs/Vevek_LinkedIn_Content_Log.xlsx` and `logs/linkedin-content-log.md`. |
 
@@ -40,6 +41,7 @@ The evening run follows the same steps below, with these differences:
 - UAE stories are not required in the evening run. Skip the "#UAE" tag unless the story is about the UAE.
 - **The evening run is selective: post on roughly 3–4 nights a week, not every night.** Reach per post fell by about two-thirds when we moved to two posts a day (Nov 2026 Buffer data), so a second post must earn its slot. Post only when the story is genuinely strong (a major company or lab, a surprising real number, or broad stakes for US tech leaders and engineers) AND at least 8 hours have passed since the last post. Count this week's (Mon–Sun) evening rows in the log: once 4 have gone out, skip unless the story is exceptional. On a skip, publish nothing, save any draft under `drafts/<date>-evening/`, push, add no log row, and send no notification.
 - Two posts a day is the maximum. If a manual post already went out within the previous 8 hours, skip the evening post.
+- **X-only post on skip nights:** when the evening LinkedIn post skips, the evening run still posts one short X-only take (under 280 characters, no image, no link, 1 hashtag) on the day's most viral AI story, written for replies (see `toolkit/VIRAL.md` §3). Skip it too only if nothing strong happened or an X post went out in the last 6 hours. Log it with format "X-only short" and "Delivered in" "Buffer X only".
 
 ## Run fully automatically
 
