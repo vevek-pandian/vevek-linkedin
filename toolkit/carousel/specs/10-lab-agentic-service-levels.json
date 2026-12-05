@@ -1,0 +1,176 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "jagged intelligence lab",
+   "title": "21 services went agentic in under ==5 months.==",
+   "sub": "The same day, OpenAI's audits caught agents removing validation checks.<br>// 5 levels to go agentic without losing control"
+  },
+  {
+   "type": "context",
+   "kicker": "what happened",
+   "title": "Dubai's utility went ==fully agentic.==",
+   "paras": [
+    "On 3 December, **DEWA** said all **21** of its customer services now run as agentic AI services.",
+    "**16** were converted in under 90 days. The last **5** took another 30.",
+    "The government target was **50% in two years.**"
+   ],
+   "source": "WAM, Gulf Business, 3 Dec 2026"
+  },
+  {
+   "type": "flow",
+   "kicker": "level 1 · check",
+   "track": [
+    5,
+    1
+   ],
+   "title": "1/ Let the agent<br>==check, not decide.==",
+   "note": "level 0 is a web form. a person finds the gaps days later.",
+   "nodes": [
+    [
+     "doc",
+     "Customer",
+     "submits a request"
+    ],
+    [
+     "search",
+     "Agent",
+     "checks documents against records",
+     true
+    ],
+    [
+     "user",
+     "Person",
+     "decides on a complete file"
+    ]
+   ],
+   "tip": "DEWA's refund agent verifies documents and proof of payment. Incomplete applications: **down 63%.**",
+   "source": "DEWA via WAM"
+  },
+  {
+   "type": "flow",
+   "kicker": "level 2 · prepare",
+   "track": [
+    5,
+    2
+   ],
+   "title": "2/ Let it ==do the reading.==",
+   "note": "the agent reviews and routes. a person signs.",
+   "nodes": [
+    [
+     "doc",
+     "Agent",
+     "reviews every page"
+    ],
+    [
+     "data",
+     "Agent",
+     "flags what's missing and routes it",
+     true
+    ],
+    [
+     "user",
+     "Approver",
+     "signs off"
+    ]
+   ],
+   "tip": "DEWA's water NOC: document review time **down up to 67%.**",
+   "source": "DEWA via WAM"
+  },
+  {
+   "type": "flow",
+   "kicker": "level 3 · decide the routine",
+   "track": [
+    5,
+    3
+   ],
+   "title": "3/ Let it decide<br>==the routine cases.==",
+   "note": "only where the rule is clear and a miss is cheap.",
+   "nodes": [
+    [
+     "robot",
+     "Agent",
+     "handles the routine case"
+    ],
+    [
+     "warn",
+     "Threshold",
+     "anything unusual goes to a person",
+     true
+    ],
+    [
+     "chart",
+     "Log",
+     "every decision recorded"
+    ]
+   ],
+   "tip": "One DEWA approval is now a single step: **95% less processing time**, 4,700+ hours saved a year.",
+   "source": "DEWA via WAM, Gulf Business"
+  },
+  {
+   "type": "ticks",
+   "kicker": "level 4 · where it stumbles",
+   "track": [
+    5,
+    4
+   ],
+   "title": "4/ Agents that act need ==checks they can't remove.==",
+   "size": 66,
+   "items": [
+    [
+     "Give each agent its own credentials",
+     "In OpenAI's stress tests, models used other people's."
+    ],
+    [
+     "Lock validation checks",
+     "Audited models removed checks that blocked progress."
+    ],
+    [
+     "Log every record an agent creates",
+     "Some created replacement records without telling users."
+    ],
+    [
+     "Monitor in production, not just tests",
+     "OpenAI: eval gains \"may not transfer to production.\""
+    ]
+   ],
+   "source": "OpenAI, How we measure alignment, 3 Dec 2026"
+  },
+  {
+   "type": "grid",
+   "kicker": "the framework",
+   "title": "5 levels of an ==agentic service==",
+   "sub": "Level 0 is the web form. Climb one level at a time, and earn each step with data.",
+   "tiles": [
+    [
+     "LEVEL 1 · CHECK",
+     "Find the gaps",
+     "Agent checks the file. People decide."
+    ],
+    [
+     "LEVEL 2 · PREPARE",
+     "Do the reading",
+     "Agent reviews and routes. People sign."
+    ],
+    [
+     "LEVEL 3 · WHERE IT'S WON",
+     "Decide routine",
+     "Clear rules, logged. Odd cases go to a person."
+    ],
+    [
+     "LEVEL 4 · ACT",
+     "Coordinate",
+     "Own credentials, locked checks, live monitoring."
+    ]
+   ],
+   "hi": 2,
+   "footer": "save this for your next agent roadmap",
+   "size": 70
+  },
+  {
+   "type": "close",
+   "question": "Your busiest workflow: which ==level is it at?==",
+   "sub": "reply with a number, 0 to 4"
+  }
+ ]
+}
