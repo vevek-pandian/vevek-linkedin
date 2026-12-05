@@ -56,6 +56,8 @@ Check this before writing new posts. Do not repeat a topic key unless there is g
 | 50 | 2026-12-05 | 2026-12-05 11:13 (posted now, one-off) | Text + image | $45 billion out. $35 billion in. The world's best-known AI company just hit the hardest lesson in tech. | [H1] OpenAI cash burn vs revenue: capability vs unit economics | Jagged Intelligence | Posted via Buffer |
 | 51 | 2026-12-05 | 2026-12-05 15:33 (posted now, X only) | X long post + image card | $26B in May. $78B in December. | [H8] Cognition $78B (tripled since May) vs AI-code security gap: 49% AI code, 3.4x vulnerable-code rate, ~44% flawed tasks | Jagged Map | Posted via Buffer |
 | 52 | 2026-12-05 | 2026-12-05 21:45 (scheduled, X only) | X-only short | OpenAI says its AI just disproved the smooth 4D Poincaré conjecture, open for decades. | [H2] OpenAI claims disproof of smooth 4D Poincaré conjecture; unverified by topologists; verification is the new bottleneck | Jagged Map | Scheduled via Buffer |
+| 53 | 2026-12-06 | 2026-12-08 17:00 (Medium, scheduled) | Medium story (1,260 words, 5 images) | Your AI Bought the Wrong Thing. Your Bank Says That's Your Problem. | [Medium] AI shopping agents vs new bank terms (Wells Fargo AT YOUR OWN RISK) | Jagged Intelligence | Scheduled on Medium (Jagged Map) |
+| 54 | 2026-12-06 | 2026-12-10 17:00 (Medium, scheduled) | Medium story (1,155 words, 5 images) | AI Isn't Coming for Your Job. It's Coming for Your First One. | [Medium] AI and entry-level jobs: hiring overall, juniors hit hardest | Career & lessons | Scheduled on Medium (Jagged Map) |
 
 ## Ideas backlog (researched, not yet used; re-verify before use)
 
