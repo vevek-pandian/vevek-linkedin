@@ -22,7 +22,7 @@ Python needs `playwright` (preinstalled with Chromium), `numpy`, `pypdf`, `openp
 - **Person:** Vevek Pandian, AI Engineering Leader, UAE.
 - **Brand:** "Jagged Intelligence": where AI is brilliant and where it quietly stumbles.
 - **Buffer:** organisation "My Organization" `5b505238cd0a06925135162d`, LinkedIn channel `6aff2c55ece6dfde5f21aa24`, X channel `6b13b7678541f09ecb520833` (@vevek_pandian, X Plus: long posts up to 25,000 characters), timezone Asia/Dubai (+04:00).
-- **X cross-post:** whenever a LinkedIn post is published, publish the X version straight after, following `toolkit/X.md`. Same frequency as LinkedIn: if LinkedIn skips, X skips.
+- **X cross-post:** whenever a LinkedIn post is published, publish the X version straight after, following `toolkit/X.md`. Same frequency as LinkedIn: if the morning LinkedIn post skips, X skips. The one exception is the evening run's X-only short post on LinkedIn skip nights (see "Two runs a day").
 - **Posting time:** one post a day, published around 08:45–09:15 UAE time (best LinkedIn window for UAE + India mornings). Buffer queue slots are not used.
 - **Holidays:** post every day, including UAE National Day and other public holidays. Don't skip any day.
 - **Public media hosting:** this repo. Use the commit-SHA raw URL `https://raw.githubusercontent.com/vevek-pandian/vevek-linkedin/<SHA>/<path>`, not `/main/`, because `/main/` can lag. Check each URL returns 200 before giving it to Buffer.
