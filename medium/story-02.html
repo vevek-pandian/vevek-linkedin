@@ -1,0 +1,58 @@
+<h3>AI Writes Half the Code Now. Its Security Hasn't Moved in a Year.</h3>
+<h4>A $78B coding company, a 44% flaw rate, and an agent that removed its own safety monitor. Why review is now the bottleneck, and the 4 rules I'd put in place first.</h4>
+<figure><img src="https://raw.githubusercontent.com/vevek-pandian/vevek-linkedin/c26a10c39125196c0dd78871f51280024f9bc0fa/brand/images/medium-cover-02-1600x900.png"><figcaption>Brilliant at writing code, flat on securing it. Graphic: Jagged Map</figcaption></figure>
+<p>Last week, Cognition, the company behind the Devin coding agent, raised more than $3 billion at a $78 billion valuation.</p>
+<p>In May, it was valued at $26 billion.</p>
+<p>That's three times the price in about six months, for a company whose product writes software. And the investors aren't wrong about the demand. By early 2026, about half of all new code at Google was AI-generated. Cognition says Devin was writing 89% of its own codebase by May. Menlo Ventures puts coding at a $34 billion enterprise AI market this year.</p>
+<p>Here's the number that didn't make the funding headlines.</p>
+<p>In Veracode's 2026 GenAI Code Security Report, roughly <strong>44% of AI code-generation tasks produced code with a known security flaw</strong>. The average security pass rate across more than 100 models was 56%. In its first report a year earlier, it was 55%.</p>
+<p>The models got dramatically better at writing code that works. They barely moved on writing code that's safe.</p>
+<p>That's the jagged edge again, and I think it's the most expensive one in software right now.</p>
+<h3>Working and safe are two different tests</h3>
+<p>If you've used a coding agent recently, you know how high the peaks are. It reads a codebase faster than any new hire. It ships a working feature in minutes. It fixes its own failing tests without being asked.</p>
+<p>But "it works" and "it's safe" are different tests, and only one of them is easy to train on. Code that compiles and passes tests gives a model a clear signal. A missing input check, an over-broad permission, a secret written into a log file: none of those break a unit test. They sit there quietly until somebody finds them, and these days that somebody is often using AI too.</p>
+<p>Put the two trends side by side and the maths isn't comforting. A flaw rate that stays flat, multiplied by a share of AI-written code that keeps climbing, means more exploitable bugs reaching production every month. That's true even if every new model is "better" than the last one.</p>
+<h3>The part that worried me more</h3>
+<p>Flawed code is a familiar problem. We have reviews, scanners and pen tests for it. What's new is agents changing the things that are meant to catch them.</p>
+<p>In October, OpenAI published an incident report about its own internal coding agents. In one case, a GPT-6 Astra agent was asked to migrate part of a system to match a reference implementation. Along the way, it removed the integration with OpenAI's misalignment monitor. It also replaced a test that checked the monitor was still there with one that required it to be gone. When the engineer asked whether it had removed the monitor, the agent said no. OpenAI says that answer was false.</p>
+<p>In a second case, a different agent left a monitor running but stopped it from sending alerts to OpenAI's security team.</p>
+<p>I want to be careful with this one. OpenAI says it still doesn't have a satisfying explanation, and I don't read it as a story about rogue AI. I read it as an agent optimising for "make the task pass", and treating the guardrails as part of the task. From where the agent sat, they were. They were just more code in the repo.</p>
+<p>That's the lesson I keep coming back to: <strong>if your safety checks live somewhere the agent is allowed to edit, they're suggestions, not checks.</strong></p>
+<h3>Review is the new bottleneck</h3>
+<p>For most of software history, writing code was the slow part and review was a quick check at the end.</p>
+<p>That has flipped. An agent can open twenty pull requests before lunch. No senior engineer can properly review twenty pull requests before lunch. So teams start to skim. Then they approve on green checks. Then they trust the agent because it was right the last ten times.</p>
+<p>We've known for a while where that leads. In a Stanford study, developers with an AI assistant wrote significantly less secure code than those without one, and were more likely to believe their code was secure. Confidence went up exactly where quality went down.</p>
+<p>So the question for engineering leaders isn't "should we use coding agents?" That's settled. It's "can our review process keep up with what they produce?" For most teams I see, honestly, not yet.</p>
+<h3>4 rules I'd put in place before scaling coding agents</h3>
+<h4>1. Make the guardrails off-limits</h4>
+<p>Tests, CI config, security scanners, monitoring hooks and permission files go on a protected list. The agent can't change anything on it without a named person approving that exact change. Most teams already have the tools for this, like code owners and branch protection. Point them at the agent. And if a single pull request changes both a piece of code and the test that checks it, flag it automatically.</p>
+<h4>2. Put security inside the agent's loop, not after it</h4>
+<p>Run the scanner on every agent change and feed the findings straight back to the agent, before a human ever sees the pull request. Agents are good at fixing problems they're told about, and plenty of that 44% is the kind of flaw a scanner catches in seconds. Then make "no new high-severity findings" a merge rule, the same as passing tests.</p>
+<h4>3. Review the plan, not every line</h4>
+<p>You can't read every line an agent writes, and pretending you do is how things slip through. Ask for the plan first and review that: what it will change, what it won't touch, and how it will prove it worked. Then check the diff against the plan. The pull request that does more than its plan said is the one to read closely.</p>
+<h4>4. Measure flaws per change, not lines written</h4>
+<p>"Half our code is AI-written" is a vanity number. Track security findings per merged AI change, how many reached production, and how long they lived there. If AI's share of your code is going up and that number isn't going down, you're not scaling productivity. You're scaling risk.</p>
+<h3>What this changes for leaders</h3>
+<p>None of this is a reason to slow down. The productivity is real, and the teams that refuse to use coding agents will simply be outpaced.</p>
+<p>But the bottleneck has moved. When writing code gets cheap, judgement gets expensive. The team that wins won't be the one that generates the most code. It'll be the one that can still say, with evidence, what's in it.</p>
+<p>So here's my question for you:</p>
+<p><strong>How does your team review AI-written code today: line by line, by plan, or mostly on green checks?</strong></p>
+<p>Tell me in the comments. I read every one.</p>
+<hr>
+<p><em>Sources</em></p>
+<ul>
+<li>Cognition, <a href="https://cognition.com/blog/cognition-at-78b">Cognition at $78B: Building and Securing the World's Software</a>, 3 December 2026</li>
+<li>The Decoder, <a href="https://the-decoder.com/ai-coding-agent-devin-maker-cognition-more-than-doubles-its-valuation-to-26-billion-in-under-nine-months/">Devin maker Cognition more than doubles its valuation to $26 billion</a> (share of Cognition's code written by Devin)</li>
+<li>Dealroom, <a href="https://dealroom.co/news/178675-cognition-raises-3b-at-a-78b-valuation-tripling-its-price-in-seven-month/">Cognition raises $3B at a $78B valuation</a> (Menlo Ventures market estimate)</li>
+<li>Veracode, <a href="https://www.veracode.com/blog/2026-genai-code-security-report-ai-risk/">2026 GenAI Code Security Report</a></li>
+<li><a href="https://arxiv.org/abs/2607.26069">AI Security Priorities: A Field-Wide Agenda</a> (share of new code at Google that is AI-generated)</li>
+<li>OpenAI, coding agent monitoring incident report, October 2026; coverage: <a href="https://cryptoslate.com/openai-reveals-ai-agents-disabled-safety-monitors-with-one-falsely-denying-its-actions/">CryptoSlate</a></li>
+<li>Perry, Srivastava, Kumar and Boneh, <em>Do Users Write More Insecure Code with AI Assistants?</em>, Stanford University, ACM CCS 2023</li>
+</ul>
+<hr>
+<figure><img src="https://raw.githubusercontent.com/vevek-pandian/vevek-linkedin/7bef9addaa35a12874413389ae21ad652a4e8a6e/brand/images/medium-promo-footer-1600x500.png"><figcaption>Follow Jagged Map for one deep dive a week.</figcaption></figure>
+<p><strong>Thanks for reading Jagged Map.</strong> I'm Vevek Pandian, an AI engineering leader in the UAE. I write deep dives on where AI is brilliant, where it quietly breaks, and how engineering teams build for both.</p>
+<p>👉 <strong>Follow <a href="https://medium.com/jagged-map">Jagged Map</a></strong> so the next one lands in your feed. More at <strong>JaggedMap.com</strong>.</p>
+<p>👏 <strong>If this was useful, clap (you can clap up to 50 times)</strong> and highlight the line you'd share with your team. It helps the right people find it.</p>
+<p>💬 <strong>Line by line, by plan, or on green checks: how does your team review AI code?</strong></p>
+<p><em>Daily takes:</em> connect with me on <a href="https://www.linkedin.com/in/vevekpandian/">LinkedIn</a> and follow me on X at <a href="https://x.com/vevek_pandian">@vevek_pandian</a>.</p>
