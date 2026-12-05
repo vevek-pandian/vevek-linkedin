@@ -94,7 +94,13 @@ MHEADBG = f'''<div class="dark" style="width:2000px;height:1000px;position:relat
 <div style="position:absolute;left:0;top:0;width:1150px;height:1000px;background:linear-gradient(90deg,#0D1117 55%,rgba(13,17,23,0))"></div>
 <span style="position:absolute;right:130px;bottom:90px;font-family:JB;font-weight:600;font-size:34px;color:#5AA9FF">JaggedMap.com</span></div>'''
 
+# Medium publication header as Medium displays it: a wide strip (~8:1). Mark small and vertically centred on the right.
+MSTRIP = f'''<div class="dark" style="width:3000px;height:375px;position:relative;overflow:hidden">
+<div style="position:absolute;right:260px;top:50%;transform:translateY(-50%);opacity:.6">{mark(360, stroke=1.8)}</div>
+<span style="position:absolute;right:270px;bottom:34px;font-family:JB;font-weight:600;font-size:30px;color:#5AA9FF;opacity:.9">JaggedMap.com</span></div>'''
+
 JOBS = [
+    ("medium-header-strip-3000x375", MSTRIP, 3000, 375, 1, False),
     ("medium-header-bg-2000x1000", MHEADBG, 2000, 1000, 1, False),
     ("linkedin-profile-banner-1584x396", LI, 1584, 396, 1, False),
     ("linkedin-profile-banner-3168x792", LI, 1584, 396, 2, False),
