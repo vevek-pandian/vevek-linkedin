@@ -1,0 +1,432 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+.ji{display:flex;flex-direction:column;gap:var(--cds-gap-xl);font-family:var(--font-anthropic-sans);color:var(--color-fg)}
+.ji-head{display:flex;flex-direction:column;gap:var(--cds-gap-sm)}
+.ji-kicker{font-size:var(--cds-font-size-caption);letter-spacing:.12em;text-transform:uppercase;color:var(--color-fg-muted);margin:0}
+.ji-title{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);line-height:1.15;margin:0}
+.ji-take{font-size:var(--cds-font-size-heading);line-height:1.45;margin:0;max-width:62ch}
+.ji-note{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:0}
+.ji-sec{display:flex;flex-direction:column;gap:var(--cds-gap-md)}
+.ji-h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0}
+.ji-sub{font-size:var(--cds-font-size-body);color:var(--color-fg-muted);margin:0}
+.ji-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:var(--cds-gap-md)}
+.ji-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);display:flex;flex-direction:column;gap:var(--cds-gap-xs);min-width:0}
+.ji-card .lab{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:0}
+.ji-card .big{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);font-variant-numeric:tabular-nums;line-height:1.1;margin:0;white-space:nowrap}
+.ji-card .chg{font-size:var(--cds-font-size-caption);font-variant-numeric:tabular-nums;margin:0}
+.chg.up{color:var(--color-ok)}.chg.down{color:var(--color-bad)}.chg.flat{color:var(--color-fg-muted)}
+.ji-grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:var(--cds-gap-lg)}
+.ji-panel{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);display:flex;flex-direction:column;gap:var(--cds-gap-sm);min-width:0}
+.ji-chart{position:relative;min-height:230px;width:100%}
+.ji-chart svg{display:block;width:100%;overflow:visible}
+.ji-chart .axis text{fill:var(--cds-text-secondary);font-size:var(--cds-font-size-caption);font-family:var(--font-anthropic-sans)}
+.ji-chart .axis path,.ji-chart .axis line{stroke:var(--cds-chart-axis)}
+.ji-chart .grid line{stroke:var(--cds-chart-grid)}
+.ji-chart .grid path{display:none}
+.ji-chart .lbl{fill:var(--color-fg);font-size:var(--cds-font-size-caption);font-variant-numeric:tabular-nums}
+.ji-tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:var(--cds-pad-sm) var(--cds-pad-md);font-size:var(--cds-font-size-caption);line-height:1.4;white-space:nowrap;z-index:2}
+.ji-tip b{display:block}
+.ji-legend{display:flex;flex-wrap:wrap;gap:var(--cds-gap-md);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.ji-legend span{display:inline-flex;align-items:center;gap:6px}
+.ji-legend i{width:10px;height:10px;border-radius:2px;display:inline-block}
+.ji-err{font-size:var(--cds-font-size-body);color:var(--color-fg-muted);margin:0}
+.ji-tablewrap{overflow-x:auto}
+.ji-table{width:100%;border-collapse:collapse;font-size:var(--cds-font-size-body);font-variant-numeric:tabular-nums}
+.ji-table th{text-align:left;font-weight:var(--cds-font-weight-medium);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);padding:var(--cds-pad-sm);border-bottom:1px solid var(--color-border-line);white-space:nowrap}
+.ji-table td{padding:var(--cds-pad-sm);border-bottom:1px solid var(--color-border-line);vertical-align:top}
+.ji-table td.num,.ji-table th.num{text-align:right;white-space:nowrap}
+.ji-table td.hook{min-width:240px}
+.ji-pill{display:inline-block;font-size:var(--cds-font-size-caption);padding:2px 8px;border-radius:999px;border:1px solid var(--color-border-line);white-space:nowrap}
+.ji-lessons{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:var(--cds-gap-md)}
+.ji-lesson{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);display:flex;flex-direction:column;gap:var(--cds-gap-sm)}
+.ji-lesson .k{font-size:var(--cds-font-size-caption);font-weight:var(--cds-font-weight-medium);text-transform:uppercase;letter-spacing:.08em;margin:0}
+.ji-lesson .k.Win{color:var(--color-ok)}.ji-lesson .k.Fix{color:var(--color-bad)}.ji-lesson .k.Test{color:var(--color-warn)}
+.ji-lesson p{margin:0;line-height:1.45}
+.ji-lesson .act{color:var(--color-fg-muted);font-size:var(--cds-font-size-body)}
+.ji-plan{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:var(--cds-gap-sm);line-height:1.45}
+.ji-seg{display:inline-flex;border:1px solid var(--color-border-line);border-radius:999px;overflow:hidden;align-self:flex-start}
+.ji-seg button{font:inherit;font-size:var(--cds-font-size-caption);background:transparent;color:var(--color-fg-muted);border:0;padding:6px 14px;cursor:pointer}
+.ji-seg button[aria-pressed="true"]{background:var(--color-fg);color:var(--color-bg)}
+</style>
+
+<div class="ji">
+  <header class="ji-head" id="top">
+    <p class="ji-kicker">Jagged Intelligence · LinkedIn + X</p>
+    <h1 class="ji-title">Weekly performance and learning loop</h1>
+    <p class="ji-take dash-skeleton" data-draw="takeaway">—</p>
+    <p class="ji-note">Live from Buffer each time you open this page. Buffer refreshes post metrics about once a day, so the newest posts start near zero. Weeks run Monday to Sunday, UAE time.</p>
+  </header>
+
+  <section class="ji-sec" id="this-week">
+    <h2 class="ji-h2">Last 7 days vs the 7 before</h2>
+    <div class="ji-cards">
+      <div class="ji-card" id="card-li-impr"><p class="lab">LinkedIn impressions</p><p class="big dash-skeleton" data-draw="k_li_impr" data-source="kpi" data-field="li_impr" data-row="0">—</p><p class="chg" data-draw="c_li_impr" data-source="kpi" data-field="li_impr_chg" data-row="0">—</p></div>
+      <div class="ji-card" id="card-li-reach"><p class="lab">LinkedIn reach</p><p class="big dash-skeleton" data-draw="k_li_reach" data-source="kpi" data-field="li_reach" data-row="0">—</p><p class="chg" data-draw="c_li_reach" data-source="kpi" data-field="li_reach_chg" data-row="0">—</p></div>
+      <div class="ji-card" id="card-li-eng"><p class="lab">LinkedIn reactions + comments</p><p class="big dash-skeleton" data-draw="k_li_eng" data-source="kpi" data-field="li_eng" data-row="0">—</p><p class="chg" data-draw="c_li_eng" data-source="kpi" data-field="li_eng_chg" data-row="0">—</p></div>
+      <div class="ji-card" id="card-li-per"><p class="lab">LinkedIn impressions per post</p><p class="big dash-skeleton" data-draw="k_li_per" data-source="kpi" data-field="li_per_post" data-row="0">—</p><p class="chg" data-draw="c_li_per" data-source="kpi" data-field="li_per_post_chg" data-row="0">—</p></div>
+      <div class="ji-card" id="card-x-impr"><p class="lab">X impressions</p><p class="big dash-skeleton" data-draw="k_x_impr" data-source="kpi" data-field="x_impr" data-row="0">—</p><p class="chg" data-draw="c_x_impr" data-source="kpi" data-field="x_impr_chg" data-row="0">—</p></div>
+      <div class="ji-card" id="card-posts"><p class="lab">Posts published (LinkedIn / X)</p><p class="big dash-skeleton" data-draw="k_posts" data-source="kpi" data-field="posts" data-row="0">—</p><p class="chg flat">last 7 days</p></div>
+    </div>
+  </section>
+
+  <section class="ji-sec" id="trend">
+    <h2 class="ji-h2">Week by week</h2>
+    <p class="ji-sub">Impressions per post each week. Per post, so a busier week doesn't look better just for posting more.</p>
+    <div class="ji-panel">
+      <div class="ji-seg" role="group" aria-label="Metric">
+        <button type="button" data-metric="per" aria-pressed="true">Impressions per post</button>
+        <button type="button" data-metric="impr" aria-pressed="false">Total impressions</button>
+        <button type="button" data-metric="eng" aria-pressed="false">Reactions + comments</button>
+      </div>
+      <div class="ji-legend"><span><i style="background:var(--dash-c0)" data-draw="sw0"></i>LinkedIn</span><span><i data-draw="sw1"></i>X</span></div>
+      <div class="ji-chart" id="weekly-chart" data-draw="weekly" data-source="weekly"></div>
+    </div>
+  </section>
+
+  <section class="ji-sec" id="what-works">
+    <h2 class="ji-h2">What works on LinkedIn</h2>
+    <p class="ji-sub">Median impressions per post over the last 60 days. Median, so one viral post doesn't skew it. The number after each bar is how many posts it's based on.</p>
+    <div class="ji-grid2">
+      <div class="ji-panel" id="by-format"><h3 class="ji-h2">By format</h3><div class="ji-chart" data-draw="format" data-source="byformat"></div></div>
+      <div class="ji-panel" id="by-slot"><h3 class="ji-h2">By time slot (UAE)</h3><div class="ji-chart" data-draw="slot" data-source="byslot"></div></div>
+      <div class="ji-panel" id="by-day"><h3 class="ji-h2">By weekday</h3><div class="ji-chart" data-draw="weekday" data-source="byday"></div></div>
+      <div class="ji-panel" id="by-tags"><h3 class="ji-h2">By number of hashtags</h3><div class="ji-chart" data-draw="tags" data-source="bytags"></div></div>
+    </div>
+  </section>
+
+  <section class="ji-sec" id="top-posts">
+    <h2 class="ji-h2">Top posts, last 30 days</h2>
+    <p class="ji-sub">Ranked by impressions. Both platforms.</p>
+    <div class="ji-panel ji-tablewrap">
+      <table class="ji-table" data-source="top" data-row-key="id">
+        <thead><tr><th data-field="day">Date</th><th data-field="platform">Where</th><th data-field="format">Format</th><th data-field="hook">Hook</th><th class="num" data-field="impressions">Impr.</th><th class="num" data-field="reach">Reach</th><th class="num" data-field="reactions">React.</th><th class="num" data-field="comments">Comm.</th><th class="num" data-field="eng_rate">Eng.</th></tr></thead>
+        <tbody data-draw="toprows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="ji-sec" id="learning-loop">
+    <h2 class="ji-h2">Learning loop</h2>
+    <p class="ji-sub" data-draw="reviewweek" data-source="lessons">—</p>
+    <div class="ji-lessons" data-draw="lessons" data-source="lessons"></div>
+    <div class="ji-grid2">
+      <div class="ji-panel" id="next-week"><h3 class="ji-h2">This week's plan</h3><p class="ji-sub">The daily and evening posts read and follow this.</p><ol class="ji-plan" data-draw="plan" data-source="plan"></ol></div>
+      <div class="ji-panel ji-tablewrap" id="hall-of-fame"><h3 class="ji-h2">Hook hall of fame</h3>
+        <table class="ji-table" data-source="hooks" data-row-key="hook">
+          <thead><tr><th data-field="hook">Hook</th><th data-field="formula">Formula</th><th class="num" data-field="reach">Reach</th><th class="num" data-field="engagement">Eng.</th></tr></thead>
+          <tbody data-draw="hookrows"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <details class="ji-sec" id="definitions"><summary class="ji-sub">How these numbers are worked out</summary>
+    <p class="ji-sub">Impressions: times a post was shown. Reach: unique people who saw it (LinkedIn only). Engagement rate: Buffer's figure, interactions divided by views. Format comes from the post's attachment: PDF document = carousel, image = image card, video = video. Time slot: morning is before 2pm UAE, evening is 6pm or later. Posts younger than about a day may still read zero until Buffer refreshes.</p>
+  </details>
+</div>
+
+<script>
+// ---------- data: live posts from Buffer ----------
+dash.loader('posts', {
+  description: 'Turns Buffer posts (with metrics) into one row per post, paging up to 300 posts.',
+  fn: async ({answer, items, call, args}) => {
+    const pick = (a) => { const arr = Array.isArray(a) ? a : [a]; return arr.find((x) => x && typeof x === 'object' && x.edges) || null; };
+    let page = pick(items && items.length ? items : answer);
+    if (!page) { const e = (Array.isArray(items) ? items : [answer]).find((x) => x && x.error); throw new Error(e ? (e.error.message || String(e.error)) : 'Buffer returned no posts'); }
+    const edges = [...page.edges];
+    let n = 1, truncated = false;
+    while (page.pageInfo && page.pageInfo.hasNextPage) {
+      if (n >= 3) { truncated = true; break; }
+      const next = pick(await call('list_posts', {...args, after: page.pageInfo.endCursor}, {items: true}));
+      if (!next) break;
+      page = next; edges.push(...next.edges); n++;
+    }
+    const DAYS = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+    const rows = edges.map(({node: p}) => {
+      const m = {}; (p.metrics || []).forEach((x) => { m[x.type] = x.value; });
+      const t = new Date(p.sentAt || p.dueAt);
+      const u = new Date(t.getTime() + 4 * 3600e3);
+      const dow = u.getUTCDay();
+      const mon = new Date(Date.UTC(u.getUTCFullYear(), u.getUTCMonth(), u.getUTCDate() - ((dow + 6) % 7)));
+      const h = u.getUTCHours();
+      const a = (p.assets || [])[0];
+      const format = !a ? 'Text' : a.type === 'document' ? 'Carousel' : a.type === 'video' ? 'Video' : (p.assets.length > 1 ? 'Image set' : 'Image card');
+      const text = p.text || '';
+      return {
+        id: p.id,
+        platform: p.channelService === 'linkedin' ? 'LinkedIn' : p.channelService === 'twitter' ? 'X' : p.channelService,
+        sent: t.toISOString(),
+        day: u.toISOString().slice(0, 10),
+        week: mon.toISOString().slice(0, 10),
+        weekday: DAYS[dow],
+        slot: h < 14 ? 'Morning' : h >= 18 ? 'Evening' : 'Afternoon',
+        format,
+        hook: text.split('\n').find((l) => l.trim()) || '',
+        chars: text.length,
+        hashtags: (text.match(/#[A-Za-z0-9_]+/g) || []).length,
+        impressions: m.impressions ?? null,
+        reach: m.reach ?? null,
+        reactions: m.reactions ?? null,
+        comments: m.comments ?? null,
+        reposts: m.reposts ?? null,
+        eng_rate: m.engagementRate ?? null
+      };
+    });
+    return {rows, truncated};
+  }
+});
+
+// ---------- learnings file (rewritten every Sunday by the weekly review) ----------
+dash.loader('lessons', {description: 'The lessons list from the weekly review file.', fn: ({answer}) => ({data: answer.lessons || [], columns: ['week','kind','lesson','action'], meta: [{label: 'Review covers', value: String(answer.review_week || '')}]})});
+dash.loader('plan', {description: 'This week\'s plan from the weekly review file.', fn: ({answer}) => answer.plan || []});
+dash.loader('hooks', {description: 'The hook hall of fame from the weekly review file.', fn: ({answer}) => answer.hooks || []});
+
+// ---------- calcs ----------
+const DAY = 864e5;
+dash.calc('kpi', {
+  title: 'Last 7 days vs previous 7',
+  description: 'Totals for the last 7 days and the 7 before, by platform, with the change.',
+  inputs: ['posts'],
+  fn: (posts) => {
+    const now = Date.now();
+    const inWin = (p, a, b) => { const t = Date.parse(p.sent); return t > now - a * DAY && t <= now - b * DAY; };
+    const sum = (rows, f) => rows.reduce((s, r) => s + (Number(r[f]) || 0), 0);
+    const pct = (a, b) => (b ? Math.round((a - b) / b * 100) : null);
+    const li = posts.filter((p) => p.platform === 'LinkedIn'), x = posts.filter((p) => p.platform === 'X');
+    const li1 = li.filter((p) => inWin(p, 7, 0)), li0 = li.filter((p) => inWin(p, 14, 7));
+    const x1 = x.filter((p) => inWin(p, 7, 0)), x0 = x.filter((p) => inWin(p, 14, 7));
+    const e1 = sum(li1, 'reactions') + sum(li1, 'comments'), e0 = sum(li0, 'reactions') + sum(li0, 'comments');
+    const per1 = li1.length ? Math.round(sum(li1, 'impressions') / li1.length) : 0, per0 = li0.length ? Math.round(sum(li0, 'impressions') / li0.length) : 0;
+    return [{
+      li_impr: sum(li1, 'impressions'), li_impr_prev: sum(li0, 'impressions'), li_impr_chg: pct(sum(li1, 'impressions'), sum(li0, 'impressions')),
+      li_reach: sum(li1, 'reach'), li_reach_prev: sum(li0, 'reach'), li_reach_chg: pct(sum(li1, 'reach'), sum(li0, 'reach')),
+      li_eng: e1, li_eng_prev: e0, li_eng_chg: pct(e1, e0),
+      li_per_post: per1, li_per_post_prev: per0, li_per_post_chg: pct(per1, per0),
+      x_impr: sum(x1, 'impressions'), x_impr_prev: sum(x0, 'impressions'), x_impr_chg: pct(sum(x1, 'impressions'), sum(x0, 'impressions')),
+      posts: li1.length + ' / ' + x1.length, li_posts: li1.length, x_posts: x1.length
+    }];
+  }
+});
+
+dash.calc('weekly', {
+  title: 'Week by week',
+  description: 'Posts, impressions and reactions + comments per Monday-to-Sunday week (UAE), by platform.',
+  inputs: ['posts'],
+  fn: (posts) => {
+    const g = new Map();
+    posts.forEach((p) => {
+      const k = p.week + '|' + p.platform;
+      const r = g.get(k) || {key: k, week: p.week, platform: p.platform, posts: 0, impressions: 0, engagements: 0};
+      r.posts++; r.impressions += Number(p.impressions) || 0; r.engagements += (Number(p.reactions) || 0) + (Number(p.comments) || 0);
+      g.set(k, r);
+    });
+    return [...g.values()].map((r) => ({...r, per_post: r.posts ? Math.round(r.impressions / r.posts) : 0})).sort((a, b) => a.week.localeCompare(b.week));
+  }
+});
+
+function groupMedian(posts, field, order) {
+  const now = Date.now();
+  const li = posts.filter((p) => p.platform === 'LinkedIn' && Date.parse(p.sent) > now - 60 * DAY && Date.parse(p.sent) < now - DAY && p.impressions != null);
+  const g = new Map();
+  li.forEach((p) => { const k = String(p[field]); (g.get(k) || g.set(k, []).get(k)).push(p); });
+  const rows = [...g.entries()].map(([k, arr]) => ({group: k, posts: arr.length, median_impressions: Math.round(d3.median(arr, (p) => Number(p.impressions) || 0)), median_eng: Math.round((d3.median(arr, (p) => Number(p.eng_rate) || 0)) * 100) / 100}));
+  return order ? rows.sort((a, b) => order.indexOf(a.group) - order.indexOf(b.group)) : rows.sort((a, b) => b.median_impressions - a.median_impressions);
+}
+window.jiGroupMedian = groupMedian;
+dash.calc('byformat', {title: 'LinkedIn by format', description: 'Median impressions per LinkedIn post by format, last 60 days (posts older than a day).', inputs: ['posts'], fn: (posts) => groupMedian(posts, 'format')});
+dash.calc('byslot', {title: 'LinkedIn by time slot', description: 'Median impressions per LinkedIn post by UAE time slot, last 60 days.', inputs: ['posts'], fn: (posts) => groupMedian(posts, 'slot', ['Morning', 'Afternoon', 'Evening'])});
+dash.calc('byday', {title: 'LinkedIn by weekday', description: 'Median impressions per LinkedIn post by UAE weekday, last 60 days.', inputs: ['posts'], fn: (posts) => groupMedian(posts, 'weekday', ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'])});
+dash.calc('bytags', {title: 'LinkedIn by hashtag count', description: 'Median impressions per LinkedIn post by number of hashtags, last 60 days.', inputs: ['posts'], fn: (posts) => groupMedian(posts, 'hashtags', ['0', '1', '2', '3', '4', '5', '6'])});
+dash.calc('top', {
+  title: 'Top posts, last 30 days',
+  description: 'The 12 posts with the most impressions in the last 30 days, both platforms.',
+  inputs: ['posts'],
+  fn: (posts) => { const now = Date.now(); return posts.filter((p) => Date.parse(p.sent) > now - 30 * DAY && p.impressions != null).sort((a, b) => (b.impressions || 0) - (a.impressions || 0)).slice(0, 12); }
+});
+</script>
+
+<script>
+// ---------- drawings ----------
+const fmt = d3.format(',');
+const short = (v) => (v >= 10000 ? d3.format('.3~s')(v) : fmt(v));
+const okRows = (id) => { const d = dash.data(id); return d.status === 'ok' ? d.data : null; };
+const failed = (id) => dash.data(id).status === 'error';
+const kpiRow = () => { const r = okRows('kpi'); return r && r[0]; };
+
+function bigNum(name, field) {
+  dash.draw(name, (el) => {
+    const r = kpiRow();
+    if (!r) { el.textContent = failed('kpi') ? 'Didn\'t load' : '—'; if (dash.data('kpi').status !== 'loading') el.classList.remove('dash-skeleton'); return; }
+    el.classList.remove('dash-skeleton');
+    el.textContent = typeof r[field] === 'number' ? short(r[field]) : r[field];
+  });
+}
+function change(name, field, prevField) {
+  dash.draw(name, (el) => {
+    const r = kpiRow();
+    el.classList.remove('up', 'down', 'flat');
+    if (!r) { el.textContent = '—'; return; }
+    const v = r[field];
+    if (v == null) { el.textContent = 'no posts the week before'; el.classList.add('flat'); return; }
+    el.classList.add(v > 0 ? 'up' : v < 0 ? 'down' : 'flat');
+    el.textContent = (v > 0 ? '+' : '') + v + '% vs ' + short(r[prevField]) + ' the 7 days before';
+  });
+}
+bigNum('k_li_impr', 'li_impr'); change('c_li_impr', 'li_impr_chg', 'li_impr_prev');
+bigNum('k_li_reach', 'li_reach'); change('c_li_reach', 'li_reach_chg', 'li_reach_prev');
+bigNum('k_li_eng', 'li_eng'); change('c_li_eng', 'li_eng_chg', 'li_eng_prev');
+bigNum('k_li_per', 'li_per_post'); change('c_li_per', 'li_per_post_chg', 'li_per_post_prev');
+bigNum('k_x_impr', 'x_impr'); change('c_x_impr', 'x_impr_chg', 'x_impr_prev');
+bigNum('k_posts', 'posts');
+
+dash.draw('takeaway', (el) => {
+  const r = kpiRow(), f = okRows('byformat');
+  if (!r) { if (dash.data('kpi').status !== 'loading') { el.classList.remove('dash-skeleton'); el.textContent = failed('kpi') ? 'The Buffer data didn\'t load.' : '—'; } else el.textContent = '—'; return; }
+  el.classList.remove('dash-skeleton');
+  const parts = [];
+  const per = r.li_per_post_chg;
+  parts.push('LinkedIn posts averaged ' + fmt(r.li_per_post) + ' impressions each in the last 7 days' + (per == null ? '.' : ', ' + (per >= 0 ? 'up ' : 'down ') + Math.abs(per) + '% on the week before.'));
+  if (f && f.length) { const best = f.filter((x) => x.posts >= 2)[0] || f[0]; parts.push(best.group + ' is the strongest format over 60 days, at a median of ' + fmt(best.median_impressions) + ' impressions.'); }
+  if (r.x_posts) parts.push('X: ' + fmt(r.x_impr) + ' impressions from ' + r.x_posts + ' posts.');
+  el.textContent = parts.join(' ');
+});
+
+dash.draw('sw1', (el) => { el.style.background = dash.colors[1]; });
+dash.draw('sw0', (el) => { el.style.background = dash.colors[0]; });
+
+// weekly line chart with metric toggle
+window.jiMetric = 'per';
+document.querySelectorAll('.ji-seg button').forEach((b) => b.addEventListener('click', () => {
+  window.jiMetric = b.dataset.metric;
+  document.querySelectorAll('.ji-seg button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+  dash.draw('weekly');
+}));
+
+function tipIn(el) { let t = el.querySelector('.ji-tip'); if (!t) { t = document.createElement('div'); t.className = 'ji-tip'; t.hidden = true; el.appendChild(t); } return t; }
+function showTip(el, tip, ev, lines) {
+  tip.replaceChildren(...lines.map((l, i) => { const n = document.createElement(i ? 'span' : 'b'); n.textContent = l; return n; }));
+  tip.querySelectorAll('span').forEach((s) => { s.style.display = 'block'; });
+  tip.hidden = false;
+  const [x, y] = d3.pointer(ev, el);
+  const w = tip.offsetWidth, W = el.clientWidth;
+  tip.style.left = Math.max(0, Math.min(W - w, x + 12)) + 'px';
+  tip.style.top = Math.max(0, y - 40) + 'px';
+}
+
+dash.draw('weekly', (el) => {
+  const rows = okRows('weekly');
+  el.replaceChildren();
+  if (!rows) { if (failed('weekly')) { const p = document.createElement('p'); p.className = 'ji-err'; p.textContent = 'This chart didn\'t load.'; el.appendChild(p); } return; }
+  const metric = window.jiMetric;
+  const field = metric === 'per' ? 'per_post' : metric === 'impr' ? 'impressions' : 'engagements';
+  const weeks = [...new Set(rows.map((r) => r.week))].sort();
+  const plats = ['LinkedIn', 'X'];
+  const W = el.clientWidth, H = 240, m = {t: 16, r: 16, b: 28, l: 48};
+  const x = d3.scalePoint().domain(weeks).range([m.l, W - m.r]).padding(0.3);
+  const y = d3.scaleLinear().domain([0, d3.max(rows, (r) => r[field]) || 1]).nice().range([H - m.b, m.t]);
+  const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role', 'img').attr('aria-label', 'Weekly ' + (metric === 'per' ? 'impressions per post' : metric === 'impr' ? 'total impressions' : 'reactions and comments') + ' for LinkedIn and X');
+  svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickSize(-(W - m.l - m.r)).tickFormat(''));
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickFormat((v) => short(v)));
+  const step = Math.max(1, Math.ceil(weeks.length / Math.max(1, Math.floor((W - m.l) / 70))));
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickValues(weeks.filter((_, i) => i % step === 0)).tickFormat((d) => d3.utcFormat('%-d %b')(new Date(d + 'T00:00:00Z'))));
+  plats.forEach((pl, i) => {
+    const pts = rows.filter((r) => r.platform === pl);
+    if (!pts.length) return;
+    svg.append('path').datum(pts).attr('fill', 'none').style('stroke', dash.colors[i]).attr('stroke-width', 2.5).attr('d', d3.line().x((r) => x(r.week)).y((r) => y(r[field])));
+    svg.append('g').selectAll('circle').data(pts).join('circle').attr('cx', (r) => x(r.week)).attr('cy', (r) => y(r[field])).attr('r', 4).style('fill', dash.colors[i]);
+  });
+  const tip = tipIn(el);
+  svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', W - m.l - m.r).attr('height', H - m.t - m.b).attr('fill', 'transparent')
+    .on('mousemove', (ev) => {
+      const [px] = d3.pointer(ev);
+      const wk = weeks.reduce((best, w) => (Math.abs(x(w) - px) < Math.abs(x(best) - px) ? w : best), weeks[0]);
+      const lines = ['Week of ' + d3.utcFormat('%-d %b %Y')(new Date(wk + 'T00:00:00Z'))];
+      plats.forEach((pl) => { const r = rows.find((q) => q.week === wk && q.platform === pl); if (r) lines.push(pl + ': ' + fmt(r[field]) + ' (' + r.posts + ' posts)'); });
+      showTip(el, tip, ev, lines);
+    })
+    .on('mouseleave', () => { tip.hidden = true; });
+});
+
+function barChart(name, id, labelOf) {
+  dash.draw(name, (el) => {
+    const rows = okRows(id);
+    el.replaceChildren();
+    if (!rows) { if (failed(id)) { const p = document.createElement('p'); p.className = 'ji-err'; p.textContent = 'This chart didn\'t load.'; el.appendChild(p); } return; }
+    if (!rows.length) { const p = document.createElement('p'); p.className = 'ji-err'; p.textContent = 'Not enough posts yet.'; el.appendChild(p); return; }
+    const W = el.clientWidth, bh = 26, gap = 10, m = {t: 4, r: 8, b: 4, l: 96};
+    const H = m.t + m.b + rows.length * (bh + gap);
+    const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role', 'img').attr('aria-label', 'Median LinkedIn impressions per post by ' + name);
+    const mx = d3.max(rows, (r) => r.median_impressions) || 1;
+    const x = d3.scaleLinear().domain([0, mx]).range([0, Math.max(40, W - m.l - m.r - 90)]);
+    const g = svg.selectAll('g.row').data(rows).join('g').attr('class', 'row').attr('transform', (r, i) => `translate(0,${m.t + i * (bh + gap)})`);
+    g.append('text').attr('class', 'lbl').attr('x', 0).attr('y', bh / 2).attr('dy', '0.35em').text((r) => labelOf ? labelOf(r.group) : r.group);
+    g.append('rect').attr('x', m.l).attr('height', bh).attr('rx', 4).attr('width', (r) => Math.max(2, x(r.median_impressions))).style('fill', (r, i) => (i === 0 && !labelOf ? dash.colors[0] : dash.colors[0])).style('opacity', (r) => (r.median_impressions === mx ? 1 : 0.55));
+    g.append('text').attr('class', 'lbl').attr('x', (r) => m.l + Math.max(2, x(r.median_impressions)) + 6).attr('y', bh / 2).attr('dy', '0.35em').text((r) => fmt(r.median_impressions) + ' · ' + r.posts + (r.posts === 1 ? ' post' : ' posts'));
+    const tip = tipIn(el);
+    g.on('mousemove', (ev, r) => showTip(el, tip, ev, [labelOf ? labelOf(r.group) : r.group, 'Median impressions: ' + fmt(r.median_impressions), 'Median engagement rate: ' + r.median_eng + '%', 'Posts: ' + r.posts])).on('mouseleave', () => { tip.hidden = true; });
+  });
+}
+barChart('format', 'byformat');
+barChart('slot', 'byslot');
+barChart('weekday', 'byday');
+barChart('tags', 'bytags', (g) => g + (g === '1' ? ' hashtag' : ' hashtags'));
+
+dash.draw('toprows', (tb) => {
+  const rows = okRows('top');
+  tb.replaceChildren();
+  if (!rows) { if (failed('top')) { const tr = tb.insertRow(); const td = tr.insertCell(); td.colSpan = 9; td.textContent = 'This table didn\'t load.'; } return; }
+  rows.forEach((r) => {
+    const tr = tb.insertRow();
+    tr.dataset.key = r.id;
+    const cell = (v, cls) => { const td = tr.insertCell(); if (cls) td.className = cls; td.textContent = v; return td; };
+    cell(d3.utcFormat('%-d %b')(new Date(r.day + 'T00:00:00Z')));
+    const pc = tr.insertCell(); const pill = document.createElement('span'); pill.className = 'ji-pill'; pill.textContent = r.platform; pc.appendChild(pill);
+    cell(r.format);
+    cell(r.hook, 'hook');
+    cell(r.impressions == null ? '—' : fmt(r.impressions), 'num');
+    cell(r.reach == null ? '—' : fmt(r.reach), 'num');
+    cell(r.reactions == null ? '—' : fmt(r.reactions), 'num');
+    cell(r.comments == null ? '—' : fmt(r.comments), 'num');
+    cell(r.eng_rate == null ? '—' : r.eng_rate + '%', 'num');
+  });
+});
+
+dash.draw('reviewweek', (el) => {
+  const d = dash.data('lessons');
+  if (d.status !== 'ok') { el.textContent = '—'; return; }
+  const m = (d.meta || []).find((x) => x.label === 'Review covers');
+  el.textContent = 'What we learned, and what changed because of it. Updated every Sunday morning. Latest review: ' + (m ? m.value : '—') + '.';
+});
+
+dash.draw('lessons', (el) => {
+  const rows = okRows('lessons');
+  el.replaceChildren();
+  if (!rows) { if (failed('lessons')) { const p = document.createElement('p'); p.className = 'ji-err'; p.textContent = 'The lessons didn\'t load.'; el.appendChild(p); } return; }
+  rows.forEach((r, i) => {
+    const c = document.createElement('div'); c.className = 'ji-lesson'; c.dataset.row = String(i);
+    const k = document.createElement('p'); k.className = 'k ' + (['Win', 'Fix', 'Test'].includes(r.kind) ? r.kind : ''); k.textContent = r.kind + ' · ' + r.week;
+    const l = document.createElement('p'); l.textContent = r.lesson;
+    const a = document.createElement('p'); a.className = 'act'; a.textContent = '→ ' + r.action;
+    c.append(k, l, a); el.appendChild(c);
+  });
+});
+
+dash.draw('plan', (el) => {
+  const rows = okRows('plan');
+  el.replaceChildren();
+  if (!rows) return;
+  rows.forEach((r) => { const li = document.createElement('li'); li.textContent = r.item; el.appendChild(li); });
+});
+
+dash.draw('hookrows', (tb) => {
+  const rows = okRows('hooks');
+  tb.replaceChildren();
+  if (!rows) return;
+  rows.forEach((r) => {
+    const tr = tb.insertRow(); tr.dataset.key = r.hook;
+    const c = (v, cls) => { const td = tr.insertCell(); if (cls) td.className = cls; td.textContent = v; };
+    c(r.hook, 'hook'); c(r.formula); c(fmt(r.reach), 'num'); c(r.engagement + '%', 'num');
+  });
+});
+</script>

@@ -106,3 +106,7 @@ Every **morning run** from 7 to 11 December is a GITEX post. Dates: GITEX Summit
 - **Voice: commentary and analysis, never attendance.** Write as an AI engineering leader reading the announcements: "GITEX Day 2: the announcement engineering leaders should watch". **Never** claim or imply being there ("I'm at GITEX", "walking the halls", "on the floor", "at our booth", "come say hi", "see you there", "met with"), and **never** say Vevek is not attending. Just don't make it about where he is.
 - **Hashtags (3):** `#JaggedIntelligence #GITEX2026 #UAE` (use `#GITEXGLOBAL` instead of `#UAE` for a global company's announcement, `#ExpandNorthStar` for startup stories). Name every company, entity and speaker discussed in plain text, and list the relevant pages under "Suggested tags" in the report (see `toolkit/TAGS.md`).
 - **Evening runs that week** stay US-focused and selective. They may cover a global company's GITEX announcement if it's the strongest US-relevant story, using a different angle from the morning.
+
+## Performance dashboard
+
+Live dashboard: https://claude.ai/artifact/6RvEs5Gu4NiL22vuHRoBJz (charts read Buffer live each time it opens). Its Learning loop section comes from `dashboard/insights.json`, which the Sunday 10:47 UAE weekly review rewrites and re-uploads, together with `logs/next-week.md`. The daily and evening runs follow `logs/next-week.md`; the next review checks whether that worked. That is the feedback loop.
