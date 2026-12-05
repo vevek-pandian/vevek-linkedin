@@ -87,6 +87,19 @@ COVER = f'''<div class="dark" style="width:1600px;height:900px;padding:90px 110p
 <span style="font-family:SG;font-weight:600;font-size:30px">Vevek Pandian <span style="font-family:IN;font-weight:400;color:#9AA3AF;font-size:24px">· AI Engineering Leader · UAE</span></span>
 <span style="font-family:JB;font-weight:600;font-size:24px;color:{BLUE}">JaggedMap.com</span></div></div>'''
 
+COVER2 = f'''<div class="dark" style="width:1600px;height:900px;padding:90px 110px;display:flex;flex-direction:column;justify-content:space-between;font-family:IN">
+<div style="display:flex;align-items:center;gap:18px">{mark(70)}<span class="code" style="font-size:30px">// jagged map · essay 02</span></div>
+<div style="display:flex;gap:70px;align-items:center">
+<div style="display:flex;flex-direction:column;gap:30px;flex:1">
+<h1 style="font-size:92px;line-height:1.02">AI writes half the code. Its security <span class="hl">hasn't moved.</span></h1>
+<p class="code" style="font-size:32px;color:#C9CED6">// the review gap nobody budgets for</p></div>
+<div style="width:380px;display:flex;flex-direction:column;gap:18px">
+<div style="background:#12202F;border:2px solid {BLUE};border-radius:22px;padding:26px 30px"><span class="code" style="font-size:22px;color:#8FB8E8">// brilliant</span><div style="font-family:SG;font-weight:700;font-size:64px;color:{BLUE}">~50%</div><span style="font-size:24px;color:#C9CED6">of new code at Google is AI-written</span></div>
+<div style="background:#161C25;border:2px solid #252D39;border-radius:22px;padding:26px 30px"><span class="code" style="font-size:22px;color:#9AA3AF">// breaks</span><div style="font-family:SG;font-weight:700;font-size:64px;color:{PAPER}">44%</div><span style="font-size:24px;color:#C9CED6">of AI coding tasks add a known flaw</span></div></div></div>
+<div style="display:flex;justify-content:space-between;align-items:flex-end;border-top:2px solid #252D39;padding-top:26px">
+<span style="font-family:SG;font-weight:600;font-size:30px">Vevek Pandian <span style="font-family:IN;font-weight:400;color:#9AA3AF;font-size:24px">· AI Engineering Leader · UAE</span></span>
+<span style="font-family:JB;font-weight:600;font-size:24px;color:{BLUE}">JaggedMap.com</span></div></div>'''
+
 
 # Medium homepage background: no text (Medium draws the name and subtitle on top). Mark sits right, left stays calm for the title.
 MHEADBG = f'''<div class="dark" style="width:2000px;height:1000px;position:relative;overflow:hidden">
@@ -113,6 +126,7 @@ JOBS = [
     ("medium-header-2000x1000", MHEAD, 2000, 1000, 1, False),
     ("medium-promo-footer-1600x500", PROMO, 1600, 500, 1, False),
     ("medium-cover-01-1600x900", COVER, 1600, 900, 1, False),
+    ("medium-cover-02-1600x900", COVER2, 1600, 900, 1, False),
 ]
 
 async def main():
@@ -120,6 +134,8 @@ async def main():
     async with async_playwright() as p:
         b = await p.chromium.launch()
         for name, html, w, h, scale, transparent in JOBS:
+            if len(sys.argv) > 1 and name not in sys.argv[1:]:
+                continue
             pg = await b.new_page(viewport={"width": w, "height": h}, device_scale_factor=scale)
             bg = "background:transparent;" if transparent else ""
             doc = f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}html,body{{width:{w}px;height:{h}px;{bg}}}</style></head><body>{html}</body></html>'
