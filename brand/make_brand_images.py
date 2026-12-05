@@ -87,7 +87,15 @@ COVER = f'''<div class="dark" style="width:1600px;height:900px;padding:90px 110p
 <span style="font-family:SG;font-weight:600;font-size:30px">Vevek Pandian <span style="font-family:IN;font-weight:400;color:#9AA3AF;font-size:24px">· AI Engineering Leader · UAE</span></span>
 <span style="font-family:JB;font-weight:600;font-size:24px;color:{BLUE}">JaggedMap.com</span></div></div>'''
 
+
+# Medium homepage background: no text (Medium draws the name and subtitle on top). Mark sits right, left stays calm for the title.
+MHEADBG = f'''<div class="dark" style="width:2000px;height:1000px;position:relative;overflow:hidden">
+<div style="position:absolute;right:120px;top:50%;transform:translateY(-50%);opacity:.45">{mark(700, stroke=1.6)}</div>
+<div style="position:absolute;left:0;top:0;width:1150px;height:1000px;background:linear-gradient(90deg,#0D1117 55%,rgba(13,17,23,0))"></div>
+<span style="position:absolute;right:130px;bottom:90px;font-family:JB;font-weight:600;font-size:34px;color:#5AA9FF">JaggedMap.com</span></div>'''
+
 JOBS = [
+    ("medium-header-bg-2000x1000", MHEADBG, 2000, 1000, 1, False),
     ("linkedin-profile-banner-1584x396", LI, 1584, 396, 1, False),
     ("linkedin-profile-banner-3168x792", LI, 1584, 396, 2, False),
     ("x-header-1500x500", X, 1500, 500, 1, False),
