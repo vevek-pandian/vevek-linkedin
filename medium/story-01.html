@@ -11,22 +11,26 @@
 <p>Capability doesn't move like a line. It moves like a jagged edge. A model can be superhuman on one task and strangely bad at the task sitting right next to it, and nothing on the surface tells you which is which. Andrej Karpathy called this <strong>jagged intelligence</strong> back in 2024. His example was almost funny: models that could work through hard maths problems would tell you, with full confidence, that 9.11 is bigger than 9.9.</p>
 <p>The research had already caught up with the joke. In 2023, a group from Harvard, Wharton, MIT and BCG ran a field experiment with 758 BCG consultants. On tasks inside what they called the "jagged technological frontier", consultants using GPT-4 finished 12.2% more tasks, 25.1% faster, and their work was rated about 40% higher in quality.</p>
 <p>Then they gave people a task that looked just as hard but sat outside that frontier. The consultants using AI were <strong>19 percentage points less likely</strong> to get it right than the ones working alone.</p>
+<figure><img src="https://raw.githubusercontent.com/vevek-pandian/vevek-linkedin/0c12546fb05f79d1183bc0274a819aa4580e4a4d/medium/images/s01-frontier.png"><figcaption>Same tool, same consultants. Only the side of the frontier changed. Data: Dell&#39;Acqua et al. (2023)</figcaption></figure>
 <p>That last number is the one I keep coming back to. The AI didn't just fail to help. It made smart, experienced people worse, because its wrong answer was fluent and convincing. Code review works the same way. The bug that slips through is rarely in the messy code. It's in the code that reads beautifully.</p>
-<p>The frontier is invisible until you step off it.</p>
+<blockquote><strong>The frontier is invisible until you step off it.</strong></blockquote>
 <h3>2026 made the edge sharper, not smoother</h3>
 <p>You'd hope the rough edges would wear down as models improve. The evidence from the last two weeks points the other way. The peaks keep rising. The valleys stay where they were.</p>
 <p><strong>The peaks.</strong> The Berkeley study is FrontierCS 2. Each agent got five hours to rebuild the deleted code, and a pass meant beating the authors' version on every metric and every held-out workload, not just on average. In one case an agent rediscovered a storage trick that cut the bytes needed per lookup from 1,760 to 1,280.</p>
 <p>Around the same time, the UK AI Security Institute reported that OpenAI's GPT-6.2 Astra solved its hardest cyber range, a hardened simulated network with no planted attack path, in all 12 runs.</p>
 <p><strong>The valleys.</strong> Two days before that, the same institute published a letter about a much quieter job: using AI to watch other AI. Their monitor missed 19% of known violations. When it was also allowed to read the agents' reasoning, which you'd expect to help, it missed 51%.</p>
 <p>A brilliant attacker and a shaky watcher, from the same generation of models. Giving the watcher more context made it worse.</p>
+<figure><img src="https://raw.githubusercontent.com/vevek-pandian/vevek-linkedin/0c12546fb05f79d1183bc0274a819aa4580e4a4d/medium/images/s01-peaks-valleys.png"><figcaption>Peaks and valleys from the same generation of models, within the same fortnight. Graphic: Jagged Map</figcaption></figure>
 <p>I don't read any of this as a contradiction. It's one shape, measured at different points along the edge. What makes it dangerous for anyone running a team is that the model gives you no signal about which side you're on. It sounds exactly as sure of itself in the valley as it does on the peak.</p>
 <h3>Why it's jagged, in about a minute</h3>
 <p>You don't need the maths to lead well here, but a rough mental model helps.</p>
 <p>These systems get strongest where they've seen lots of examples and where a right answer can be checked automatically, because that's where training pushes hardest. Code that passes tests. Maths with a verifiable answer. An attack that either works or doesn't. That's where the peaks come from.</p>
 <p>The valleys sit where the right answer depends on context the model doesn't have, where checking is hard, or where one small slip changes everything: a decimal point, a policy rule, one bad record in a thousand. Watching other agents for violations is exactly that kind of work. So was the task that tripped up the BCG consultants.</p>
-<p>So here's the practical version: <strong>how hard a task looks to you tells you almost nothing about how hard it is for the model.</strong></p>
+<p>So here's the practical version:</p>
+<blockquote><strong>How hard a task looks to you tells you almost nothing about how hard it is for the model.</strong></blockquote>
 <h3>The Jagged Map: what I check before trusting AI with anything that matters</h3>
 <p>This is the part worth saving, and it's the reason this publication is called Jagged Map. Before any AI feature or agent gets near production, these are the four things I want a team to have done.</p>
+<figure><img src="https://raw.githubusercontent.com/vevek-pandian/vevek-linkedin/0c12546fb05f79d1183bc0274a819aa4580e4a4d/medium/images/s01-jagged-map-4-steps.png"><figcaption>The Jagged Map: four checks before AI goes near production. Worth saving.</figcaption></figure>
 <h4>1. Map the edge with your own tasks, not someone else's benchmark</h4>
 <p>Public benchmarks show you where the peaks are for other people's work. Pull 30 to 50 real examples from your own workflow, including the dull ones and the weird edge cases, and run the model on every one. You're not after the average score. You're looking for where it falls over. One of the Harvard researchers put it well: the way to find out which side of the line a task sits on is "studying it with your people, deeply in your context."</p>
 <h4>2. Grade like a reviewer, not a fan</h4>
@@ -36,10 +40,11 @@
 <h4>4. Watch the watcher</h4>
 <p>If one AI is checking another, assume it's missing things, because the evidence says it is. Every week, slip a few known mistakes into the stream and measure how many your monitor catches. Then send a random sample of what it didn't flag to a person. If you don't know your monitor's miss rate, you don't have oversight. You have a dashboard.</p>
 <p>If I had to pick one of the four to start with on Monday, it would be the last. Most teams have added an AI reviewer somewhere in the last year. Very few could tell you what it misses.</p>
-<h3>What this changes for leaders</h3>
+<h3>Conclusion: what this changes for leaders</h3>
 <p>None of this is a reason to slow down. The peaks are real, and a model that can beat paper authors at their own work is worth having on the team.</p>
 <p>But it changes the question. It used to be "is the AI good enough?" Now it's "<strong>where</strong> is it good enough, and how will we know when we've left that zone?"</p>
-<p>Everyone is going to have access to the smartest model, so that stops being an advantage pretty quickly. The teams that pull ahead will be the ones with the best map of where it breaks.</p>
+<p>Everyone is going to have access to the smartest model, so that stops being an advantage pretty quickly.</p>
+<blockquote><strong>The teams that pull ahead won't have the smartest model. They'll have the best map of where it breaks.</strong></blockquote>
 <p>So I'll leave you with the question I've been asking every engineer I work with:</p>
 <p><strong>Where has AI surprised you more: being brilliant at something hard, or wrong about something easy?</strong></p>
 <p>Tell me in the comments. I read every one.</p>

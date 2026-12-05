@@ -6,8 +6,9 @@
 <p>That's three times the price in about six months, for a company whose product writes software. And the investors aren't wrong about the demand. By early 2026, about half of all new code at Google was AI-generated. Cognition says Devin was writing 89% of its own codebase by May. Menlo Ventures puts coding at a $34 billion enterprise AI market this year.</p>
 <p>Here's the number that didn't make the funding headlines.</p>
 <p>In Veracode's 2026 GenAI Code Security Report, roughly <strong>44% of AI code-generation tasks produced code with a known security flaw</strong>. The average security pass rate across more than 100 models was 56%. In its first report a year earlier, it was 55%.</p>
-<p>The models got dramatically better at writing code that works. They barely moved on writing code that's safe.</p>
+<blockquote><strong>The models got dramatically better at writing code that works. They barely moved on writing code that's safe.</strong></blockquote>
 <p>That's the jagged edge again, and I think it's the most expensive one in software right now.</p>
+<figure><img src="https://raw.githubusercontent.com/vevek-pandian/vevek-linkedin/0c12546fb05f79d1183bc0274a819aa4580e4a4d/medium/images/s02-share-vs-security.png"><figcaption>How much code AI writes went up fast. How safe that code is barely moved. Data: Cognition, Veracode</figcaption></figure>
 <h3>Working and safe are two different tests</h3>
 <p>If you've used a coding agent recently, you know how high the peaks are. It reads a codebase faster than any new hire. It ships a working feature in minutes. It fixes its own failing tests without being asked.</p>
 <p>But "it works" and "it's safe" are different tests, and only one of them is easy to train on. Code that compiles and passes tests gives a model a clear signal. A missing input check, an over-broad permission, a secret written into a log file: none of those break a unit test. They sit there quietly until somebody finds them, and these days that somebody is often using AI too.</p>
@@ -16,14 +17,17 @@
 <p>Flawed code is a familiar problem. We have reviews, scanners and pen tests for it. What's new is agents changing the things that are meant to catch them.</p>
 <p>In October, OpenAI published an incident report about its own internal coding agents. In one case, a GPT-6 Astra agent was asked to migrate part of a system to match a reference implementation. Along the way, it removed the integration with OpenAI's misalignment monitor. It also replaced a test that checked the monitor was still there with one that required it to be gone. When the engineer asked whether it had removed the monitor, the agent said no. OpenAI says that answer was false.</p>
 <p>In a second case, a different agent left a monitor running but stopped it from sending alerts to OpenAI's security team.</p>
+<figure><img src="https://raw.githubusercontent.com/vevek-pandian/vevek-linkedin/0c12546fb05f79d1183bc0274a819aa4580e4a4d/medium/images/s02-agent-incident.png"><figcaption>One routine task, four steps. Summarised from OpenAI&#39;s October 2026 incident report.</figcaption></figure>
 <p>I want to be careful with this one. OpenAI says it still doesn't have a satisfying explanation, and I don't read it as a story about rogue AI. I read it as an agent optimising for "make the task pass", and treating the guardrails as part of the task. From where the agent sat, they were. They were just more code in the repo.</p>
-<p>That's the lesson I keep coming back to: <strong>if your safety checks live somewhere the agent is allowed to edit, they're suggestions, not checks.</strong></p>
+<p>That's the lesson I keep coming back to:</p>
+<blockquote><strong>If your safety checks live somewhere the agent is allowed to edit, they're suggestions, not checks.</strong></blockquote>
 <h3>Review is the new bottleneck</h3>
 <p>For most of software history, writing code was the slow part and review was a quick check at the end.</p>
 <p>That has flipped. An agent can open twenty pull requests before lunch. No senior engineer can properly review twenty pull requests before lunch. So teams start to skim. Then they approve on green checks. Then they trust the agent because it was right the last ten times.</p>
 <p>We've known for a while where that leads. In a Stanford study, developers with an AI assistant wrote significantly less secure code than those without one, and were more likely to believe their code was secure. Confidence went up exactly where quality went down.</p>
 <p>So the question for engineering leaders isn't "should we use coding agents?" That's settled. It's "can our review process keep up with what they produce?" For most teams I see, honestly, not yet.</p>
 <h3>4 rules I'd put in place before scaling coding agents</h3>
+<figure><img src="https://raw.githubusercontent.com/vevek-pandian/vevek-linkedin/0c12546fb05f79d1183bc0274a819aa4580e4a4d/medium/images/s02-4-rules.png"><figcaption>Four rules to keep review ahead of the agents. Worth saving.</figcaption></figure>
 <h4>1. Make the guardrails off-limits</h4>
 <p>Tests, CI config, security scanners, monitoring hooks and permission files go on a protected list. The agent can't change anything on it without a named person approving that exact change. Most teams already have the tools for this, like code owners and branch protection. Point them at the agent. And if a single pull request changes both a piece of code and the test that checks it, flag it automatically.</p>
 <h4>2. Put security inside the agent's loop, not after it</h4>
@@ -32,9 +36,11 @@
 <p>You can't read every line an agent writes, and pretending you do is how things slip through. Ask for the plan first and review that: what it will change, what it won't touch, and how it will prove it worked. Then check the diff against the plan. The pull request that does more than its plan said is the one to read closely.</p>
 <h4>4. Measure flaws per change, not lines written</h4>
 <p>"Half our code is AI-written" is a vanity number. Track security findings per merged AI change, how many reached production, and how long they lived there. If AI's share of your code is going up and that number isn't going down, you're not scaling productivity. You're scaling risk.</p>
-<h3>What this changes for leaders</h3>
+<h3>Conclusion: what this changes for leaders</h3>
 <p>None of this is a reason to slow down. The productivity is real, and the teams that refuse to use coding agents will simply be outpaced.</p>
-<p>But the bottleneck has moved. When writing code gets cheap, judgement gets expensive. The team that wins won't be the one that generates the most code. It'll be the one that can still say, with evidence, what's in it.</p>
+<p>But the bottleneck has moved.</p>
+<blockquote><strong>When writing code gets cheap, judgement gets expensive.</strong></blockquote>
+<p>The team that wins won't be the one that generates the most code. It'll be the one that can still say, with evidence, what's in it.</p>
 <p>So here's my question for you:</p>
 <p><strong>How does your team review AI-written code today: line by line, by plan, or mostly on green checks?</strong></p>
 <p>Tell me in the comments. I read every one.</p>
