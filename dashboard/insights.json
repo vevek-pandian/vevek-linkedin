@@ -1,103 +1,103 @@
 {
- "review_week": "Baseline: 2 Nov to 1 Dec 2026",
- "lessons": [
-  {
-   "week": "Nov 2026",
-   "kind": "Win",
-   "lesson": "Hooks that name a company plus a surprising number won reach: Nvidia $500B (1,625 reach) and Uber '4 rides out of 320 million' (1,428).",
-   "action": "Favour formulas 1 (number + twist), 7 (scale shock) and 2 (brilliant / stumbles)."
-  },
-  {
-   "week": "Nov 2026",
-   "kind": "Win",
-   "lesson": "'1 engineer. A team of AI agents. 10 weeks.' got the best engagement rate (5.1%) and 8 comments.",
-   "action": "Concrete builder stories with a clear question drive comments."
-  },
-  {
-   "week": "Nov 2026",
-   "kind": "Fix",
-   "lesson": "Moving to 2 posts a day cut impressions per post from about 720 to about 235.",
-   "action": "Evening US post made selective: 3 to 4 nights a week, strong stories only."
-  },
-  {
-   "week": "Nov 2026",
-   "kind": "Fix",
-   "lesson": "Videos averaged about 110 impressions, and late same-day second posts only 71 to 99.",
-   "action": "Video only when the story is visual; no late second posts."
-  },
-  {
-   "week": "Nov 2026",
-   "kind": "Fix",
-   "lesson": "Question-led and abstract hooks underperformed (about 68 to 107 reach).",
-   "action": "Retired: line 1 always has a precise number or a named company."
-  },
-  {
-   "week": "Dec 2026",
-   "kind": "Test",
-   "lesson": "First true PDF carousels started on 2 December; no carousel data before that.",
-   "action": "Compare carousel reach with image cards in the next review."
-  },
-  {
-   "week": "Dec 2026",
-   "kind": "Test",
-   "lesson": "X (@vevek_pandian) started on 5 December with X Plus long-form posts.",
-   "action": "Compare long posts, swipe carousels and the Saturday thread."
-  }
- ],
- "plan": [
-  {
-   "n": 1,
-   "item": "GITEX week (7 to 11 Dec): every morning post covers GITEX GLOBAL as commentary, never claiming attendance."
-  },
-  {
-   "n": 2,
-   "item": "Carousels on Monday, Wednesday and Thursday mornings plus the Friday wrap-up; the review compares their reach with image cards."
-  },
-  {
-   "n": 3,
-   "item": "Hooks: favour formulas 1, 7 and 2. No question hooks."
-  },
-  {
-   "n": 4,
-   "item": "Evening US posts: 3 to 4 this week, strong stories only."
-  },
-  {
-   "n": 5,
-   "item": "Experiment: 2 hashtags on every post, compared with November's 5-hashtag posts."
-  },
-  {
-   "n": 6,
-   "item": "X: long single posts with the same visuals; Saturday thread as the weekly format test."
-  }
- ],
- "hooks": [
-  {
-   "week": "Nov 2026",
-   "hook": "Nvidia lost close to $500B in a week.",
-   "formula": "7 \u00b7 scale shock",
-   "reach": 1625,
-   "engagement": 0.28
-  },
-  {
-   "week": "Nov 2026",
-   "hook": "4 rides. Out of 320 million.",
-   "formula": "1 \u00b7 number + twist",
-   "reach": 1428,
-   "engagement": 1.34
-  },
-  {
-   "week": "Nov 2026",
-   "hook": "60,000 people were offered a way out.",
-   "formula": "7 \u00b7 scale shock",
-   "reach": 698,
-   "engagement": 0.22
-  },
-  {
-   "week": "Nov 2026",
-   "hook": "1 engineer. A team of AI agents. 10 weeks.",
-   "formula": "1 \u00b7 number + twist",
-   "reach": 314,
-   "engagement": 5.11
-  }
- ]
+  "review_week": "Baseline: 2 Nov to 1 Dec 2026",
+  "lessons": [
+    {
+      "week": "Nov 2026",
+      "kind": "Win",
+      "lesson": "Hooks that name a company plus a surprising number won reach: Nvidia $500B (1,625 reach) and Uber '4 rides out of 320 million' (1,428).",
+      "action": "Favour formulas 1 (number + twist), 7 (scale shock) and 2 (brilliant / stumbles)."
+    },
+    {
+      "week": "Nov 2026",
+      "kind": "Win",
+      "lesson": "'1 engineer. A team of AI agents. 10 weeks.' got the best engagement rate (5.1%) and 8 comments.",
+      "action": "Concrete builder stories with a clear question drive comments."
+    },
+    {
+      "week": "Nov 2026",
+      "kind": "Fix",
+      "lesson": "Moving to 2 posts a day cut impressions per post from about 720 to about 235.",
+      "action": "Evening US post made selective: 3 to 4 nights a week, strong stories only."
+    },
+    {
+      "week": "Nov 2026",
+      "kind": "Fix",
+      "lesson": "Videos averaged about 110 impressions, and late same-day second posts only 71 to 99.",
+      "action": "Video only when the story is visual; no late second posts."
+    },
+    {
+      "week": "Nov 2026",
+      "kind": "Fix",
+      "lesson": "Question-led and abstract hooks underperformed (about 68 to 107 reach).",
+      "action": "Retired: line 1 always has a precise number or a named company."
+    },
+    {
+      "week": "Dec 2026",
+      "kind": "Test",
+      "lesson": "First true PDF carousels started on 2 December; no carousel data before that.",
+      "action": "Compare carousel reach with image cards in the next review."
+    },
+    {
+      "week": "Dec 2026",
+      "kind": "Test",
+      "lesson": "X (@vevek_pandian) started on 5 December with X Plus long-form posts.",
+      "action": "Compare long posts, swipe carousels and the Saturday thread."
+    }
+  ],
+  "plan": [
+    {
+      "n": 1,
+      "item": "GITEX week (7 to 11 Dec), mornings: every LinkedIn and X morning post covers GITEX GLOBAL for the UAE audience, as commentary, never claiming attendance."
+    },
+    {
+      "n": 2,
+      "item": "Carousels on Monday, Wednesday and Thursday mornings plus the Friday wrap-up; the review compares their reach with image cards."
+    },
+    {
+      "n": 3,
+      "item": "Hooks: favour formulas 1, 7 and 2. No question hooks."
+    },
+    {
+      "n": 4,
+      "item": "Evenings: never GITEX. The day's most viral AI story for the US audience on LinkedIn and X, 3 to 4 this week, strong stories only."
+    },
+    {
+      "n": 5,
+      "item": "Experiment: 2 hashtags on every post, compared with November's 5-hashtag posts."
+    },
+    {
+      "n": 6,
+      "item": "X: GITEX long posts in the morning with #GITEX2026 #UAE; the evening's AI story at night; Saturday thread as the weekly format test."
+    }
+  ],
+  "hooks": [
+    {
+      "week": "Nov 2026",
+      "hook": "Nvidia lost close to $500B in a week.",
+      "formula": "7 · scale shock",
+      "reach": 1625,
+      "engagement": 0.28
+    },
+    {
+      "week": "Nov 2026",
+      "hook": "4 rides. Out of 320 million.",
+      "formula": "1 · number + twist",
+      "reach": 1428,
+      "engagement": 1.34
+    },
+    {
+      "week": "Nov 2026",
+      "hook": "60,000 people were offered a way out.",
+      "formula": "7 · scale shock",
+      "reach": 698,
+      "engagement": 0.22
+    },
+    {
+      "week": "Nov 2026",
+      "hook": "1 engineer. A team of AI agents. 10 weeks.",
+      "formula": "1 · number + twist",
+      "reach": 314,
+      "engagement": 5.11
+    }
+  ]
 }

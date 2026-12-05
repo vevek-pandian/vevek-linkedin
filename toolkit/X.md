@@ -54,6 +54,7 @@ Rewrite the LinkedIn post for X; don't paste it. X readers want it faster and sh
 - Hook workshop: reuse the winning LinkedIn hook, then tighten it for X (shorter, sharper). If an alternative from the top-3 scored candidates is clearly punchier for X, use it.
 - Short lines, white space, no walls of text. 600–1,400 characters (count in code). Never over 25,000.
 - 1–2 hashtags (on GITEX/UAE posts the event tag or `#UAE` replaces the topic tag).
+- GITEX week (7–11 Dec 2026): morning X post = GITEX for the UAE audience (`#GITEX2026 #UAE`); evening X post = the day's most viral non-GITEX AI story. See RUNBOOK "GITEX GLOBAL 2026 week".
 - Mentions: plain-text names by default; an @handle only if it was verified from an official profile in search results. Never guess a handle.
 - No AI-disclosure line, no Greenfield or past employers, "UAE" never "Abu Dhabi". No "Follow" line in single posts (the card already carries it).
 - If Buffer still sees the channel as free, use the short version: hook (2 lines), key line, question, 1–2 hashtags, ≤280 characters.
