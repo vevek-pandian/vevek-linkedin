@@ -40,7 +40,7 @@ Good shapes:
 - **"I tried it" experiments:** Vevek (or his team) tried an AI tool on real work. What happened, the surprise, what he changed. (Example from the study: "I Hired a Team of AI Agents. I Became Their Worst Manager.")
 - **A big headline, explained simply:** a model launch, a funding round, a failure in the news, and what it means for an ordinary team on Monday.
 - **A contrarian take:** "Stop doing X. Do Y." (Example: "Stop Buying AI Agents. Start Building Harnesses.")
-- **A leadership lesson from an AI story:** trust, accountability, judgement, hiring, speed.
+- **A leadership lesson from an AI story:** trust, accountability, judgement, hiring, speed. (Example from AI Advances: "AI Saved Your Team Hours. So Why Is Everyone Cooked?", which takes a work-life problem every manager feels and backs it with named research.)
 
 Avoid:
 - Tutorials, code walkthroughs, model internals (too technical for our reader).
@@ -81,7 +81,8 @@ From the editor of Data Science Collective, the largest AI/ML publication on Med
 - **Opening (first 3–4 lines):** a scene or a surprising fact in very short lines. No throat-clearing. ("Every evening at 7:28, my CEO sends me a report. My CEO is an AI agent.")
 - **Sections:** 4–6 short sections with **short, punchy headers** (2–4 words: "The flood", "Done", "What I changed"). No headers that read like a template.
 - **Middle:** one human moment (§0), the news, the simple explanation, the metaphor.
-- **Practical part:** 3–4 plain-English rules or steps.
+- **"But what about…" section:** raise the 2–3 strongest objections a smart reader would have and answer them fairly. Top leadership stories do this; it builds trust and invites comments.
+- **Practical part:** 3–4 plain-English rules or steps, or a single "Monday test": one concrete thing the reader can try next week.
 - **Ending:** a short "Conclusion" section, then two or three punchy closing lines ("My agents can do the work. Only I can decide it's done."), then one question for comments.
 - **Footer:** the Jagged Map end template (banner, follow, clap, question, LinkedIn and X links).
 
@@ -103,6 +104,10 @@ From the editor of Data Science Collective, the largest AI/ML publication on Med
 
 - Medium uses the **first three tags** to decide where a story enters readers' feeds. Use **specific tags first**, broad ones last. Example: AI Agent, Future Of Work, Leadership, Artificial Intelligence, Technology.
 - Only use established tags (Medium shows follower counts). Never one marked "(new)".
+- **Which big publications fit us** (checked Dec 2026):
+  - **AI Advances** (aiadvances.org): the best fit. Runs non-technical leadership and "what this means" stories next to tutorials, and takes outside writers.
+  - **Data Science Collective** (919K followers): leans technical (production case studies, tutorials), but runs opinion pieces on AI at work.
+  - **Towards AI** (152K followers): aimed at AI engineers and courses. Too technical for us.
 - **Publications matter more than anything for small accounts.** About half of Boosted stories come from publication editors' nominations, and stories in a Boost-enabled publication reach that publication's followers, not just the writer's few hundred. Jagged Map has no followers yet, so from time to time submit a story to a large Boost-enabled publication that fits non-technical AI readers, and link back to Jagged Map in the footer.
 - **Quality over frequency.** Medium's top editors say volume strategies are suppressed in 2026. 2 strong stories a week, maximum.
 - **Paywall** only once a story has Vevek's real input and edits (§0).
@@ -133,4 +138,4 @@ After 48 hours, check each story's views, reads, read ratio and followers gained
 
 ---
 
-*Sources: Medium Help Center, "Which stories are eligible to be Boosted" and Distribution Guidelines; Paolo Perrone, "I Run Medium's Largest AI/ML Publication. Here's What I Wish Every Writer Knew" (Data Science Collective, Apr 2026); Medium Blog on the Boost Nomination Program; review of the AI tag's recommended stories and Data Science Collective's front page, 5 Dec 2026.*
+*Sources: Medium Help Center, "Which stories are eligible to be Boosted" and Distribution Guidelines; Paolo Perrone, "I Run Medium's Largest AI/ML Publication. Here's What I Wish Every Writer Knew" (Data Science Collective, Apr 2026); Medium Blog on the Boost Nomination Program; review of the AI tag's recommended stories and the front pages of Data Science Collective, AI Advances and Towards AI, plus close reads of "I Hired a Team of AI Agents. I Became Their Worst Manager." and "AI Saved Your Team Hours. So Why Is Everyone Cooked?", 5 Dec 2026.*
