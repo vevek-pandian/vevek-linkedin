@@ -1,0 +1,136 @@
+# Jagged Map: Medium playbook
+
+How we write Medium stories for Jagged Map. Built from a study of the biggest AI publications on Medium (Dec 2026). Follow it for every story.
+
+---
+
+## 0. The one rule that beats every other rule
+
+**Medium does not distribute AI-generated writing.** Its Boost help page says AI-generated writing is not eligible for distribution, let alone Boosting, and can get a writer removed from the Partner Program. Editors of the big AI publications reject "AI slop" on sight.
+
+So every Jagged Map story needs real human input from Vevek before it goes out:
+
+1. **One true moment from Vevek's own work**, a few lines, given by Vevek (a decision, a mistake, a meeting, a number his team saw). Never invent one.
+2. **One opinion Vevek actually holds** that a reader could disagree with.
+3. **Vevek reads the draft and changes anything that doesn't sound like him.**
+
+Recommended workflow: with each draft, give Vevek 2–3 short questions about the topic ("Have you seen this happen on your team? What did you do?"). Two-line answers are enough; weave them in before the publish time. Never invent his experiences.
+
+If a story goes out without his input: keep it free (not paywalled) and add a one-line note that it was written with AI assistance. That is Medium's rule, and breaking it risks the whole account and the publication, not just one story.
+
+Strip every AI tell before publishing (see §6).
+
+---
+
+## 1. Audience and tone
+
+- **Reader:** a busy professional, manager or leader who uses AI but is not an engineer. Medium's paying members are working professionals who pay for signal over noise.
+- **Simple, not technical.** Explain everything as you would to a smart friend over coffee. If a term needs a glossary, replace it. No code, no acronyms without a plain explanation, no jargon like "CI config", "diff", "held-out workload", "branch protection".
+- **Plain-English test:** could a marketing director or a CFO follow every sentence? If not, rewrite.
+- **Voice:** first person, calm, confident, a bit wry. Short sentences mixed with longer ones. One clear opinion per story.
+- **Use an everyday metaphor** to carry the main idea (the best story we studied used the Fantasia broom scene to explain AI agents). One metaphor per story, used all the way through.
+
+---
+
+## 2. Topics that work for us
+
+Pick stories where **AI is brilliant at one thing and breaks on the next**, told through something people already heard about this month.
+
+Good shapes:
+- **"I tried it" experiments:** Vevek (or his team) tried an AI tool on real work. What happened, the surprise, what he changed. (Example from the study: "I Hired a Team of AI Agents. I Became Their Worst Manager.")
+- **A big headline, explained simply:** a model launch, a funding round, a failure in the news, and what it means for an ordinary team on Monday.
+- **A contrarian take:** "Stop doing X. Do Y." (Example: "Stop Buying AI Agents. Start Building Harnesses.")
+- **A leadership lesson from an AI story:** trust, accountability, judgement, hiring, speed.
+
+Avoid:
+- Tutorials, code walkthroughs, model internals (too technical for our reader).
+- Roundups and "10 tools" lists (Medium's top editors say these no longer earn: anyone can generate them).
+- Hype and doom without evidence.
+- Shocking or sensational titles and covers (not eligible for Boost).
+
+---
+
+## 3. The four legs (every story must have all four)
+
+From the editor of Data Science Collective, the largest AI/ML publication on Medium (919K followers), whose stories that flopped were missing one of these:
+
+1. **A clear position in the title** the reader can agree or argue with.
+2. **Recent news as proof**, usually from the last 30 days.
+3. **Named people, companies and products**, with dates and numbers.
+4. **Something useful to take away:** a checklist, a decision rule, a thing to try on Monday.
+
+---
+
+## 4. Titles and subtitles
+
+- Medium's CEO says a click-through rate of 2–3% is too low, and 7–10% is the sweet spot. Below 3% after 48 hours: rewrite the title.
+- **Specific beats curious.** Name the company, the number or the claim.
+- Patterns from the top stories this month:
+  - **"I did X. Y happened."** I Hired a Team of AI Agents. I Became Their Worst Manager.
+  - **"Big thing happened. Here's the catch."** Bun Shipped a Million Lines Nobody Read.
+  - **"Stop X. Start Y."** Stop Buying AI Agents. Start Building Harnesses.
+  - **"We do X now. We just want Y."** We trust AI now. We just want someone to blame when it's wrong.
+- **Subtitle** = the twist in one line, often two short contrasting sentences: "Usage went up. Trust went down."
+- Title under ~70 characters. Subtitle under 140 (Medium cuts the preview at 140).
+
+---
+
+## 5. Story shape
+
+- **Length:** 1,000–1,500 words (5–7 minute read). Read-to-the-end rate matters more than views: a story with fewer views but 85% read-through earns more than a popular one at 40%.
+- **Opening (first 3–4 lines):** a scene or a surprising fact in very short lines. No throat-clearing. ("Every evening at 7:28, my CEO sends me a report. My CEO is an AI agent.")
+- **Sections:** 4–6 short sections with **short, punchy headers** (2–4 words: "The flood", "Done", "What I changed"). No headers that read like a template.
+- **Middle:** one human moment (§0), the news, the simple explanation, the metaphor.
+- **Practical part:** 3–4 plain-English rules or steps.
+- **Ending:** a short "Conclusion" section, then two or three punchy closing lines ("My agents can do the work. Only I can decide it's done."), then one question for comments.
+- **Footer:** the Jagged Map end template (banner, follow, clap, question, LinkedIn and X links).
+
+---
+
+## 6. Formatting
+
+- **3 pull quotes per story:** the most shareable lines, as bold quotes. Use lines that work out of context.
+- **4–5 images per story:** cover + 2–3 simple graphics + follow banner. Graphics in Jagged Map blue: one idea each, big numbers, few words, source printed on the image. Captions on every image.
+- **No photos of real public figures.**
+- Bold one key sentence per section at most.
+- Sources at the end as a short list.
+
+**AI tells to remove** (editors reject on sight): "delve", "unlock", "in today's fast-paced world", "it's important to note", "game-changer", perfectly parallel groups of three, every paragraph the same length, headers that sound like a prompt, overuse of colons and em dashes, empty summaries that repeat the section.
+
+---
+
+## 7. Topics (tags) and distribution
+
+- Medium uses the **first three tags** to decide where a story enters readers' feeds. Use **specific tags first**, broad ones last. Example: AI Agent, Future Of Work, Leadership, Artificial Intelligence, Technology.
+- Only use established tags (Medium shows follower counts). Never one marked "(new)".
+- **Publications matter more than anything for small accounts.** About half of Boosted stories come from publication editors' nominations, and stories in a Boost-enabled publication reach that publication's followers, not just the writer's few hundred. Jagged Map has no followers yet, so from time to time submit a story to a large Boost-enabled publication that fits non-technical AI readers, and link back to Jagged Map in the footer.
+- **Quality over frequency.** Medium's top editors say volume strategies are suppressed in 2026. 2 strong stories a week, maximum.
+- **Paywall** only once a story has Vevek's real input and edits (§0).
+- **Profile:** full bio, same photo as LinkedIn and X, link to JaggedMap.com.
+
+---
+
+## 8. Pre-publish checklist
+
+- [ ] Vevek's real moment and real opinion are in the story (§0), and he has read it
+- [ ] A CFO could follow every sentence: no jargon
+- [ ] All four legs: position title, recent news, named people and numbers, takeaway
+- [ ] Title specific, under 70 characters; subtitle under 140
+- [ ] Opening hooks in 3–4 short lines
+- [ ] Short punchy section headers; Conclusion section; closing lines; one question
+- [ ] 3 pull quotes; 4–5 images, all captioned
+- [ ] No AI tells (§6)
+- [ ] Every number checked against a source in the list
+- [ ] Specific tags first, all established; added to Jagged Map; scheduled Tue or Thu, 8am New York
+
+## 9. Learning loop
+
+After 48 hours, check each story's views, reads, read ratio and followers gained. Rewrite the title if the click rate looks weak. Record what worked in §10 every Sunday with the weekly review.
+
+## 10. Our own data
+
+(Starts after the first stories go live on 8 and 10 Dec 2026.)
+
+---
+
+*Sources: Medium Help Center, "Which stories are eligible to be Boosted" and Distribution Guidelines; Paolo Perrone, "I Run Medium's Largest AI/ML Publication. Here's What I Wish Every Writer Knew" (Data Science Collective, Apr 2026); Medium Blog on the Boost Nomination Program; review of the AI tag's recommended stories and Data Science Collective's front page, 5 Dec 2026.*
