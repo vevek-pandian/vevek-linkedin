@@ -11,6 +11,7 @@ Everything a fresh session needs is in this repo:
 | `toolkit/cards/make_cards.py` + `toolkit/cards/examples/` | Post image cards, 1080×1350 PNG. Copy the script, replace the `cards[...]` entries, run it. Output goes to `images/`. |
 | `toolkit/carousel/make_carousel.py` + `toolkit/carousel/specs/example-v2.json` | Carousels (design v2). Write a JSON spec in `toolkit/carousel/specs/<NN-topic>.json` (copy the example, which shows every slide type), then run `python3 toolkit/carousel/make_carousel.py toolkit/carousel/specs/<NN-topic>.json carousels/Carousel_N_Topic.pdf`. Use `toolkit/carousel/<NN-topic>/1.png` as the thumbnail. |
 | `templates/video/engine.py` + `templates/video/specs/` | Videos. Write a new spec next to the others (NAME, TAG, SOURCE, SEED, MUSIC, SCENES), then run `cd templates/video && python3 engine.py <spec> stills` and check the stills in `build/<NAME>/`. Then run `python3 engine.py <spec> full`. Output goes to `videos/<NAME>.mp4`. |
+| `toolkit/X.md` | **X (Twitter) playbook.** Every LinkedIn post is also published to X (@vevek_pandian) at the same moment, same design: single post by default, 6-post thread on Wednesday and Saturday mornings. |
 | `toolkit/log/build_log.py`, `add_row.py` | The content log. `python3 toolkit/log/add_row.py '<json list of 10 fields>'`, then `python3 toolkit/log/build_log.py`. This writes `logs/Vevek_LinkedIn_Content_Log.xlsx` and `logs/linkedin-content-log.md`. |
 
 Python needs `playwright` (preinstalled with Chromium), `numpy`, `pypdf`, `openpyxl`, `pillow` and ffmpeg. Install whatever is missing with `pip install --break-system-packages`.
@@ -19,7 +20,8 @@ Python needs `playwright` (preinstalled with Chromium), `numpy`, `pypdf`, `openp
 
 - **Person:** Vevek Pandian, AI Engineering Leader, UAE.
 - **Brand:** "Jagged Intelligence": where AI is brilliant and where it quietly stumbles.
-- **Buffer:** organisation "My Organization" `5b505238cd0a06925135162d`, LinkedIn channel `6aff2c55ece6dfde5f21aa24`, timezone Asia/Dubai (+04:00).
+- **Buffer:** organisation "My Organization" `5b505238cd0a06925135162d`, LinkedIn channel `6aff2c55ece6dfde5f21aa24`, X channel `6b13b7678541f09ecb520833` (@vevek_pandian, free account, 280 characters), timezone Asia/Dubai (+04:00).
+- **X cross-post:** whenever a LinkedIn post is published, publish the X version straight after, following `toolkit/X.md`. Same frequency as LinkedIn: if LinkedIn skips, X skips.
 - **Posting time:** one post a day, published around 08:45–09:15 UAE time (best LinkedIn window for UAE + India mornings). Buffer queue slots are not used.
 - **Holidays:** post every day, including UAE National Day and other public holidays. Don't skip any day.
 - **Public media hosting:** this repo. Use the commit-SHA raw URL `https://raw.githubusercontent.com/vevek-pandian/vevek-linkedin/<SHA>/<path>`, not `/main/`, because `/main/` can lag. Check each URL returns 200 before giving it to Buffer.
