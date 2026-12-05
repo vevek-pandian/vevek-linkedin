@@ -17,13 +17,14 @@ Every LinkedIn post that goes out (morning run and evening run) is also publishe
 - **Native media helps.** Upload images/video directly. Text and image posts lead engagement on X.
 - **Threads:** 5–9 posts is the sweet spot; below 4 a thread does worse than a single post. Each post one idea; first post must stand alone; last post is the question + follow call.
 - **Format reality for a free account:** single posts for daily rhythm; threads for the deepest story of the day on set days.
+- **Image carousels:** X switched multi-image posts from a 2x2 grid to a swipe carousel (iOS from July 2026, rolling out to Android and web), and raised the limit from 4 to 20 images per post (Nov 2026). Swipeable slide posts are a fast-growing format on X, so reuse the LinkedIn carousel slides as-is. Keep the cover slide strong: it's the only slide most people see before swiping.
 
 ## What to post, per LinkedIn post
 
 | LinkedIn format | X format |
 |---|---|
 | Text + image card | **Single post** + the same 1080×1350 card |
-| Carousel PDF | **Single post** with up to 4 slide PNGs (cover first: slides 1, and the 3 strongest data/framework slides). X can't show PDFs. |
+| Carousel PDF | **Single post with the slides as a swipeable image carousel.** X can't show PDFs, but since mid-2026 it shows multi-image posts as a horizontal swipe carousel, and since Nov 2026 a post can hold up to 20 images. Attach all the slide PNGs in order (1.png first). If Buffer rejects more than 4 images, retry with 4: the cover plus the 3 strongest data/framework slides. |
 | Video | **Single post** + the same MP4 (native video) |
 | Wednesday and Saturday morning post (any format) | **Thread of 6 posts** instead of a single post (cover card or slide 1 on post 1, a framework slide on post 4 or 5) |
 
@@ -68,5 +69,6 @@ In Buffer: set `text` to post 1 and `metadata.twitter.thread` to all 6 items (`{
 
 - Buffer, X algorithm 2026 and links-on-X analysis: https://buffer.com/library/twitter-timeline-algorithm/ , https://buffer.com/resources/links-on-x/
 - Threads vs singles: https://www.autotweet.io/x-features/threads , https://reachmore.co/blogs/how-to-promote-x-threads-2026 , https://opentweet.io/blog/x-algorithm-secrets-2026
+- X carousels: https://circleboom.com/blog/twitter-carousel/ , https://digitaltrends.com/social-media/x-now-lets-you-share-up-to-20-photos-and-videos-in-a-single-post
 - Hooks: https://metadatareactor.com/blog/how-to-go-viral-on-x-twitter-2026/
 - Hashtags: https://www.unfollr.com/blog/how-to-use-hashtags-on-x , https://metricool.com/how-many-hashtags-to-use/
