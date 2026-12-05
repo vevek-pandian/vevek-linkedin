@@ -1,0 +1,61 @@
+<h3>Brilliant at the Hard Part. Wrong on the Easy One.</h3>
+<h4>AI just beat the authors of 28 research papers at their own work. It also failed completely on 16 others. Here is how I think about that gap, and the 4-step map I use to build for it.</h4>
+<figure><img src="https://raw.githubusercontent.com/vevek-pandian/vevek-linkedin/7bef9addaa35a12874413389ae21ad652a4e8a6e/brand/images/medium-cover-01-1600x900.png"><figcaption>Brilliant at the hard part, wrong on the easy one. Graphic: Jagged Map</figcaption></figure>
+<p>Last week, a team at UC Berkeley took 48 published computer science papers, deleted the key code from each one, and asked AI agents to write it back.</p>
+<p>The best agent beat the original authors on 28 of them.</p>
+<p>On 16 others, all 12 agents they tested failed. Not close calls. Failures.</p>
+<p>Same week, same generation of models, same kind of problem. I've been building with these systems for a while now, and that pair of numbers is the most honest description of them I've seen this year.</p>
+<h3>The chart we keep drawing wrong</h3>
+<p>Most of us carry around a simple picture of AI progress. A new model comes out, it's "smarter", so we draw it a little higher on the chart and quietly assume it got better at everything underneath.</p>
+<p>I don't think that picture survives contact with production. And it's the assumption I see cost teams the most.</p>
+<p>Capability doesn't move like a line. It moves like a jagged edge. A model can be superhuman on one task and strangely bad at the task sitting right next to it, and nothing on the surface tells you which is which. Andrej Karpathy called this <strong>jagged intelligence</strong> back in 2024. His example was almost funny: models that could work through hard maths problems would tell you, with full confidence, that 9.11 is bigger than 9.9.</p>
+<p>The research had already caught up with the joke. In 2023, a group from Harvard, Wharton, MIT and BCG ran a field experiment with 758 BCG consultants. On tasks inside what they called the "jagged technological frontier", consultants using GPT-4 finished 12.2% more tasks, 25.1% faster, and their work was rated about 40% higher in quality.</p>
+<p>Then they gave people a task that looked just as hard but sat outside that frontier. The consultants using AI were <strong>19 percentage points less likely</strong> to get it right than the ones working alone.</p>
+<p>That last number is the one I keep coming back to. The AI didn't just fail to help. It made smart, experienced people worse, because its wrong answer was fluent and convincing. Code review works the same way. The bug that slips through is rarely in the messy code. It's in the code that reads beautifully.</p>
+<p>The frontier is invisible until you step off it.</p>
+<h3>2026 made the edge sharper, not smoother</h3>
+<p>You'd hope the rough edges would wear down as models improve. The evidence from the last two weeks points the other way. The peaks keep rising. The valleys stay where they were.</p>
+<p><strong>The peaks.</strong> The Berkeley study is FrontierCS 2. Each agent got five hours to rebuild the deleted code, and a pass meant beating the authors' version on every metric and every held-out workload, not just on average. In one case an agent rediscovered a storage trick that cut the bytes needed per lookup from 1,760 to 1,280.</p>
+<p>Around the same time, the UK AI Security Institute reported that OpenAI's GPT-6.2 Astra solved its hardest cyber range, a hardened simulated network with no planted attack path, in all 12 runs.</p>
+<p><strong>The valleys.</strong> Two days before that, the same institute published a letter about a much quieter job: using AI to watch other AI. Their monitor missed 19% of known violations. When it was also allowed to read the agents' reasoning, which you'd expect to help, it missed 51%.</p>
+<p>A brilliant attacker and a shaky watcher, from the same generation of models. Giving the watcher more context made it worse.</p>
+<p>I don't read any of this as a contradiction. It's one shape, measured at different points along the edge. What makes it dangerous for anyone running a team is that the model gives you no signal about which side you're on. It sounds exactly as sure of itself in the valley as it does on the peak.</p>
+<h3>Why it's jagged, in about a minute</h3>
+<p>You don't need the maths to lead well here, but a rough mental model helps.</p>
+<p>These systems get strongest where they've seen lots of examples and where a right answer can be checked automatically, because that's where training pushes hardest. Code that passes tests. Maths with a verifiable answer. An attack that either works or doesn't. That's where the peaks come from.</p>
+<p>The valleys sit where the right answer depends on context the model doesn't have, where checking is hard, or where one small slip changes everything: a decimal point, a policy rule, one bad record in a thousand. Watching other agents for violations is exactly that kind of work. So was the task that tripped up the BCG consultants.</p>
+<p>So here's the practical version: <strong>how hard a task looks to you tells you almost nothing about how hard it is for the model.</strong></p>
+<h3>The Jagged Map: what I check before trusting AI with anything that matters</h3>
+<p>This is the part worth saving, and it's the reason this publication is called Jagged Map. Before any AI feature or agent gets near production, these are the four things I want a team to have done.</p>
+<h4>1. Map the edge with your own tasks, not someone else's benchmark</h4>
+<p>Public benchmarks show you where the peaks are for other people's work. Pull 30 to 50 real examples from your own workflow, including the dull ones and the weird edge cases, and run the model on every one. You're not after the average score. You're looking for where it falls over. One of the Harvard researchers put it well: the way to find out which side of the line a task sits on is "studying it with your people, deeply in your context."</p>
+<h4>2. Grade like a reviewer, not a fan</h4>
+<p>Borrow the rules FrontierCS 2 used. Keep the answer key hidden. Judge the final output once, on examples the model hasn't seen. Count it as a pass only if it beats your current baseline on the worst case, not on average. And track cost per successful result, not cost per run. Plenty of "AI made us 3x faster" claims don't survive those four rules. The ones that do are worth building on.</p>
+<h4>3. Put a wall where the valley is</h4>
+<p>Once you know where it fails, don't trust a prompt to keep it away. A prompt is a request. A wall is something the system can't talk its way past: a permission it simply doesn't have, a validation step it can't skip, a human approval it can't fake. Give the peaks speed. Give the valleys walls.</p>
+<h4>4. Watch the watcher</h4>
+<p>If one AI is checking another, assume it's missing things, because the evidence says it is. Every week, slip a few known mistakes into the stream and measure how many your monitor catches. Then send a random sample of what it didn't flag to a person. If you don't know your monitor's miss rate, you don't have oversight. You have a dashboard.</p>
+<p>If I had to pick one of the four to start with on Monday, it would be the last. Most teams have added an AI reviewer somewhere in the last year. Very few could tell you what it misses.</p>
+<h3>What this changes for leaders</h3>
+<p>None of this is a reason to slow down. The peaks are real, and a model that can beat paper authors at their own work is worth having on the team.</p>
+<p>But it changes the question. It used to be "is the AI good enough?" Now it's "<strong>where</strong> is it good enough, and how will we know when we've left that zone?"</p>
+<p>Everyone is going to have access to the smartest model, so that stops being an advantage pretty quickly. The teams that pull ahead will be the ones with the best map of where it breaks.</p>
+<p>So I'll leave you with the question I've been asking every engineer I work with:</p>
+<p><strong>Where has AI surprised you more: being brilliant at something hard, or wrong about something easy?</strong></p>
+<p>Tell me in the comments. I read every one.</p>
+<hr>
+<p><em>Sources</em></p>
+<ul>
+<li>Dell'Acqua, F. et al., <em>Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of AI on Knowledge Worker Productivity and Quality</em>, Harvard Business School Working Paper 24-013. <a href="https://papers.ssrn.com/abstract=4573321">papers.ssrn.com/abstract=4573321</a></li>
+<li>Harvard Business School Working Knowledge, <a href="https://www.library.hbs.edu/working-knowledge/humans-vs-machines-untangling-the-tasks-ai-can-and-cant-handle">Humans vs. machines: untangling the tasks AI can (and can't) handle</a></li>
+<li>Andrej Karpathy, <a href="https://x.com/karpathy/status/1816531576228053133">"Jagged Intelligence"</a>, X, July 2024</li>
+<li>UC Berkeley BAIR blog, FrontierCS 2, 2 December 2026</li>
+<li>UK AI Security Institute, cyber evaluation of GPT-6.2 Astra (1 December 2026) and letter on AI monitoring (29 November 2026)</li>
+</ul>
+<hr>
+<figure><img src="https://raw.githubusercontent.com/vevek-pandian/vevek-linkedin/7bef9addaa35a12874413389ae21ad652a4e8a6e/brand/images/medium-promo-footer-1600x500.png"><figcaption>Follow Jagged Map for one deep dive a week.</figcaption></figure>
+<p><strong>Thanks for reading Jagged Map.</strong> I'm Vevek Pandian, an AI engineering leader in the UAE. Every week I write one deep dive on where AI is brilliant, where it quietly breaks, and how engineering teams build for both.</p>
+<p>👉 <strong>Follow <a href="https://medium.com/jagged-map">Jagged Map</a></strong> so the next one lands in your feed. More at <strong>JaggedMap.com</strong>.</p>
+<p>👏 <strong>If this was useful, clap (you can clap up to 50 times)</strong> and highlight the line you'd share with your team. It helps the right people find it.</p>
+<p>💬 <strong>Brilliant at the hard thing, or wrong on the easy one: which has surprised you more?</strong></p>
+<p><em>Daily takes:</em> connect with me on <a href="https://www.linkedin.com/in/vevekpandian/">LinkedIn</a> and follow me on X at <a href="https://x.com/vevek_pandian">@vevek_pandian</a>.</p>
