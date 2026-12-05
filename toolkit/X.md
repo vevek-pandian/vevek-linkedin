@@ -1,63 +1,79 @@
 # X (Twitter) playbook: @vevek_pandian
 
-Every LinkedIn post that goes out (morning run and evening run) is also published to X, at the same moment, with the same design. Researched December 2026; refresh this file on the first Sunday of each month (weekly review).
+Every LinkedIn post that goes out (morning run and evening run) is also published to X, at the same moment, with the same design. Updated 5 Dec 2026 for X Plus (long posts). Researched December 2026; refresh this file on the first Sunday of each month (weekly review).
 
 ## Channel
 
 - Buffer X channel: `6b13b7678541f09ecb520833` (@vevek_pandian), organisation `5b505238cd0a06925135162d`, timezone Asia/Dubai.
-- **Free X account (no Premium): 280 characters per post.** Long-form single posts need Premium, so on this account depth comes from threads.
+- **X Plus subscriber since 5 Dec 2026** (blue checkmark): posts up to **25,000 characters**, Articles, edit, advanced analytics, boosted visibility for verified accounts.
+- **Check Buffer sees it first:** call `get_channel` on the X channel. If `metadata.subscriptionType` is still `"None"` (descriptor "X Free Profile"), Buffer will cap posts at 280 characters: post the short version (≤280) and mention in the notification that Vevek should refresh the X channel in Buffer. If a long post is rejected for length, retry once with the short version.
 - Publish with `create_post`: `channelId 6b13b7678541f09ecb520833`, `mode shareNow`, `schedulingType automatic`. Confirm with `get_post` that it was sent and capture the X link (`externalLink`).
 
 ## What works on X in 2026 (research summary)
 
-- **Replies are the strongest signal**, far above likes; the first 30–60 minutes decide most of the reach. Every post ends with a question that is easy to answer.
-- **The hook is the strategy.** Readers decide within the first ~90–120 characters, so line 1 must land alone.
-- **Hashtags: 1–2, never more.** More than two looks spammy and cuts reach; zero is fine for strong posts.
-- **No external links. Ever.** Link posts from free accounts get near-zero engagement. No link in the post or in a reply.
-- **Native media helps.** Upload images/video directly. Text and image posts lead engagement on X.
-- **Threads:** 5–9 posts is the sweet spot; below 4 a thread does worse than a single post. Each post one idea; first post must stand alone; last post is the question + follow call.
-- **Format reality for a free account:** single posts for daily rhythm; threads for the deepest story of the day on set days.
-- **Image carousels:** X switched multi-image posts from a 2x2 grid to a swipe carousel (iOS from July 2026, rolling out to Android and web), and raised the limit from 4 to 20 images per post (Nov 2026). Swipeable slide posts are a fast-growing format on X, so reuse the LinkedIn carousel slides as-is. Keep the cover slide strong: it's the only slide most people see before swiping.
+- **Replies are the strongest signal**, far above likes; a real back-and-forth is worth far more. The first 30–60 minutes decide most of the reach. Every post ends with a question that's easy to answer.
+- **The hook is the strategy.** Readers decide within the first ~90–120 characters. In a long post only the first ~280 characters show before "Show more", so the hook and the stakes must land there.
+- **Verified accounts get much more distribution**, and replies from verified accounts rank higher in conversations. Use it: the post is shown more widely, so the hook matters even more.
+- **Long single posts now beat threads** for opinion and analysis (dwell time is scored on the whole post). Threads still work for step-by-step lists, but 5–9 posts minimum.
+- **Hashtags: 1–2, never more.** Zero is fine for strong posts.
+- **No external links in the post.** Links are still downranked. If a source link is genuinely needed, put it in a reply, never the main post.
+- **Native media helps.** Upload images/video directly. Multi-image posts show as a swipe carousel (up to 20 images).
 
 ## What to post, per LinkedIn post
 
-| LinkedIn format | X format |
+| LinkedIn format | X format (Plus) |
 |---|---|
-| Text + image card | **Single post** + the same 1080×1350 card |
-| Carousel PDF | **Single post with the slides as a swipeable image carousel.** X can't show PDFs, but since mid-2026 it shows multi-image posts as a horizontal swipe carousel, and since Nov 2026 a post can hold up to 20 images. Attach all the slide PNGs in order (1.png first). If Buffer rejects more than 4 images, retry with 4: the cover plus the 3 strongest data/framework slides. |
-| Video | **Single post** + the same MP4 (native video) |
-| Wednesday and Saturday morning post (any format) | **Thread of 6 posts** instead of a single post (cover card or slide 1 on post 1, a framework slide on post 4 or 5) |
+| Text + image card | **Long single post** + the same 1080×1350 card |
+| Carousel PDF | **Long single post + all slide PNGs in order (1.png first)** as a swipe carousel. If Buffer rejects more than 4 images, use the cover plus the 3 strongest slides. |
+| Video | **Long single post** + the same MP4 (native video; Plus allows longer, 1080p video) |
+| Saturday morning (Lab) | **Thread of 6–7 posts** (the one weekly thread, a step-by-step format test), slides spread across the posts |
 
 Same design: reuse the exact image/slides/video already rendered for LinkedIn (design language v2). Never make a separate X design.
 
-## Writing the single post (≤280 characters, count them in code)
+## Writing the long single post (600–1,400 characters)
+
+Rewrite the LinkedIn post for X; don't paste it. X readers want it faster and sharper.
 
 ```
-<Line 1: the LinkedIn hook line 1, tightened, ≤ 90 characters, specific number or named company>
-<Line 2: the rehook or the sharpest fact>
+<Line 1: hook, under 90 characters, a precise number or named company, no question>
+<Line 2: the rehook / stakes>
+                                  <- everything above must fit in the first ~250 characters (before "Show more")
+<2–3 short lines: what happened, with the verified number>
 
-<One-line take: the jagged-intelligence key line>
+<The jagged-intelligence take: brilliant at X, stumbles at Y. One clear opinion.>
 
-<Closing question, answerable in one word or a choice>
+<3–4 ✅ lines: what leaders/engineers should do>
+
+<Key line>
+
+<Closing question, answerable in one word or a choice (A or B?)>
+
 #JaggedIntelligence #<one topic tag>
 ```
 
-- Rewrite for X; don't truncate the LinkedIn text. Short lines, white space.
-- 1–2 hashtags (default `#JaggedIntelligence` + one topic tag; on GITEX/UAE posts the event or `#UAE` tag replaces the topic tag). Never 3+.
-- Mentions: only plain-text names of companies/people in the story; @handles only if verified from an official profile in search results. Never guess a handle.
-- No "Follow Vevek Pandian" text in single posts (the card already carries it); no AI-disclosure line; no Greenfield or past employers; "UAE", never "Abu Dhabi".
-- Validate: `len(text) <= 280` (X counts emoji as 2; avoid emoji except a single ✅ list if needed).
+- Hook workshop: reuse the winning LinkedIn hook, then tighten it for X (shorter, sharper). If an alternative from the top-3 scored candidates is clearly punchier for X, use it.
+- Short lines, white space, no walls of text. 600–1,400 characters (count in code). Never over 25,000.
+- 1–2 hashtags (on GITEX/UAE posts the event tag or `#UAE` replaces the topic tag).
+- Mentions: plain-text names by default; an @handle only if it was verified from an official profile in search results. Never guess a handle.
+- No AI-disclosure line, no Greenfield or past employers, "UAE" never "Abu Dhabi". No "Follow" line in single posts (the card already carries it).
+- If Buffer still sees the channel as free, use the short version: hook (2 lines), key line, question, 1–2 hashtags, ≤280 characters.
 
-## Writing the thread (6 posts, each ≤280 characters)
+## Writing the Saturday thread (6–7 posts)
 
-1. **Hook** (stands alone): the LinkedIn hook + one line of stakes. Image: the card or carousel slide 1.
-2. **What happened**: the verified facts and the number.
-3. **Why it matters**: the jagged-intelligence angle (brilliant at X, stumbles at Y).
-4. **The framework**: 3 short ✅ lines. Image: the framework slide if there is one.
-5. **What to do**: 2–3 practical steps for leaders/engineers.
-6. **Close**: the key line, the question, "Follow @vevek_pandian for Jagged Intelligence", and the 1–2 hashtags (hashtags only on the last post).
+1. **Hook** (stands alone, ≤280 visible): the hook + one line of stakes. Image: slide 1.
+2. **What happened**: verified facts and the number.
+3. **Why it matters**: the jagged-intelligence angle.
+4. **The framework / levels**: one level or rule per line. Image: the framework slide.
+5. **How to apply it**: 2–3 practical steps.
+6. **Close**: key line, the question, "Follow @vevek_pandian for Jagged Intelligence", and the 1–2 hashtags (hashtags only here).
 
-In Buffer: set `text` to post 1 and `metadata.twitter.thread` to all 6 items (`{text, assets}`), with post 1's text identical to `text`. Assets use the top-level shape.
+In Buffer: set `text` to post 1 and `metadata.twitter.thread` to all items (`{text, assets}`), with post 1's text identical to `text`. Assets use the top-level shape. With Plus each thread post may run past 280 characters, but keep each one tight.
+
+## Engagement routine for Vevek (in every notification, one line)
+
+- Reply to every reply in the first 60 minutes, with a real follow-up (a question or a fact), not "thanks".
+- Spend 10 minutes a day replying thoughtfully to 3–5 big AI/tech accounts' fresh posts. Verified replies are boosted, and it is the fastest way to grow a new account.
+- Pin the best-performing post of the week to the profile (the weekly review names it).
 
 ## Log and report
 
