@@ -135,11 +135,105 @@ JOBS = [("s01-frontier", S1A), ("s01-peaks-valleys", S1B), ("s01-jagged-map-4-st
         ("s02-share-vs-security", S2A), ("s02-agent-incident", S2B), ("s02-4-rules", S2C)]
 
 
+# ---------- Covers, Story A (AI shopping agents) and Story B (first jobs) ----------
+def cover(kicker, title_html, sub, b_num, b_lbl, r_num, r_lbl):
+    big = MARK.replace('width="56" height="28"', 'width="70" height="35"')
+    rsize = 44 if len(r_num) > 8 else 60
+    return (f'<div class="dark" style="width:1600px;height:900px;padding:90px 110px;display:flex;flex-direction:column;justify-content:space-between;font-family:IN">'
+            f'<div style="display:flex;align-items:center;gap:18px">{big}<span class="code" style="font-size:30px">// jagged map · {kicker}</span></div>'
+            f'<div style="display:flex;gap:70px;align-items:center">'
+            f'<div style="display:flex;flex-direction:column;gap:30px;flex:1">'
+            f'<h1 style="font-family:SG;font-weight:700;font-size:86px;line-height:1.04;letter-spacing:-.02em;margin:0">{title_html}</h1>'
+            f'<p class="code" style="font-size:30px;color:#C9CED6;margin:0">// {sub}</p></div>'
+            f'<div style="width:390px;display:flex;flex-direction:column;gap:18px">'
+            f'<div style="background:#12202F;border:2px solid {BLUE};border-radius:22px;padding:26px 30px"><span class="code" style="font-size:22px;color:#8FB8E8">// brilliant</span><div style="font-family:SG;font-weight:700;font-size:60px;color:{BLUE}">{b_num}</div><span style="font-size:24px;color:#C9CED6">{b_lbl}</span></div>'
+            f'<div style="background:{TILE};border:2px solid {LINE};border-radius:22px;padding:26px 30px"><span class="code" style="font-size:22px;color:{MUTED}">// breaks</span><div style="font-family:SG;font-weight:700;font-size:{rsize}px;color:{PAPER}">{r_num}</div><span style="font-size:24px;color:#C9CED6">{r_lbl}</span></div></div></div>'
+            f'<div style="display:flex;justify-content:space-between;align-items:flex-end;border-top:2px solid {LINE};padding-top:26px">'
+            f'<span style="font-family:SG;font-weight:600;font-size:30px">Vevek Pandian <span style="font-family:IN;font-weight:400;color:{MUTED};font-size:24px">· AI Engineering Leader · UAE</span></span>'
+            f'<span style="font-family:JB;font-weight:600;font-size:24px;color:{BLUE}">JaggedMap.com</span></div></div>')
+
+
+def col(head, items, hi):
+    c = BLUE if hi else PAPER
+    out = (f'<div style="flex:1;background:{"#12202F" if hi else TILE};border:2px solid {BLUE if hi else LINE};border-radius:24px;padding:34px 38px;display:flex;flex-direction:column;gap:22px">'
+           f'<span class="code" style="font-size:24px;color:{"#8FB8E8" if hi else MUTED}">// {head}</span>')
+    for n, t in items:
+        out += f'<div><div style="font-family:SG;font-weight:700;font-size:50px;line-height:1.05;color:{c}">{n}</div><div style="font-size:25px;line-height:1.35;color:#C9CED6;margin-top:6px">{t}</div></div>'
+    return out + '</div>'
+
+
+def hbar(label, pct, hi):
+    return (f'<div style="display:flex;align-items:center;gap:22px"><span style="width:280px;font-size:26px;color:#C9CED6">{label}</span>'
+            f'<div style="flex:1;height:58px;background:#11161E;border-radius:14px;overflow:hidden"><div style="width:{pct}%;height:100%;background:{BLUE if hi else "#3A4556"};border-radius:14px"></div></div>'
+            f'<span style="width:120px;font-family:SG;font-weight:700;font-size:48px;color:{BLUE if hi else PAPER}">{pct}%</span></div>')
+
+
+A0 = cover("essay 01", 'Your AI bought the wrong thing. <span class="hl">Your bank says you pay.</span>',
+           "the new rules for AI shopping agents", "~$50", "found by an agent that spotted a price drop",
+           "AT YOUR OWN RISK", "Wells Fargo's new terms for AI agents")
+A1 = frame("brilliant at the deal. careless with the wallet.",
+           'What AI agents can do for you, and <span class="hl">who pays when they get it wrong</span>',
+           '<div style="display:flex;gap:28px">'
+           + col("brilliant", [("~$50 back", "an agent spotted a price drop on shirts already bought"),
+                               ("$110 &rarr; $80", "a cable bill an agent talked down in one call")], True)
+           + col("breaks", [("&ldquo;Your risk&rdquo;", "Wells Fargo, from Nov 24: agent purchases count as yours"),
+                            ("Not settled", "whether those terms hold up in a dispute, says an ASU law professor")], False)
+           + '</div>',
+           "Sources: NPR · Bain &amp; Company · Wells Fargo and Citi terms via AZFamily (Dec 2026)")
+A2 = frame("black friday 2026, a reality check",
+           'Everyone is talking about AI shopping agents. <span class="hl">Hardly anyone buys with them yet.</span>',
+           '<div style="display:flex;gap:20px">'
+           + stat("55%", "of merchants saw an order placed by an AI agent", True, 80)
+           + stat("&lt;1%", "of all purchases came through agents", False, 80)
+           + stat("1 in 3", "retailers had AI shopping assistants live", True, 80)
+           + stat("+54%", "spent by shoppers who used a store's assistant", True, 80)
+           + '</div>',
+           "Sources: Accertify via CNBC · Salesforce Cyber Week 2026")
+A3 = frame("before you hand an AI your wallet",
+           '4 rules for letting AI <span class="hl">near your money</span>',
+           cards([("Set a hard cap", "Limit what the agent can spend. Keep it low."),
+                  ("Approve every purchase", "It finds. You decide. Turn on confirmations."),
+                  ("Read your bank's terms", "Search for &ldquo;AI agent&rdquo;. Five minutes now saves a fight later."),
+                  ("Start where mistakes are cheap", "Price drops, forgotten subscriptions, refund requests.")]),
+           "Vevek Pandian · Jagged Map")
+
+B0 = cover("essay 02", 'AI isn&rsquo;t coming for your job. <span class="hl">It&rsquo;s coming for your first one.</span>',
+           "who trains the experts of 2035?", "39%", "of AI-using employers grew headcount",
+           "47%", "said young staff were hit hardest when AI cuts came")
+B1 = frame("oecd survey, 8,000+ employers, 13 countries",
+           'Companies using AI are mostly hiring. <span class="hl">But not evenly.</span>',
+           '<div style="display:flex;gap:60px">'
+           '<div style="flex:1;display:flex;flex-direction:column;gap:22px"><span class="code" style="font-size:24px">// employers using AI, last 12 months</span>'
+           + hbar("grew headcount", 39, True) + hbar("cut headcount", 11, False) + '</div>'
+           f'<div style="flex:1;display:flex;flex-direction:column;gap:22px"><span class="code" style="font-size:24px;color:{MUTED}">// when AI played a part in cuts, who was hit harder?</span>'
+           + hbar("early-career staff", 47, True) + hbar("experienced staff", 9, False) + '</div></div>',
+           "Source: OECD AI Surveys of Employers and Workers, 1 Dec 2026")
+B2 = frame("the first job now expects you to have done the first job",
+           'The career ladder is <span class="hl">losing its bottom rung</span>',
+           '<div style="display:flex;gap:28px">'
+           + col("us job ads since 2021", [("+23%", "postings asking for 6+ years of experience"), ("&minus;4%", "entry-level postings")], True)
+           + col("pwc calls it &ldquo;seniorization&rdquo;", [("52%", "of new skills in entry-level ads for AI-exposed jobs used to be senior skills"), ("7%", "in the least AI-exposed jobs")], False)
+           + '</div>',
+           "Sources: Burning Glass Institute (Dec 2026) · PwC 2026 Global AI Jobs Barometer")
+B3 = frame("for leaders who don't want an empty bench",
+           '4 moves to keep <span class="hl">the ladder working</span>',
+           cards([("Keep hiring juniors", "On purpose. Or fight everyone for seniors in five years."),
+                  ("Give them judgement work", "AI drafts. The junior checks, questions and explains."),
+                  ("Pair them with AI and a person", "AI for speed. A mentor for what good looks like."),
+                  ("Measure how fast they grow", "Time to independence, not just output.")]),
+           "Vevek Pandian · Jagged Map")
+
+JOBS += [("a-cover", A0), ("a-deal-vs-wallet", A1), ("a-black-friday", A2), ("a-4-rules", A3),
+         ("b-cover", B0), ("b-oecd", B1), ("b-ladder", B2), ("b-4-moves", B3)]
+
+
 async def main():
     os.makedirs(OUT, exist_ok=True)
     async with async_playwright() as p:
         b = await p.chromium.launch()
         for name, html in JOBS:
+            if len(sys.argv) > 1 and name not in sys.argv[1:]:
+                continue
             pg = await b.new_page(viewport={"width": 1600, "height": 900})
             doc = f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}html,body{{width:1600px;height:900px;margin:0}}</style></head><body>{html}</body></html>'
             f = os.path.join(OUT, name + ".html"); open(f, "w").write(doc)
