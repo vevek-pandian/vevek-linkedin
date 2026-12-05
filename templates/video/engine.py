@@ -1,7 +1,7 @@
 import os
 REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
 TK = os.path.join(REPO, "toolkit")
-"""Jagged Intelligence video engine: spec -> HTML -> scene MP4s -> soundtrack -> final MP4.
+"""Jagged Map video engine: spec -> HTML -> scene MP4s -> soundtrack -> final MP4.
 Usage: python3 engine.py <spec_module> [stills|full]"""
 import asyncio, importlib, os, re, subprocess, sys, wave
 import numpy as np
@@ -104,7 +104,7 @@ def build_html(spec):
     D = t
     html = f"""<!doctype html><html><head><meta charset="utf-8"><style>{fonts()}{CSS}</style></head><body>
 <div id="bgl"></div>
-<div id="top"><div class="kick" id="kick">{ZIG}<span>// jagged intelligence</span></div><span id="tag" style="font-family:JB;font-size:26px;font-weight:500">{spec.TAG}</span></div>
+<div id="top"><div class="kick" id="kick">{ZIG}<span>// jagged map</span></div><span id="tag" style="font-family:JB;font-size:26px;font-weight:500">{spec.TAG}</span></div>
 <div id="progbg"></div><div id="prog"></div>
 {''.join(scenes)}
 <div id="scn" style="position:absolute;right:96px;top:228px;font-family:JB;font-size:24px;color:#9AA3AF"></div>

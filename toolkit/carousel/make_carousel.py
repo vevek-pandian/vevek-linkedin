@@ -1,4 +1,4 @@
-"""Jagged Intelligence carousel builder (design v2, from 3 Dec 2026).
+"""Jagged Map carousel builder (design v2, from 3 Dec 2026).
 
 Usage:
   python3 toolkit/carousel/make_carousel.py <spec.json> carousels/Carousel_N_Topic.pdf
@@ -131,7 +131,7 @@ def foot(s, last=False):
 def slide(s, i, n):
     t = s["type"]
     if t == "cover":
-        return f'''<div class="top"><div class="code" style="display:flex;gap:14px;align-items:center">{ZIG.format(c="#5AA9FF")}<span>// {s.get("kicker","jagged intelligence")}</span></div><span class="num">01 / {n:02d}</span></div>
+        return f'''<div class="top"><div class="code" style="display:flex;gap:14px;align-items:center">{ZIG.format(c="#5AA9FF")}<span>// {s.get("kicker","jagged map")}</span></div><span class="num">01 / {n:02d}</span></div>
 <div style="display:flex;flex-direction:column;gap:34px;margin-top:-30px">
 <h1 style="font-size:{s.get("size",98)}px;line-height:1.06">{md(s["title"])}</h1>
 <p class="code" style="font-size:32px;line-height:1.5;color:#C9CED6">{md(s.get("sub",""))}</p></div>

@@ -1,6 +1,14 @@
 # Vevek Pandian · LinkedIn design language
 
-Use this for every LinkedIn visual: single-image post cards, carousels, newsletter covers and banners. The brand name on visuals is **Jagged Intelligence**. Standard theme: **blue**.
+Use this for every LinkedIn visual: single-image post cards, carousels, newsletter covers and banners. The brand name on visuals is **Jagged Map** (renamed from Jagged Intelligence on 5 Dec 2026; JaggedMap.com). Standard theme: **blue**.
+
+## Brand: Jagged Map (from 5 December 2026)
+
+- **Name:** Jagged Map. Written as two words with capitals; the domain is written **JaggedMap.com** in visuals.
+- **Wordmark:** "Jagged" in text colour + "Map" in blue (`#5AA9FF` on dark, `#1D5FBF` on light), Space Grotesk 700, letter-spacing -0.035em.
+- **Mark:** the zigzag drawn as a route: small hollow nodes at each turn and a solid blue pin dot at the end (see `mark()` in `brand/make_brand_images.py`). Use it on banners, logos and avatars. Post kickers keep the simple zigzag.
+- **Kickers:** `// jagged map` by default; single post cards say "Jagged Map" top-right.
+- **Brand files:** `brand/images/` (LinkedIn and X banners, LinkedIn page cover, avatar, Medium logo/header/footer/cover).
 
 ## 0. Design v2: the standard from 3 December 2026 (overrides anything below that conflicts)
 
@@ -100,8 +108,8 @@ Other accents exist in the template's colour picker (green `#34D27B`, amber `#F5
 
 ## 4. Signature elements
 
-- **Zigzag mark:** a small jagged polyline (44 × 22 px, 3.5 px stroke, rounded joins) before the kicker, in blue. It stands for "jagged intelligence". A wider faint zigzag (`#2A313C`) can sit above the cover footer.
-- **Kicker + slide number** on every slide: kicker top-left, `01 / 06` top-right (or "Jagged Intelligence" on single post cards).
+- **Zigzag mark:** a small jagged polyline (44 × 22 px, 3.5 px stroke, rounded joins) before the kicker, in blue. It stands for "jagged map". A wider faint zigzag (`#2A313C`) can sit above the cover footer.
+- **Kicker + slide number** on every slide: kicker top-left, `01 / 06` top-right (or "Jagged Map" on single post cards).
 - **Photo footer** on every slide and card: round headshot (72 px on inner slides, 84 px on post cards, 96 px on covers, 140 px on the last slide), object-position 50% 22%, 3 px ring in the slide's blue. Next to it: **Vevek Pandian** (Space Grotesk 600) and **AI Engineering Leader · UAE** (Inter, 75% opacity). Source line on the right.
 - **Location wording:** always "UAE", never "Abu Dhabi".
 - **No employer:** never show Greenfield on visuals.
@@ -142,7 +150,7 @@ One card per text post, same palette and footer. Pick one layout:
 - **Framework:** 3 rows or a 2 × 2 grid of the post's ✅ points.
 - **Comparison:** two bars or before/after.
 
-Top-right label reads "Jagged Intelligence". Alternate dark/light across the week.
+Top-right label reads "Jagged Map". Alternate dark/light across the week.
 
 ---
 
@@ -150,7 +158,7 @@ Top-right label reads "Jagged Intelligence". Alternate dark/light across the wee
 
 - **Format:** 1080 × 1920 vertical, 30 fps, H.264 + AAC, 25–35 seconds. All text on screen (works muted).
 - **Framing:** always through Jagged Intelligence: where AI (or its rollout) is brilliant vs where it quietly stumbles.
-- **Persistent elements:** zigzag "Jagged Intelligence" kicker top-left, small context tag top-right (e.g. "New study · Nov 2026"), thin blue progress bar under it, photo footer (104 px photo, name, "AI Engineering Leader · UAE") with the source on the right.
+- **Persistent elements:** zigzag "jagged map" kicker top-left, small context tag top-right (e.g. "New study · Nov 2026"), thin blue progress bar under it, photo footer (104 px photo, name, "AI Engineering Leader · UAE") with the source on the right.
 - **6 scenes:**
   1. Hook (dark): white line + blue punchline + one jagged-intelligence sentence
   2. Big number (dark): counts up in blue, the comparison number in grey `#4A5563`

@@ -1,6 +1,6 @@
-# Setting up "Jagged Intelligence" on Medium
+# Setting up "Jagged Map" on Medium
 
-Prepared 5 December 2026. Images are in `images/`. Facts about how Medium works are linked in **Sources** at the end; Medium changes its settings pages often, so if a menu name differs, look for the closest match.
+Prepared 5 December 2026 (rebranded to Jagged Map the same day). Images are in `brand/images/` in the repo; the same files were sent to you in chat. Facts about how Medium works are linked in **Sources** at the end; Medium changes its settings pages often, so if a menu name differs, look for the closest match.
 
 ---
 
@@ -10,12 +10,12 @@ Prepared 5 December 2026. Images are in `images/`. Facts about how Medium works 
 
 | | Your own publication | Submitting to a big AI publication |
 |---|---|---|
-| What it gives you | A brand home ("Jagged Intelligence"), a follow button for the brand, your own banners and navigation, and later the chance to join Medium's **Boost Nomination** and **Editor Partner** programmes | Instant reach: their followers see your story. Data Science Collective (the largest AI/ML publication on Medium, ~919K followers) is open to submissions |
+| What it gives you | A brand home ("Jagged Map"), a follow button for the brand, your own banners and navigation, and later the chance to join Medium's **Boost Nomination** and **Editor Partner** programmes | Instant reach: their followers see your story. Data Science Collective (the largest AI/ML publication on Medium, ~919K followers) is open to submissions |
 | Readers on day 1 | Close to zero; it grows with your followers | Thousands, if accepted |
 | Control | Full | Their editors' rules and timing |
 
 **Recommended plan:**
-1. **Create the Jagged Intelligence publication now** (free with your membership) and publish your weekly essays there. It builds the brand you already use on LinkedIn and X.
+1. **Create the Jagged Map publication now** (free with your membership) and publish your weekly essays there. It builds the brand you already use on LinkedIn and X.
 2. **Once a month, submit your strongest story to a large AI publication** instead (Data Science Collective, Towards AI or Level Up Coding). Use those stories to send readers back to your publication in the end-of-story template.
 3. **After 3–6 months of steady publishing,** apply to Medium's **Boost Nomination Program** as a publication. Medium looks for a focused topic, Boost-quality stories, editors with real expertise, and clear submission guidelines. You'd have all four.
 
@@ -32,31 +32,32 @@ Two rules to remember:
 
 | Field | What to enter |
 |---|---|
-| **Name** | Jagged Intelligence |
-| **Tagline** (short description) | Where AI is brilliant, where it quietly stumbles, and how engineering leaders build for both. |
-| **Avatar / icon** | `images/pub-avatar-1000.png` (square, 1000×1000) |
-| **Logo** (shown at the top of every story) | `images/pub-logo-600x72.png` (600×72, transparent, dark text for a white header). Use `pub-logo-dark-600x72.png` if you choose a dark header colour |
+| **Name** | Jagged Map |
+| **Tagline** (short description) | Where AI is brilliant, where it breaks, and how engineering leaders build for both. |
+| **Avatar / icon** | `avatar-1000.png` (square, 1000×1000) |
+| **Logo** (shown at the top of every story) | `medium-logo-600x72.png` (600×72, transparent, dark text for a white header). Use `medium-logo-dark-600x72.png` if you choose a dark header colour |
 | **Contact email** | Your public writing email |
 | **Topics / tags** | Artificial Intelligence, Machine Learning, Leadership, Software Engineering, Technology |
 | **Social links** | Your LinkedIn and X (@vevek_pandian) |
-| **Custom URL** | `medium.com/jagged-intelligence` (or the closest free one) |
+| **Custom URL** | `medium.com/jagged-map` (or the closest free one) |
+| **Custom domain** (later, optional) | `JaggedMap.com`, with Medium's Pro Writer Tools ($70 first year). Until then, forward JaggedMap.com to `medium.com/jagged-map` in your domain registrar's settings (free) |
 
-3. **Homepage → Header:** choose the **large** header with an image and upload `images/pub-header-2000x1000.png` (2:1; Medium's minimum is 1500×750). Header colour: **ink `#0D1117`**, accent **blue `#5AA9FF`**. If the header shows the publication name as text over the image, turn that text off: the image already has it.
+3. **Homepage → Header:** choose the **large** header with an image and upload `medium-header-2000x1000.png` (2:1; Medium's minimum is 1500×750). Header colour: **ink `#0D1117`**, accent **blue `#5AA9FF`**. If the header shows the publication name as text over the image, turn that text off: the image already has it.
 4. **Navigation** (up to about 5 tabs): `Essays` · `Field Guides` · `Leadership` · `UAE AI` · `Write for us` (add the last one later, when you open submissions).
 5. **About page:** paste the text below.
 6. **Writers:** just you for now. Add editors only if you open submissions.
 
 ### About page text (paste as is)
 
-> **Jagged Intelligence** is about the shape of AI that nobody draws on the slide.
+> **Jagged Map** is about the shape of AI that nobody draws on the slide.
 >
-> Today's AI can beat researchers at their own work and still miss something a junior engineer would catch. That uneven edge, brilliant here and quietly wrong right next to it, is where projects succeed or fail.
+> Today's AI can beat researchers at their own work and still miss something a junior engineer would catch. Researchers call this *jagged intelligence*: brilliant here, quietly wrong right next to it. That edge is where projects succeed or fail, so we map it.
 >
 > Each week: one deep dive for engineering leaders, builders and students on where AI is brilliant, where it stumbles, and how to build teams and systems that work with both. Every number is sourced. No hype, no doom.
 >
 > Written by **Vevek Pandian**, AI Engineering Leader in the UAE.
 >
-> Follow the publication to get each new essay in your feed.
+> Follow the publication to get each new essay in your feed. More at **JaggedMap.com**.
 
 ---
 
@@ -68,7 +69,7 @@ Profiles with a full, specific bio convert noticeably more readers into follower
 |---|---|
 | **Name** | Vevek Pandian |
 | **Photo** | Your usual headshot (`toolkit/assets/photo.jpg`) |
-| **Short bio** (160 characters max) | AI Engineering Leader, UAE. Writing about jagged intelligence: where AI is brilliant, where it stumbles, and how teams build for both. |
+| **Short bio** (160 characters max) | AI Engineering Leader, UAE. Writing Jagged Map: where AI is brilliant, where it breaks, and how teams build for both. JaggedMap.com |
 | **About section** | Re-use the publication About text, written in first person |
 | **Pinned story** | Pin your best-performing story once you have 3 or more |
 
@@ -78,14 +79,14 @@ Profiles with a full, specific bio convert noticeably more readers into follower
 
 | Image | File | Size | Where it goes |
 |---|---|---|---|
-| Publication avatar | `pub-avatar-1000.png` | 1000×1000 | Publication settings → avatar. Medium shows it small and round, so the mark is centred |
-| Publication logo | `pub-logo-600x72.png` | 600×72 | Publication settings → logo. Medium's logo area is 72 px tall, up to 600 px wide |
-| Logo for a dark header | `pub-logo-dark-600x72.png` | 600×72 | Only if the header colour is dark |
-| Publication header | `pub-header-2000x1000.png` | 2000×1000 (2:1) | Homepage → large header image. Medium's minimum is 1500×750 |
-| Story cover | `cover-01-jagged-frontier-1600x900.png` | 1600×900 (16:9) | First image in the story. Medium uses it as the preview card on Medium, LinkedIn and X |
-| End-of-story banner | `promo-footer-1600x500.png` | 1600×500 | Bottom of every story, above the follow text |
+| Publication avatar | `avatar-1000.png` | 1000×1000 | Publication settings → avatar. Medium shows it small and round, so the mark is centred |
+| Publication logo | `medium-logo-600x72.png` | 600×72 | Publication settings → logo. Medium's logo area is 72 px tall, up to 600 px wide |
+| Logo for a dark header | `medium-logo-dark-600x72.png` | 600×72 | Only if the header colour is dark |
+| Publication header | `medium-header-2000x1000.png` | 2000×1000 (2:1) | Homepage → large header image. Medium's minimum is 1500×750 |
+| Story cover | `medium-cover-01-1600x900.png` | 1600×900 (16:9) | First image in the story. Medium uses it as the preview card on Medium, LinkedIn and X |
+| End-of-story banner | `medium-promo-footer-1600x500.png` | 1600×500 | Bottom of every story, above the follow text |
 
-To make new story covers in the same style, edit and run `python3 medium/make_medium_images.py`.
+To make new story covers in the same style, edit the COVER block and run `python3 brand/make_brand_images.py`.
 
 ---
 

@@ -1,6 +1,6 @@
-# Jagged Intelligence content run: RUNBOOK
+# Jagged Map content run: RUNBOOK
 
-This is the runbook for the scheduled task "Jagged Intelligence daily AI post". It runs **every day at 08:32 UAE time**. Each run finds the single most viral AI story of the last 24 hours, makes one LinkedIn post with a visual, **publishes it immediately** through Buffer (shareNow), and updates the content log. Nothing is queued in advance.
+This is the runbook for the scheduled task "Jagged Map daily AI post". It runs **every day at 08:32 UAE time**. Each run finds the single most viral AI story of the last 24 hours, makes one LinkedIn post with a visual, **publishes it immediately** through Buffer (shareNow), and updates the content log. Nothing is queued in advance.
 
 Everything a fresh session needs is in this repo:
 
@@ -20,7 +20,7 @@ Python needs `playwright` (preinstalled with Chromium), `numpy`, `pypdf`, `openp
 ## Fixed facts
 
 - **Person:** Vevek Pandian, AI Engineering Leader, UAE.
-- **Brand:** "Jagged Intelligence": where AI is brilliant and where it quietly stumbles.
+- **Brand:** **Jagged Map** (JaggedMap.com; renamed from "Jagged Intelligence" on 5 Dec 2026). Tagline: "Where AI is brilliant, where it breaks, and how to build for both." The idea behind it is still called *jagged intelligence*: use that phrase in posts to describe the concept, and "Jagged Map" as the brand name (visual labels, kickers, Medium publication, sign-offs). Brand hashtag: `#JaggedMap`. Brand assets: `brand/` (banners, logos, avatar; rebuild with `python3 brand/make_brand_images.py`).
 - **Buffer:** organisation "My Organization" `5b505238cd0a06925135162d`, LinkedIn channel `6aff2c55ece6dfde5f21aa24`, X channel `6b13b7678541f09ecb520833` (@vevek_pandian, X Plus: long posts up to 25,000 characters), timezone Asia/Dubai (+04:00).
 - **X cross-post:** whenever a LinkedIn post is published, publish the X version straight after, following `toolkit/X.md`. Same frequency as LinkedIn: if the morning LinkedIn post skips, X skips. The one exception is the evening run's X-only short post on LinkedIn skip nights (see "Two runs a day").
 - **Posting time:** one post a day, published around 08:45–09:15 UAE time (best LinkedIn window for UAE + India mornings). Buffer queue slots are not used.
@@ -32,8 +32,8 @@ Python needs `playwright` (preinstalled with Chromium), `numpy`, `pypdf`, `openp
 
 | Run | Starts (UAE) | Posts around | Audience |
 |---|---|---|---|
-| **Morning** ("Jagged Intelligence daily AI post") | 08:32 | ~09:00 UAE | UAE, GCC, India, Europe |
-| **Evening / US** ("Jagged Intelligence US evening post") | 21:07 | ~21:30 UAE = ~12:30pm ET / ~9:30am PT | United States and Canada |
+| **Morning** ("Jagged Map daily AI post") | 08:32 | ~09:00 UAE | UAE, GCC, India, Europe |
+| **Evening / US** ("Jagged Map US evening post") | 21:07 | ~21:30 UAE = ~12:30pm ET / ~9:30am PT | United States and Canada |
 
 The evening run follows the same steps below, with these differences:
 - Research news from the **last 12–24 hours**, favouring what US tech leaders and engineers are talking about (US companies, US research, US policy and markets, Silicon Valley moves).
@@ -64,7 +64,7 @@ The only silent case is an evening run that deliberately skips.
 
 ## Steps for each run (daily)
 
-0. **Read this week's plan.** After cloning, read `logs/next-week.md` (written every Sunday at 20:37 UAE by the "Jagged Intelligence weekly performance review" task) and follow its instructions for the current week, as long as they stay inside the fixed rules in this runbook. The weekly review also updates `toolkit/HOOKS.md` and refreshes the hook and tag research on the first Sunday of each month, so the daily runs no longer do a Monday check.
+0. **Read this week's plan.** After cloning, read `logs/next-week.md` (written every Sunday at 20:37 UAE by the "Jagged Map weekly performance review" task) and follow its instructions for the current week, as long as they stay inside the fixed rules in this runbook. The weekly review also updates `toolkit/HOOKS.md` and refreshes the hook and tag research on the first Sunday of each month, so the daily runs no longer do a Monday check.
 1. **Get the repo.** Attach `vevek-pandian/vevek-linkedin` with push access (add_repo, access "push"), then clone it.
 2. **Read the log.** Open `logs/linkedin-content-log.md`. Never repeat a topic, company angle or hook from the last 30 days. A genuinely new development on an old story is fine if the angle is new.
 3. **Research today's story.**
@@ -80,16 +80,16 @@ The only silent case is an evening run that deliberately skips.
    - **Monday, Wednesday and Thursday (morning run):** an 8-slide **carousel** PDF in design v2 (DESIGN_LANGUAGE §0: highlighter, code notes, icon flow, progress tracker, large cover photo; 8 slides is the sweet spot for dwell time) (`toolkit/carousel/`). Build it around a framework, a checklist or a set of real numbers; fall back to an image card only if the story is too thin for 8 slides. The framework/checklist slide must be worth saving, with "Save this…" in its footer, because saves are weighted far above likes. Always attach the PDF as a Buffer `document` asset (a real LinkedIn document post), never as text only.
    - **Evening run:** image card by default, but use a carousel whenever the story has a framework or several numbers (aim for 1–2 evening carousels a week).
    - **Friday:** a 25–35 s vertical **video** (`templates/video/`) with its own original calm soundtrack (new key, voice and tempo), but only when the story is visual or numbers-driven. Our videos averaged ~110 impressions vs ~235 for image cards in Nov 2026, so otherwise make a carousel.
-   - **Saturday: "Jagged Intelligence Lab"**, an evergreen how-to carousel (8 slides) that people save, for engineers and students. Build it as levels 0–4 with the progress tracker (`"track": [5, n]`), e.g. "5 levels to a production LLM app" or "5 levels of agent guardrails". Tie it to a story from the week where possible, and never repeat a Lab topic from the log. The cover kicker is `// jagged intelligence lab`.
+   - **Saturday: "Jagged Map Lab"**, an evergreen how-to carousel (8 slides) that people save, for engineers and students. Build it as levels 0–4 with the progress tracker (`"track": [5, n]`), e.g. "5 levels to a production LLM app" or "5 levels of agent guardrails". Tie it to a story from the week where possible, and never repeat a Lab topic from the log. The cover kicker is `// jagged map lab`.
    - **Sunday:** a lighter take, or a student-focused lesson tied to the day's news.
 5. **Viral checklist (apply before writing).**
    - **Hook: follow `toolkit/HOOKS.md` every time.** Run the hook workshop: 10 candidates from at least 4 formulas, scored on Specific / Short / Tension / Stakes / True / On-brand, then post the winner. Line 1 is 3–9 words with a precise number or named company and no question; line 2 is the rehook; together they stay under 140 characters so both show before "see more" on mobile. The card headline or carousel cover repeats the hook.
    - **No external links in the post body or first comment** (reported ~60% reach penalty). Name the source in words instead.
    - **Closing question must be easy to answer in one line**, ideally a choice ("which rule would you move first?", "A or B?"), never "thoughts?".
    - **Add one clear, specific opinion** that only an AI engineering leader would make (a trade-off, a prediction, a "here's what I'd do"). Never invent personal anecdotes, meetings or places Vevek has been. Avoid generic AI phrasing ("in today's fast-paced world", "game-changer", "delve"); posts that read as low-effort AI lose reach.
-   - **Hashtags and mentions: follow `toolkit/TAGS.md`.** 2 hashtags by default (#JaggedIntelligence plus one specific topic tag; max 3 on UAE or event posts). Tag only companies or people named in the story, 1–3 at most, woven into the sentence. Auto-tag a company page through Buffer annotations only if it is in the TAGS.md verified registry; otherwise use the plain-text name and list it under "Suggested tags" in the report. Never auto-tag people, and never guess an ID.
+   - **Hashtags and mentions: follow `toolkit/TAGS.md`.** 2 hashtags by default (#JaggedMap plus one specific topic tag; max 3 on UAE or event posts). Tag only companies or people named in the story, 1–3 at most, woven into the sentence. Auto-tag a company page through Buffer annotations only if it is in the TAGS.md verified registry; otherwise use the plain-text name and list it under "Suggested tags" in the report. Never auto-tag people, and never guess an ID.
    - **No engagement pods, no "comment YES to get the PDF" bait.**
-6. **Write the post** in the house style: 2-line hook (statement, then punchline), short paragraphs with the jagged-intelligence framing, 3–5 ✅ points, a one-line key line, practical steps, a specific closing question, ~900–1,300 characters, 2 CamelCase hashtags (#JaggedIntelligence plus one specific topic tag; max 3 on UAE/event posts, see `toolkit/TAGS.md`). No AI-disclosure line, no employer (Greenfield) or past employers, "UAE" never "Abu Dhabi", visual call to action "Follow Vevek Pandian".
+6. **Write the post** in the house style: 2-line hook (statement, then punchline), short paragraphs with the jagged-intelligence framing, 3–5 ✅ points, a one-line key line, practical steps, a specific closing question, ~900–1,300 characters, 2 CamelCase hashtags (#JaggedMap plus one specific topic tag; max 3 on UAE/event posts, see `toolkit/TAGS.md`). No AI-disclosure line, no employer (Greenfield) or past employers, "UAE" never "Abu Dhabi", visual call to action "Follow Vevek Pandian".
 7. **Make the visual** per `toolkit/DESIGN_LANGUAGE.md` (blue theme, alternate dark/light). Look at it before using it; fix any overflow.
 8. **Push** media to GitHub and check the commit-SHA raw URL returns 200.
 9. **Publish now in Buffer** with `create_post`: `mode: shareNow`, `schedulingType: automatic`, channel `6aff2c55ece6dfde5f21aa24`. Image `{image:{url, metadata:{altText}}}`, video `{video:{url, metadata:{title}}}`, carousel `{document:{url, title, thumbnailUrl}}`. Then `get_post` to confirm status "sent" and capture the LinkedIn link.
@@ -106,7 +106,7 @@ Every **morning run** from 7 to 11 December is a GITEX post. Dates: GITEX Summit
 - **Research each day** from the last 24 hours of GITEX coverage: gitex.com news, WAM, Dubai Media Office, The National, Gulf News, Khaleej Times, Gulf Business, Zawya, Arabian Business and exhibitor newsrooms (G42, Core42, e&, du, Microsoft, AWS, Google, Oracle, IBM, Huawei, Dubai Digital Authority, TDRA, UAE Cybersecurity Council, DEWA, plus robotics firms such as Unitree and UBTECH). Pick the single announcement, number or debate most likely to go viral, framed through jagged intelligence.
 - **Suggested arc** (the usual format days still apply): Mon 7 carousel "What to watch at GITEX 2026: where AI is brilliant vs where it stumbles"; Tue 8 image card on Day 1's biggest announcement; Wed 9 carousel on the strongest AI, agentic or sovereign-AI announcements; Thu 10 carousel on robotics, embodied AI or cyber; Fri 11 wrap "5 GITEX lessons for engineering leaders" (carousel).
 - **Voice: commentary and analysis, never attendance.** Write as an AI engineering leader reading the announcements: "GITEX Day 2: the announcement engineering leaders should watch". **Never** claim or imply being there ("I'm at GITEX", "walking the halls", "on the floor", "at our booth", "come say hi", "see you there", "met with"), and **never** say Vevek is not attending. Just don't make it about where he is.
-- **Hashtags (3):** `#JaggedIntelligence #GITEX2026 #UAE` (use `#GITEXGLOBAL` instead of `#UAE` for a global company's announcement, `#ExpandNorthStar` for startup stories). Name every company, entity and speaker discussed in plain text, and list the relevant pages under "Suggested tags" in the report (see `toolkit/TAGS.md`).
+- **Hashtags (3):** `#JaggedMap #GITEX2026 #UAE` (use `#GITEXGLOBAL` instead of `#UAE` for a global company's announcement, `#ExpandNorthStar` for startup stories). Name every company, entity and speaker discussed in plain text, and list the relevant pages under "Suggested tags" in the report (see `toolkit/TAGS.md`).
 - **Evening runs that week are NOT GITEX.** The morning owns GITEX for the UAE audience; the evening covers the single most viral AI story of that day (global, aimed at US tech leaders, engineers and students), on LinkedIn and X. Never a GITEX announcement, never the morning's story or angle. Still selective (strong stories only) and inside the 2-posts-a-day and 8-hour rules.
 - **X during GITEX week:** the morning X post is the GITEX post too, written for the UAE audience: a long single post (Saturday thread rules unchanged) with the same visuals, hook and stakes in the first ~250 characters, a UAE angle (UAE entities, Dubai, what it means for teams in the UAE), 2 hashtags `#GITEX2026 #UAE` (or `#GITEX2026 #GITEXGLOBAL` for a global company's announcement), and companies named in plain text. Same no-attendance voice. The evening X post follows the evening's non-GITEX AI story.
 

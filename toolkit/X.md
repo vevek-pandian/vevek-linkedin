@@ -50,7 +50,7 @@ Rewrite the LinkedIn post for X; don't paste it. X readers want it faster and sh
 
 <Closing question, answerable in one word or a choice (A or B?)>
 
-#JaggedIntelligence #<one topic tag>
+#JaggedMap #<one topic tag>
 ```
 
 - Hook workshop: reuse the winning LinkedIn hook, then tighten it for X (shorter, sharper). If an alternative from the top-3 scored candidates is clearly punchier for X, use it.
@@ -68,7 +68,7 @@ Rewrite the LinkedIn post for X; don't paste it. X readers want it faster and sh
 3. **Why it matters**: the jagged-intelligence angle.
 4. **The framework / levels**: one level or rule per line. Image: the framework slide.
 5. **How to apply it**: 2–3 practical steps.
-6. **Close**: key line, the question, "Follow @vevek_pandian for Jagged Intelligence", and the 1–2 hashtags (hashtags only here).
+6. **Close**: key line, the question, "Follow @vevek_pandian for more from Jagged Map", and the 1–2 hashtags (hashtags only here).
 
 In Buffer: set `text` to post 1 and `metadata.twitter.thread` to all items (`{text, assets}`), with post 1's text identical to `text`. Assets use the top-level shape. With Plus each thread post may run past 280 characters, but keep each one tight.
 

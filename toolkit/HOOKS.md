@@ -1,4 +1,4 @@
-# Jagged Intelligence hook playbook
+# Jagged Map hook playbook
 
 Every post lives or dies on its first ~140 characters, which is what shows before "…see more" on mobile (~210 on desktop). Read this file before writing any post, and follow the **hook workshop** below every time.
 
@@ -28,13 +28,13 @@ These are vendor datasets and correlations, so treat them as strong defaults, no
 3. **Be precise**: "22.28%", "$201", "60,000", "35 days", never "many", "huge" or "a lot".
 4. **Open a curiosity gap you close in the post.** The answer must be in the body. Never bait-and-switch.
 5. **Name the stakes for the reader**: their job, team, budget, career, country. Engineers and leaders need to feel "this is about me".
-6. **Use tension, not hype**: brilliant vs stumbling, expected vs actual, before vs after, the number vs the reality. This is the Jagged Intelligence signature.
+6. **Use tension, not hype**: brilliant vs stumbling, expected vs actual, before vs after, the number vs the reality. This is the Jagged Map signature.
 7. **The visual repeats the hook.** The card headline or carousel cover uses the same words (with the ==highlight== on the twist), so the image and text hit together.
 8. **Never**: invented or rounded-up numbers, fear-mongering, fake urgency, "you won't believe", all-caps, emoji in the hook, clickbait the post doesn't pay off, hooks about a real person's private life, or partisan politics. Viral reach on a false hook destroys trust. A hook must survive a fact-check.
 
 ---
 
-## 3. Hook formulas (Jagged Intelligence versions)
+## 3. Hook formulas (Jagged Map versions)
 
 Pick the formula that fits the story; don't force one.
 

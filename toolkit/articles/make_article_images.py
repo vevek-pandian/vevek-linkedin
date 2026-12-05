@@ -1,11 +1,11 @@
-"""Jagged Intelligence article images (design v2).
+"""Jagged Map article images (design v2).
 
 Usage:
   python3 toolkit/articles/make_article_images.py <spec.json> <out_dir>
 
 Spec JSON:
 {
-  "cover":  {"kicker": "jagged intelligence · article", "title": "Your agent's rules live in the ==wrong place.==", "sub": "// a field guide to AI agent guardrails"},
+  "cover":  {"kicker": "jagged map · article", "title": "Your agent's rules live in the ==wrong place.==", "sub": "// a field guide to AI agent guardrails"},
   "inline": [ {"name": "framework", "type": "grid", "title": "...", "sub": "...", "tiles": [[label,title,desc] x4], "hi": 2},
               {"name": "flow", "type": "flow", "title": "...", "note": "...", "nodes": [[icon,title,desc,on?] x3]} ]
 }
@@ -25,7 +25,7 @@ EXTRA = """
 def cover(c):
     return f'''<div class="cv dark">
 <div style="display:flex;flex-direction:column;justify-content:space-between;flex:1">
-<div class="code" style="display:flex;gap:16px;align-items:center;font-size:30px">{ZIG.format(c="#5AA9FF")}<span>// {c.get("kicker","jagged intelligence · article")}</span></div>
+<div class="code" style="display:flex;gap:16px;align-items:center;font-size:30px">{ZIG.format(c="#5AA9FF")}<span>// {c.get("kicker","jagged map · article")}</span></div>
 <div style="display:flex;flex-direction:column;gap:36px">
 <h1 style="font-size:{c.get("size",112)}px;line-height:1.05">{md(c["title"])}</h1>
 <p class="code" style="font-size:36px;color:#C9CED6;margin:0">{md(c.get("sub",""))}</p></div>
@@ -45,7 +45,7 @@ def inline(s):
             parts.append(f'<div class="node" style="width:300px"><div class="ic {"on" if on else ""}">{icon(nd[0],on)}</div><b>{nd[1]}</b><span>{md(nd[2])}</span></div>')
         body = f'<div style="display:flex;justify-content:space-around;align-items:flex-start">{"".join(parts)}</div>'
         theme = "light"
-    return f'''<div class="inl {theme}"><div class="top"><span class="code">// {s.get("kicker","jagged intelligence")}</span><span class="code" style="font-size:22px">Vevek Pandian · AI Engineering Leader · UAE</span></div>
+    return f'''<div class="inl {theme}"><div class="top"><span class="code">// {s.get("kicker","jagged map")}</span><span class="code" style="font-size:22px">Vevek Pandian · AI Engineering Leader · UAE</span></div>
 <div style="display:flex;flex-direction:column;gap:14px"><h2 style="font-size:64px;line-height:1.05">{md(s["title"])}</h2>
 <p class="code" style="font-size:26px;margin:0">// {s.get("sub", s.get("note",""))}</p></div>{body}</div>'''
 

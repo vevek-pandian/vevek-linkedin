@@ -5,7 +5,7 @@
 > - **Make it yours before you paywall it.** Medium does not allow mostly AI-generated writing behind the paywall, and can remove writers from the Partner Program for it. Using AI for outlining, fact-checking and grammar is allowed. So treat this as a detailed draft: rewrite it in your own words, and fill the two **[YOUR STORY]** slots with real experiences of your own. Those two paragraphs are what make it yours, and they're the part readers remember.
 > - If you publish it with only light edits, leave it **free** (not paywalled) and add a one-line AI-assistance note at the top. Medium requires one for AI-assisted text.
 > - Every number below is checked against the sources at the end. Keep the wording close to the sources if you edit those sentences.
-> - **Cover image:** `images/cover-01-jagged-frontier-1600x900.png`. **End banner:** `images/promo-footer-1600x500.png`.
+> - **Cover image:** `brand/images/medium-cover-01-1600x900.png`. **End banner:** `brand/images/medium-promo-footer-1600x500.png`.
 > - **Length:** about 1,250 words as drafted; about 1,450 with your two stories (a 6–7 minute read, the sweet spot on Medium).
 
 ---
@@ -17,7 +17,7 @@
 | **Title** (Medium's top line, 51 characters) | Brilliant at the Hard Part. Wrong on the Easy One. |
 | **Subtitle** | AI just beat the authors of 28 research papers at their own work. Here is why it still fails where you least expect it, and the 4-step map I use to build for both. |
 | **Tags (5)** | Artificial Intelligence · Machine Learning · Leadership · Software Engineering · Technology |
-| **Publication** | Jagged Intelligence |
+| **Publication** | Jagged Map |
 | **Paywall** | Members-only once you've rewritten it in your own voice (see the box above) |
 | **SEO title** (Story settings → SEO) | Jagged Intelligence: Why AI Fails at Easy Tasks |
 | **SEO description** | AI can beat researchers at their own work and still fail simple tasks. What "jagged intelligence" means for engineering leaders, with a 4-step map to build for it. |
@@ -33,7 +33,7 @@
 
 ## The story (paste from here)
 
-![Brilliant at the hard part. Wrong on the easy one.](images/cover-01-jagged-frontier-1600x900.png)
+![Brilliant at the hard part. Wrong on the easy one.](medium-cover-01-1600x900.png)
 
 # Brilliant at the Hard Part. Wrong on the Easy One.
 
@@ -91,7 +91,7 @@ The practical takeaway is simple: **how hard a task looks to you tells you almos
 
 ## The Jagged Map: 4 steps I use before trusting AI with anything that matters
 
-This is the part to save. It's what I'd want every team to do before an AI feature or agent goes anywhere near production.
+This is the part to save, and it's why this publication is called Jagged Map. It's what I'd want every team to do before an AI feature or agent goes anywhere near production.
 
 ### 1. Map the edge with your own tasks, not benchmarks
 
@@ -139,15 +139,15 @@ So here's my question for you, and I read every reply:
 
 Paste this after the sources on every story. Change only the line in brackets.
 
-![Know where AI breaks before it breaks on you. Follow Jagged Intelligence.](images/promo-footer-1600x500.png)
+![Know where AI breaks before it breaks on you. Follow Jagged Map.](medium-promo-footer-1600x500.png)
 
-**Thanks for reading Jagged Intelligence.** I'm Vevek Pandian, an AI engineering leader in the UAE. Every week I write one deep dive on where AI is brilliant, where it quietly stumbles, and how engineering teams build for both.
+**Thanks for reading Jagged Map.** I'm Vevek Pandian, an AI engineering leader in the UAE. Every week I write one deep dive on where AI is brilliant, where it quietly stumbles, and how engineering teams build for both.
 
-👉 **Follow [Jagged Intelligence](PUBLICATION-LINK)** so the next one lands in your feed.
+👉 **Follow [Jagged Map](https://medium.com/jagged-map)** so the next one lands in your feed. More at **JaggedMap.com**.
 👏 **If this was useful, clap (you can clap up to 50 times)** and **highlight the line you'd share with your team.** It helps the right people find it.
 💬 **[One-line version of this story's question, e.g. "Brilliant at the hard thing, or wrong on the easy one: which has surprised you more?"]**
 
-*More from Jagged Intelligence:* [link to story 2] · [link to story 3]
+*More from Jagged Map:* [link to story 2] · [link to story 3]
 *Daily takes:* Follow Vevek Pandian on LinkedIn and on X ([@vevek_pandian](https://x.com/vevek_pandian)).
 
 ---

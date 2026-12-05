@@ -52,7 +52,7 @@ p{margin:0}
 
 ZIG = '<svg width="44" height="22" viewBox="0 0 44 22"><polyline points="2,18 10,4 18,16 26,6 34,14 42,3" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/></svg>'
 
-def card(theme, kicker, body, src, tag="Jagged Intelligence"):
+def card(theme, kicker, body, src, tag="Jagged Map"):
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>{BASE}{EXTRA}</style></head><body>
 <div class="card {theme}">
   <div class="top"><div class="kicker">{ZIG}<span>// {kicker.lower()}</span></div><span class="tag">{tag}</span></div>

@@ -2,7 +2,7 @@
  "slides": [
   {
    "type": "cover",
-   "kicker": "jagged intelligence",
+   "kicker": "jagged map",
    "title": "Your agent's rules live in the ==wrong place.==",
    "sub": "4 zones. 1 framework.<br>// from prompt to boundary"
   },

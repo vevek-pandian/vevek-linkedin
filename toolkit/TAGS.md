@@ -13,9 +13,9 @@ Last research refresh: **2 Dec 2026**. Refresh with the monthly hook research (f
 
 ## 2. Hashtag rules
 
-- **2 hashtags by default:** `#JaggedIntelligence` plus **one specific topic tag** that names the story's real subject, e.g. `#AIAgents`, `#AIGovernance`, `#LLMOps`, `#AIinUAE`. Prefer specific over generic (`#AIAgents`, not `#AI` or `#Technology`).
+- **2 hashtags by default:** `#JaggedMap` plus **one specific topic tag** that names the story's real subject, e.g. `#AIAgents`, `#AIGovernance`, `#LLMOps`, `#AIinUAE`. Prefer specific over generic (`#AIAgents`, not `#AI` or `#Technology`).
 - **Max 3** for UAE or event posts: add `#UAE`, or the event tag (`#GITEX2026`).
-- **GITEX week (7–11 Dec 2026):** `#JaggedIntelligence #GITEX2026 #UAE`. Use `#GITEXGLOBAL` instead of `#UAE` when the story is a global company's announcement, and `#ExpandNorthStar` for startup stories.
+- **GITEX week (7–11 Dec 2026):** `#JaggedMap #GITEX2026 #UAE`. Use `#GITEXGLOBAL` instead of `#UAE` when the story is a global company's announcement, and `#ExpandNorthStar` for startup stories.
 - Put hashtags on the final line only. Never mid-sentence, never more than 3.
 - Per post: research the topic's live tag in 1 search (what the company, event or community actually uses, e.g. the event organiser's own tag) instead of guessing.
 
