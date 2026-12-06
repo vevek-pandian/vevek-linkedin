@@ -10,13 +10,14 @@ Last research refresh: **2 Dec 2026** (refresh with the monthly hook research).
 
 | File | What |
 |---|---|
-| `article.md` | Source text: publishing notes in an HTML comment at the top (title, SEO title, SEO description, image placement, word count), then the article |
+| `article.md` | **The main deliverable, ready to copy and paste.** Publishing notes in an HTML comment at the top (title, subtitle, SEO title, SEO description, image placement with captions, word count), then the article in clean Markdown |
 | `article.html` | The same article rendered for **rich copy-paste**: open in a browser, select all, paste into LinkedIn's editor, and headings, bold, lists and links carry over |
-| `cover.png` | 1920×1080 cover (16:9; LinkedIn shows article covers at 1280×720 or larger) |
-| `<name>.png` | 1–2 inline images, 1600×900, roughly one every 400–600 words |
+| `cover.jpg` | 1920×1080 cover: a beautiful HD **Unsplash photo of people** in the article's situation, never a generated graphic (`python3 toolkit/articles/fetch_photo.py <url> <folder>/cover.jpg cover`) |
+| `photo-1.jpg`, `photo-2.jpg` | 2 more Unsplash human photos, 1600×900 (`fetch_photo.py <url> <out> inline`) |
+| `<name>.png` | 1–2 Jagged Map graphics, 1600×900, for numbers or a framework only |
 | `images.json` | Spec for `python3 toolkit/articles/make_article_images.py articles/<folder>/images.json articles/<folder>` |
 
-Build article.html with Python `markdown` (see the 2026-12-agent-rules folder for the exact script pattern). Send article.md, article.html and all PNGs to Vevek with SendUserFile.
+Build article.html with Python `markdown` (see the 2026-12-agent-rules folder for the exact script pattern). Send article.md, article.html and all images to Vevek with SendUserFile.
 
 ## Best practices (2026)
 
@@ -32,9 +33,20 @@ Build article.html with Python `markdown` (see the 2026-12-agent-rules folder fo
 - **Distribution:** articles reach far fewer people in the feed than posts (around 5x less, per 2026 vendor data), so (a) publish it as a **newsletter edition** where possible, because subscribers get a notification and an email, and (b) let the next few daily posts tease one idea from it, without links.
 - **Accuracy:** every fact verified from a primary source or two reputable outlets; exact quotes only.
 
+## Learnings from Medium (from 6 Dec 2026; same rules as medium/MEDIUM_PLAYBOOK.md)
+
+- **Human, in Vevek's voice:** first person, calm, confident, a bit wry; short sentences mixed with longer ones; one clear opinion. It must read like a person wrote it. Strip every AI tell ("delve", "unlock", "in today's fast-paced world", "it's important to note", "game-changer", perfectly parallel groups of three, same-length paragraphs, template-sounding headers, piles of colons and em dashes, summaries that repeat the section). Never invent personal anecdotes.
+- **Simple, not technical:** a CFO or marketing director must follow every sentence. No code, no unexplained acronyms, no jargon. One everyday metaphor carries the main idea.
+- **The four legs:** a clear position in the title, recent news (last 30 days) as proof, named people, companies and numbers, and something useful to take away.
+- **Titles that make people open it:** specific beats curious. Patterns: "I did X. Y happened.", "Big thing happened. Here's the catch.", "Stop X. Start Y.", "We do X now. We just want Y." A one-line subtitle with the twist ("Usage went up. Trust went down.").
+- **Shape:** an opening scene or surprising fact in 3–4 very short lines; 4–6 sections with short punchy headers (2–4 words); a "But what about…" section answering the 2–3 strongest objections fairly; 3–4 plain-English rules or one "Monday test"; a short Conclusion, two or three punchy closing lines, then one specific question.
+- **3 pull quotes:** the most shareable lines, as bold block quotes (`> **…**`), that work out of context.
+- **Images (5–6):** the Unsplash photo cover, 2 Unsplash human photos at two moments in the story, 1–2 Jagged Map graphics. Unsplash rules: the Unsplash connector only (search_photos with landscape, free photos only; call download_asset for every photo used), warm natural unposed-looking photos of real-looking people, no logos or readable brands, never real public figures. Every image gets a written caption: a one-line takeaway, then "Photo by <name> on Unsplash" for photos or the source for graphics. Put each image's placement and caption in the publishing notes and as an italic line under the image placeholder in article.md.
+- Use Unsplash and any website automatically; never ask Vevek first.
+
 ## Notification
 
-Always send a PushNotification when the article package is delivered ("This week's LinkedIn article is ready to publish: <title>"), in addition to the SendUserMessage.
+Always notify Vevek when article.md is ready: send the files with SendUserFile, a SendUserMessage, and a PushNotification ("This week's LinkedIn article is ready to copy and paste: <title>").
 
 ## Cadence
 
