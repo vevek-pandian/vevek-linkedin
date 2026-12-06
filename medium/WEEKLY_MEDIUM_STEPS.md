@@ -22,6 +22,7 @@ Browser: Medium has no API. Use the built-in browser on Vevek's computer (load a
    - Click Approve and schedule, and confirm the page says "The story is scheduled to be added to Jagged Map on …".
    - Never click a button that publishes now.
 8. **Log.** Add each story to STORIES in `medium/build_medium_log.py` (next ID M03, M04…, status Scheduled, edit and live links). Run it, then run the xlsx skill's `recalc.py` on `logs/Jagged_Map_Medium_Stories.xlsx`. Add a content-log row (`toolkit/log/add_row.py` with topic prefix `[Medium]`) and run `build_log.py`. Commit and push.
+9. **Notify.** Send a PushNotification that starts with the titles: `Medium stories scheduled: "<title 1>" (Tue) and "<title 2>" (Thu)`, then the times.
 
 ## B. Weekly Medium performance review (Sunday review task)
 

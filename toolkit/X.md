@@ -81,7 +81,7 @@ In Buffer: set `text` to post 1 and `metadata.twitter.thread` to all items (`{te
 ## Log and report
 
 - In the content-log row, set "Delivered in" to `Buffer LinkedIn + X (single)` or `Buffer LinkedIn + X (thread)` plus the repo path.
-- Include the X link next to the LinkedIn link in the SendUserMessage and the PushNotification.
+- Include the X link next to the LinkedIn link in the SendUserMessage (daily posts send no PushNotification).
 - If the X publish fails but LinkedIn succeeded, keep the LinkedIn post, save the X text under `drafts/<date>-x/`, and say so in the notification. Never let X block LinkedIn.
 
 ## Sources (Dec 2026)

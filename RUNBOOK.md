@@ -46,7 +46,7 @@ The evening run follows the same steps below, with these differences:
 
 ## Run fully automatically
 
-Never ask Vevek for input or approval during a run: no questions and no confirmation requests, and no pausing before web searches, page fetches, Buffer, GitHub or Projects calls. Make every decision yourself using this runbook. If a source can't be fetched, use another reputable source. Only stop for the blockers listed at the end (then save the draft and send a PushNotification explaining what's waiting).
+Never ask Vevek for input or approval during a run: no questions and no confirmation requests, and no pausing before web searches, page fetches, Buffer, GitHub or Projects calls. Make every decision yourself using this runbook. If a source can't be fetched, use another reputable source. Only stop for the blockers listed at the end (then save the draft and explain what's waiting in the SendUserMessage; daily post runs send no PushNotification).
 
 **Page fetches must never trigger an approval prompt.** WebFetch runs without a prompt only for URLs that already appeared in this run's WebSearch or WebFetch results. A URL typed from memory, guessed, or made by editing a seen URL's path can stop the run to ask Vevek. So:
 - Always run WebSearch first and fetch only exact URLs from its results (or links shown on a page already fetched).
@@ -54,14 +54,16 @@ Never ask Vevek for input or approval during a run: no questions and no confirma
 - If a page you need isn't in the results, search again with a more specific query (e.g. the headline plus the outlet name) rather than building the URL.
 - If a fetch fails or would need approval, drop that page and use another reputable source from the results.
 
-## Push notifications (mandatory)
+## Push notifications (from 6 Dec 2026)
 
-Every run must end with a **PushNotification** (summary inside `<routine_summary>` tags) whenever it produces something for Vevek. This is required even when a SendUserMessage was also sent:
-- **Every post that goes out** (morning or evening): right after `get_post` confirms "sent". Lead with the hook and format, then give the LinkedIn link and the main source.
-- **Every weekly article package:** lead with "This week's LinkedIn article is ready to publish:" and the title.
-- **Every weekly performance review:** lead with the single most important finding.
-- **Any failure or held draft:** say what's waiting and why.
-The only silent case is an evening run that deliberately skips.
+**Daily posts (morning and evening, LinkedIn and X): never send a PushNotification**, not even on a skip or a held draft. Report in the SendUserMessage only.
+
+Every other run ends with one **PushNotification** (summary inside `<routine_summary>` tags), and every notification must **start with a clear title Vevek can read at a glance and act on**, in the form `<What>: "<Title>"`:
+- **Weekly LinkedIn article:** `LinkedIn article ready to copy and paste: "<article title>"`, then the subtitle in one line.
+- **Weekly performance review:** `Weekly review: "<the single most important finding, with its number>"`, then next week's experiment and the dashboard link.
+- **Medium stories** (when Vevek asks for them): `Medium stories scheduled: "<title 1>" (Tue) and "<title 2>" (Thu)`.
+- **Sunday Medium reminder:** `Medium: time to write this week's 2 stories`.
+- **Any failure in those runs:** `Needs attention: "<what failed>"`, then what's waiting and why.
 
 ## Steps for each run (daily)
 
@@ -95,7 +97,7 @@ The only silent case is an evening run that deliberately skips.
 8. **Push** media to GitHub and check the commit-SHA raw URL returns 200.
 9. **Publish now in Buffer** with `create_post`: `mode: shareNow`, `schedulingType: automatic`, channel `6aff2c55ece6dfde5f21aa24`. Image `{image:{url, metadata:{altText}}}`, video `{video:{url, metadata:{title}}}`, carousel `{document:{url, title, thumbnailUrl}}`. Then `get_post` to confirm status "sent" and capture the LinkedIn link.
 10. **Update the log**: one row `[today, "YYYY-MM-DD HH:MM (posted now)", format, hook, topic key, companies, pillar, key facts + sources, "Posted via Buffer", "Buffer + <repo path>"]` via `toolkit/log/add_row.py`, rebuild with `build_log.py`, commit and push. If the Projects tool is available, write `logs/linkedin-content-log.md` to project doc `claude/linkedin-content-log.md`.
-11. **Notify and report** (include the top 3 scored hook candidates and the "Suggested tags" list from `toolkit/TAGS.md` in the SendUserMessage). Right after `get_post` confirms the post is sent, send a **PushNotification** wrapped in `<routine_summary>` tags: the first sentence is the hook plus the format, followed by the LinkedIn link and one line on sources. Then send a SendUserMessage with the hook, format, LinkedIn link, and sources, and a one-line reminder to reply to comments within the first 60 minutes (the test window that decides reach).
+11. **Notify and report** (include the top 3 scored hook candidates and the "Suggested tags" list from `toolkit/TAGS.md` in the SendUserMessage). Do not send a PushNotification for daily posts. Right after `get_post` confirms the post is sent, send a SendUserMessage with the hook, format, LinkedIn link, and sources, and a one-line reminder to reply to comments within the first 60 minutes (the test window that decides reach).
 
 If something blocks the run (no strong story, Buffer or GitHub unreachable, publish error), don't guess and don't post something weak: save the draft under `drafts/<date>/` in the repo, push, and report what's waiting.
 

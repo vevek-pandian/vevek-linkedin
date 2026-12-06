@@ -46,7 +46,7 @@ Build article.html with Python `markdown` (see the 2026-12-agent-rules folder fo
 
 ## Notification
 
-Always notify Vevek when article.md is ready: send the files with SendUserFile, a SendUserMessage, and a PushNotification ("This week's LinkedIn article is ready to copy and paste: <title>").
+Always notify Vevek when article.md is ready: send the files with SendUserFile, a SendUserMessage, and a PushNotification starting with the clear title: `LinkedIn article ready to copy and paste: "<article title>"`, then the subtitle.
 
 ## Cadence
 
