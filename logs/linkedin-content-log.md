@@ -58,6 +58,7 @@ Check this before writing new posts. Do not repeat a topic key unless there is g
 | 52 | 2026-12-05 | 2026-12-05 21:45 (scheduled, X only) | X-only short | OpenAI says its AI just disproved the smooth 4D Poincaré conjecture, open for decades. | [H2] OpenAI claims disproof of smooth 4D Poincaré conjecture; unverified by topologists; verification is the new bottleneck | Jagged Map | Scheduled via Buffer |
 | 53 | 2026-12-06 | 2026-12-08 17:00 (Medium, scheduled) | Medium story (1,260 words, 5 images) | Your AI Bought the Wrong Thing. Your Bank Says That's Your Problem. | [Medium] AI shopping agents vs new bank terms (Wells Fargo AT YOUR OWN RISK) | Jagged Intelligence | Scheduled on Medium (Jagged Map) |
 | 54 | 2026-12-06 | 2026-12-10 17:00 (Medium, scheduled) | Medium story (1,155 words, 5 images) | AI Isn't Coming for Your Job. It's Coming for Your First One. | [Medium] AI and entry-level jobs: hiring overall, juniors hit hardest | Career & lessons | Scheduled on Medium (Jagged Map) |
+| 55 | 2026-12-06 | 2026-12-06 08:37 (posted now) | Text + image | Alibaba's free Qwen4 runs on a 24 GB laptop. Brilliant at code. Still not a drop-in for the cloud. | [H2] Qwen4-35B-A3B (Alibaba, 4 Dec, Apache 2.0): 35B/~3B active, 4-bit fits 21-25 GB; DeepSWE 61.8 vs 42.2; 4-bit 95.2% vs 95.3% (Unsloth); ~1.8x output tokens vs class median; student lesson: local vs cloud disagreement log (Sunday) | Jagged Intelligence | Posted via Buffer |
 
 ## Ideas backlog (researched, not yet used; re-verify before use)
 
