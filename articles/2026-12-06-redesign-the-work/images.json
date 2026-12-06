@@ -1,0 +1,5 @@
+{"cover":{"kicker":"jagged map · article","title":"Stop handing out AI tools. Start ==redesigning the work.==","sub":"// new oven, old kitchen"},
+ "inline":[
+  {"name":"numbers","type":"grid","kicker":"jagged map","title":"Agents moved fast. The ==controls== didn't.","sub":"EY survey of 1,754 senior leaders, published 3 Dec 2026","tiles":[["99%","Hit a snag","At least one agent issue or near miss in 12 months."],["41%","Let agents decide","Agents make or approve material business decisions."],["6%","Have the full chain","Monitoring, detection and recovery across most agents."],["64% vs 39%","Report savings","With that chain of control vs without it."]],"hi":2},
+  {"name":"kitchen","type":"flow","kicker":"jagged map","title":"Redesign the ==kitchen==, not just the oven","note":"the ai does the routine. people own the exceptions. the outcome gets measured.","nodes":[["robot","AI does the routine","checks documents, matches records, flags what's missing"],["user","People own the exceptions","only the odd cases reach a person, who decides",true],["chart","Measure the outcome","hours saved, errors caught, not seats bought"]]}
+ ]}
