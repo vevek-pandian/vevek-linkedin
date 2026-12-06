@@ -75,7 +75,7 @@ The only silent case is an evening run that deliberately skips.
    - Aim for at least 2 UAE-focused posts a week. Check the log to keep the balance.
    - Pick the one story most likely to go viral with senior tech leaders, engineers and students, and that fits the Jagged Intelligence lens (where AI is brilliant vs where it stumbles).
    - Confirm every fact and number from a primary source (company blog, filing, paper) or two reputable outlets. Quote people only with their exact words.
-   - Avoid partisan politics and private-life details. No photos of real people, no company logos.
+   - Avoid partisan politics and private-life details. No photos of real public figures, no company logos. Use beautiful, relevant human photos from Unsplash whenever one fits (toolkit/DESIGN_LANGUAGE.md "Photos (Unsplash)"): photo_card for image posts, a "photo" on the carousel cover, or the photo attached as the first image in Buffer. Never ask Vevek before using Unsplash or any website.
 4. **Pick the format for the day.**
    - Default: **text + image card** (1080×1350, `toolkit/cards/`).
    - **Monday, Wednesday and Thursday (morning run):** an 8-slide **carousel** PDF in design v2 (DESIGN_LANGUAGE §0: highlighter, code notes, icon flow, progress tracker, large cover photo; 8 slides is the sweet spot for dwell time) (`toolkit/carousel/`). Build it around a framework, a checklist or a set of real numbers; fall back to an image card only if the story is too thin for 8 slides. The framework/checklist slide must be worth saving, with "Save this…" in its footer, because saves are weighted far above likes. Always attach the PDF as a Buffer `document` asset (a real LinkedIn document post), never as text only.

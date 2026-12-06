@@ -91,3 +91,6 @@ In Buffer: set `text` to post 1 and `metadata.twitter.thread` to all items (`{te
 - X carousels: https://circleboom.com/blog/twitter-carousel/ , https://digitaltrends.com/social-media/x-now-lets-you-share-up-to-20-photos-and-videos-in-a-single-post
 - Hooks: https://metadatareactor.com/blog/how-to-go-viral-on-x-twitter-2026/
 - Hashtags: https://www.unfollr.com/blog/how-to-use-hashtags-on-x , https://metricool.com/how-many-hashtags-to-use/
+
+## Photos
+Use a beautiful, relevant Unsplash human photo whenever one fits (rules in DESIGN_LANGUAGE.md "Photos (Unsplash)"): as the photo_card background, or attached as the first image with the card after it. Never real public figures, no logos.

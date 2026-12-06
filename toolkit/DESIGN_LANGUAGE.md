@@ -186,8 +186,22 @@ Top-right label reads "Jagged Map". Alternate dark/light across the week.
 
 ## 11. Don'ts
 
-- No stock photos, no photos of real public figures, no company logos (company names as text are fine).
+- Stock photos only from Unsplash, following "Photos (Unsplash)" below. No photos of real public figures, no company logos (company names as text are fine).
 - No gradients, glows or emoji on visuals (the v2 dot and grid textures are the only background pattern).
 - No more than one highlighted tile per slide.
 - No text below 20 px.
 - Don't change the ✅ tick colour from green.
+
+## Photos (Unsplash), from 6 Dec 2026
+
+Vevek wants beautiful, relevant HD photos, mostly of people, on Medium, LinkedIn and X, to make posts feel human and stop the scroll.
+
+- **Source:** the Unsplash connector only (`search_photos`, then `download_asset` for every photo used: Unsplash requires it). Free photos only, never Unsplash+. Use it automatically; never ask Vevek first.
+- **What to pick:** real-looking people in the situation the post describes (someone shopping on a phone, a young professional at a desk, a mentor and a junior, a team in a meeting). Warm, natural light, landscape for Medium, portrait-friendly framing for 1080x1350. No logos or readable brand names, no photos of real public figures, nothing staged-looking or cheesy.
+- **Medium:** the cover is always a full-width Unsplash photo (never a generated graphic), plus 2 more human photos inside the story. Jagged Map graphics stay inside the story for numbers and frameworks.
+- **LinkedIn and X:** whenever a strong photo fits, use it:
+  - Image-card posts: `photo_card(photo_url, kicker, headline_html, sub, source)` in `toolkit/cards/make_cards.py` (full-bleed photo, dark fade, headline and footer on top).
+  - Carousels: add `"photo": "<unsplash url>"` (and optionally `"photo_pos"`) to the cover slide in the JSON spec.
+  - If the photo can't be downloaded in the run (the cloud workspace needs `images.unsplash.com` on its network allowlist), the tools fall back to the standard design automatically. Then attach the photo itself to the Buffer post as the first image (the `download_asset` URL plus `&w=2000&fit=max`) and the normal card after it.
+- **Credit:** Medium captions end with "Photo by <name> on Unsplash". On LinkedIn and X no credit is needed in the image; credit is appreciated but optional.
+- Vevek's own headshot stays in the footer of every card and slide.

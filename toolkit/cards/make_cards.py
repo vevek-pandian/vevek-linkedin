@@ -1,8 +1,10 @@
 import os
 REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
 TK = os.path.join(REPO, "toolkit")
-import asyncio, os
+import asyncio, os, sys
 from playwright.async_api import async_playwright
+sys.path.insert(0, TK)
+from photos import get_photo
 
 FONTS = os.path.join(TK, "assets", "fonts")
 IMG = os.path.join(TK, "assets", "photo.jpg")
@@ -59,6 +61,29 @@ def card(theme, kicker, body, src, tag="Jagged Map"):
   {body}
   <div class="foot"><div class="me"><img src="file://{IMG}"><div><b>Vevek Pandian</b><span>AI Engineering Leader · UAE</span></div></div><span class="src">{src}</span></div>
 </div></body></html>"""
+
+def photo_card(photo, kicker, headline, sub, src, tag="Jagged Map", pos="50% 35%"):
+    """Full-bleed Unsplash photo with a dark fade and the headline on top.
+    photo: Unsplash URL or local path. Falls back to a plain dark card if the photo can't be loaded.
+    headline: HTML (use <span class="hl">..</span> for the blue highlight). sub: one short line."""
+    path = get_photo(photo)
+    if not path:
+        return card("dark", kicker, f'<div style="display:flex;flex-direction:column;gap:34px"><h1 style="font-size:96px;line-height:1.04">{headline}</h1><p class="code" style="font-size:30px;line-height:1.5">{sub}</p></div><div></div>', src, tag)
+    return f"""<!doctype html><html><head><meta charset="utf-8"><style>{BASE}{EXTRA}
+.pc{{position:relative;width:1080px;height:1350px;overflow:hidden;color:#F3F1EA;background:#0D1117}}
+.pc img.bg{{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:{pos}}}
+.pc .shade{{position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,17,23,.55) 0%,rgba(13,17,23,0) 22%,rgba(13,17,23,.15) 45%,rgba(13,17,23,.88) 68%,#0D1117 100%)}}
+.pc .inner{{position:absolute;inset:0;padding:64px 70px 56px;display:flex;flex-direction:column;justify-content:space-between}}
+</style></head><body>
+<div class="pc dark"><img class="bg" src="file://{path}"><div class="shade"></div>
+<div class="inner">
+  <div class="top"><div class="kicker">{ZIG}<span>// {kicker.lower()}</span></div><span class="tag">{tag}</span></div>
+  <div style="display:flex;flex-direction:column;gap:28px">
+    <h1 style="font-size:92px;line-height:1.04;text-shadow:0 2px 18px rgba(0,0,0,.35)">{headline}</h1>
+    <p class="code" style="font-size:30px;line-height:1.5;color:#E6E9EE">{sub}</p>
+    <div class="foot" style="margin-top:18px"><div class="me"><img src="file://{IMG}"><div><b>Vevek Pandian</b><span>AI Engineering Leader · UAE</span></div></div><span class="src">{src}</span></div>
+  </div>
+</div></div></body></html>"""
 
 EXTRA = """
 .chips{display:flex;flex-wrap:wrap;gap:16px}

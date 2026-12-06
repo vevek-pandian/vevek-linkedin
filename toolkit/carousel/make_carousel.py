@@ -18,8 +18,10 @@ Slide types (alternate dark/light automatically unless "theme" is given):
   close    question, sub                         dark, profile card + Follow Vevek Pandian pill
 Optional on any inner slide: "track": [total, current] -> numbered progress dots top-right (e.g. [5, 2] for levels 0-4).
 Icons for flow nodes: chat, shield, check, data, chip, user, bolt, lock, chart, globe, robot, doc, cloud, search, warn.
+
+Cover slide options: "photo" (an Unsplash URL, full-bleed behind the title) and "photo_pos" (CSS background-position, default "50% 35%").
 """
-import asyncio, json, os, re, sys
+import sys, asyncio, json, os, re, sys
 from playwright.async_api import async_playwright
 from pypdf import PdfWriter, PdfReader
 
@@ -27,6 +29,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 TK = os.path.dirname(HERE)
 F = os.path.join(TK, "assets", "fonts")
 PHOTO = os.path.join(TK, "assets", "photo.jpg")
+sys.path.insert(0, TK)
+from photos import get_photo
 
 FONTS = "".join(f"@font-face{{font-family:'SG';font-weight:{w};src:url(file://{F}/space-grotesk-latin-{w}-normal.woff2)}}" for w in (500, 600, 700))
 FONTS += "".join(f"@font-face{{font-family:'IN';font-weight:{w};src:url(file://{F}/inter-latin-{w}-normal.woff2)}}" for w in (400, 500, 600))
@@ -130,6 +134,15 @@ def foot(s, last=False):
 
 def slide(s, i, n):
     t = s["type"]
+    if t == "cover" and s.get("photo") and get_photo(s["photo"]):
+        bg = get_photo(s["photo"])
+        return f'''<img src="file://{bg}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:{s.get("photo_pos","50% 35%")};z-index:0">
+<div style="position:absolute;inset:0;z-index:0;background:linear-gradient(180deg,rgba(13,17,23,.6) 0%,rgba(13,17,23,0) 20%,rgba(13,17,23,.2) 42%,rgba(13,17,23,.9) 66%,#0D1117 100%)"></div>
+<div class="top" style="position:relative;z-index:1"><div class="code" style="display:flex;gap:14px;align-items:center">{ZIG.format(c="#5AA9FF")}<span>// {s.get("kicker","jagged map")}</span></div><span class="num">01 / {n:02d}</span></div>
+<div style="position:relative;z-index:1;display:flex;flex-direction:column;gap:28px">
+<h1 style="font-size:{s.get("size",92)}px;line-height:1.05;text-shadow:0 2px 18px rgba(0,0,0,.35)">{md(s["title"])}</h1>
+<p class="code" style="font-size:30px;line-height:1.5;color:#E6E9EE">{md(s.get("sub",""))}</p>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:16px">{me()}<div class="swipe" style="font-size:28px">{SWIPE}</div></div></div>'''
     if t == "cover":
         return f'''<div class="top"><div class="code" style="display:flex;gap:14px;align-items:center">{ZIG.format(c="#5AA9FF")}<span>// {s.get("kicker","jagged map")}</span></div><span class="num">01 / {n:02d}</span></div>
 <div style="display:flex;flex-direction:column;gap:34px;margin-top:-30px">

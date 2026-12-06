@@ -91,8 +91,8 @@ From the editor of Data Science Collective, the largest AI/ML publication on Med
 ## 6. Formatting
 
 - **3 pull quotes per story:** the most shareable lines, as bold quotes. Use lines that work out of context.
-- **Cover: full width.** In Medium, select the cover and choose the third layout button (full width).
-- **6–7 images per story:** a full-width cover, 2–3 Jagged Map graphics (one idea each, big numbers, few words, source printed on the image), **2 human photos from Unsplash** where they fit the story (real people in the situation the story describes: shopping on a phone, a first day at work, a mentor and a junior), and the follow banner.
+- **Cover: a full-width HD Unsplash photo, never a generated graphic.** Pick a beautiful photo of a person in the story's situation (moody, cinematic light works best), insert it as the first image, and choose the third layout button (full width). Medium uses it as the feed preview. Caption: one line tied to the story, then "Photo by <name> on Unsplash".
+- **6–7 images per story:** the full-width Unsplash cover, 2–3 Jagged Map graphics (one idea each, big numbers, few words, source printed on the image), **2 human photos from Unsplash** where they fit the story (real people in the situation the story describes: shopping on a phone, a first day at work, a mentor and a junior), and the follow banner.
 - **Unsplash photos:** search with the Unsplash connector (short, focused queries; landscape; free photos only, never Unsplash+), pick natural, warm, unposed-looking photos with no logos or readable brand names, call download_asset for each one (Unsplash requires it), and use the returned URL with `&w=2000&fit=max`. Never use photos of real public figures or photographers' portraits of named people.
 - **Every image gets a written caption.** Graphics: a one-line takeaway plus the source. Photos: a one-line takeaway that ties the photo to the story, then "Photo by <name> on Unsplash".
 - Bold one key sentence per section at most.
@@ -125,7 +125,7 @@ From the editor of Data Science Collective, the largest AI/ML publication on Med
 - [ ] Title specific, under 70 characters; subtitle under 140
 - [ ] Opening hooks in 3–4 short lines
 - [ ] Short punchy section headers; Conclusion section; closing lines; one question
-- [ ] 3 pull quotes; 4–5 images, all captioned
+- [ ] 3 pull quotes; 6–7 images (full-width Unsplash photo cover), all captioned
 - [ ] No AI tells (§6)
 - [ ] Every number checked against a source in the list
 - [ ] Specific tags first, all established; added to Jagged Map; scheduled Tue or Thu, 8am New York
