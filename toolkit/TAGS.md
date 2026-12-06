@@ -1,6 +1,6 @@
 # Hashtags and mentions playbook
 
-Last research refresh: **2 Dec 2026**. Refresh with the monthly hook research (first Monday of each month).
+Last research refresh: **6 Dec 2026**. Refresh with the monthly hook research (first Monday of each month).
 
 ## 1. What the data says
 
@@ -9,6 +9,7 @@ Last research refresh: **2 Dec 2026**. Refresh with the monthly hook research (f
 | **Fewer hashtags do better.** Median likes: 0 tags 32, 1 tag 35, 2 tags 30, 3 tags 23, 4 tags 19, 5 tags 15. Measured against each creator's own average, 1–3 tags show no clear reach effect either way. | 1.2M posts | MagicPost, 2026 |
 | Hashtags now act as **topic labels**, not reach engines. Post text and early engagement decide distribution. | Several 2026 algorithm guides | SocialPilot; LinkedIn algorithm write-ups |
 | **Tagging helps only when the tagged person or page is genuinely in the story and likely to engage.** Mass-tagging, or a list of names at the end, reads as spam and can cap reach. Keep it to 1–3. | Practitioner guidance (no hard data) | LinkedIn tagging guides, 2026 |
+| **Our data, 6 Dec 2026:** among image cards over 5 weeks, the 2-tag card (224 impressions) sat level with 3-tag cards (median 236) and above 4–5-tag cards (141). There is no sign that fewer tags hurt, which agrees with 2026 guides advising 1–3. | Buffer, 26 image cards | logs/weekly/2026-12-06.md; [SocialPilot](https://www.socialpilot.co/?p=694640) |
 | Buffer can tag **company pages** (via the page URL in its composer) and **profiles** (via @ search; only people Vevek is connected with). Through the API, a mention needs the exact LinkedIn URN/ID. | Buffer Help Centre | support.buffer.com |
 
 ## 2. Hashtag rules

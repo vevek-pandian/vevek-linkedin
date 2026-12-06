@@ -136,7 +136,9 @@ After 48 hours, check each story's views, reads, read ratio and followers gained
 
 ## 10. Our own data
 
-(Starts after the first stories go live on 8 and 10 Dec 2026.)
+**6 Dec 2026:** no data yet. M01 ("Your AI Bought the Wrong Thing. Your Bank Says That's Your Problem.", money/trust, 1,262 words, named-stakes title) goes live Tue 8 Dec. M02 ("AI Isn't Coming for Your Job. It's Coming for Your First One.", jobs, 1,155 words, "not X, it's Y" contrarian title) goes live Thu 10 Dec. Next Sunday ranks them by read ratio and follows against title pattern, topic type and length. Rules change only when a pattern repeats for 2+ weeks.
+
+The §4 monthly title-pattern refresh was due 6 Dec but could not run: the AI tag's recommended page wasn't reachable from the cloud review. §4 stands as researched on 5 Dec; retry on 13 Dec.
 
 ---
 

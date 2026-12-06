@@ -2,7 +2,7 @@
 
 Every post lives or dies on its first ~140 characters, which is what shows before "…see more" on mobile (~210 on desktop). Read this file before writing any post, and follow the **hook workshop** below every time.
 
-Last research refresh: **2 Dec 2026**. Refresh monthly (first Monday of each month; see "Keeping this file current").
+Last research refresh: **6 Dec 2026** (monthly, by the weekly review). Refresh monthly (first Monday of each month; see "Keeping this file current").
 
 ---
 
@@ -16,6 +16,8 @@ Last research refresh: **2 Dec 2026**. Refresh monthly (first Monday of each mon
 | **Top hook types:** curiosity gap, emotional/stakes, story opener, contrarian, bold claim. **Bottom:** list promise ("7 tips…"), how-to, question | 41K-post report (small hook sample); 310K posts | ViralBrain Q3 2026; AuthoredUp |
 | **Odd-precision numbers** ("$4,217.38", not "~$4k") and **"the era of X is over"** openers outperform | 400 viral posts | Serge Bulaev, DEV, 2026 |
 | **Our own best hooks (Nov 2026):** "Nvidia lost close to $500B in a week" (1,625 reached), "4 rides. Out of 320 million." (1,428), "60,000 people were offered a way out" (698), "1 engineer. A team of AI agents. 10 weeks." (5.1% engagement). Abstract and question hooks underperformed. | Buffer metrics | logs/performance.md |
+
+| **Monthly check, 6 Dec 2026:** 2026 guides still favour short, specific first lines. Our own week of 30 Nov adds one nuance: a **reversal on a live debate with no number** ("The internet decided AI had broken encryption.", 499 impressions) beat every number hook that week. Format and spacing moved reach more than formula did (number hooks: 210–224 as image cards, 68–95 as carousels). | Buffer metrics, 13 posts | logs/weekly/2026-12-06.md; [SocialPilot](https://www.socialpilot.co/?p=694640) |
 
 These are vendor datasets and correlations, so treat them as strong defaults, not laws. Our own weekly numbers win any conflict.
 
@@ -77,10 +79,16 @@ Pick the formula that fits the story; don't force one.
 | Nov 2026 | Nvidia lost close to $500B in a week. | 7 | 1,625 | 0.28% |
 | Nov 2026 | 4 rides. Out of 320 million. | 1 | 1,428 | 1.34% |
 | Nov 2026 | 60,000 people were offered a way out. | 7 | 698 | 0.22% |
+| 30 Nov–6 Dec | The internet decided AI had broken encryption. | 5 | 358 | 2.00% |
 | Nov 2026 | 1 engineer. A team of AI agents. 10 weeks. | 1 | 314 | 5.11% |
+| 30 Nov–6 Dec | $45 billion out. $35 billion in. | 1 (6) | 175 | 0.45% |
 
 **Retired (underperformed; avoid the pattern):**
 - Question-led and abstract hooks, e.g. "AI tools change every few months." (~107 reached) and "Same AI tools." (~68 reached)
+- 6 Dec 2026: abstract line 1 with no number or named company: "AI agents can talk their way past a prompt." (61 impressions, 0 comments). The reader can't tell what happened or to whom.
+- 6 Dec 2026: acronyms in line 1: "OpenAI's Astra cracked AISI's hardest cyber range. 12/12." (55 impressions). Spell out or drop acronyms a scroller can't parse in one second.
+
+**Formula watch (6 Dec 2026):** not enough tagged weeks yet to re-rank (tags started 2 Dec). Week of 30 Nov: 5 reversal 499 (n=1), 1 number + twist 95 median as logged (n=3; 210–224 as image cards), 9 contrarian 88 (n=2), 2 brilliant/stumbles 77.5 (n=2), 7 scale shock 81 (n=1), 8 speed contrast 43 (n=1, a double-post). Re-rank only after 3 weeks running.
 
 ---
 

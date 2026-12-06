@@ -34,6 +34,7 @@ LEARNINGS = [
     ("2026-12-06", "Study of top AI publications: winners have a clear position in the title, recent news, named people and numbers, and a takeaway. Plain language wins for non-technical readers.", "Built medium/MEDIUM_PLAYBOOK.md; all stories follow it."),
     ("2026-12-06", "Medium does not distribute mostly AI-generated writing and won't let it be paywalled.", "Stories stay free for now; Vevek reviews each one before it goes live."),
     ("2026-12-06", "First two drafts (jagged intelligence; AI code security) were too technical. Deleted before publishing.", "Replaced with M01 and M02 in plain language."),
+    ("2026-12-06", "Weekly review: no story live yet (M01 goes out 8 Dec, M02 10 Dec), so there are no views, reads or follows to record. The browser was not available in the cloud review run.", "First real numbers next Sunday (13 Dec). M02 will be under 72 h old, so treat it as provisional."),
 ]
 
 ARIAL = "Arial"

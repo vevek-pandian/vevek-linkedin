@@ -19,6 +19,7 @@ Every LinkedIn post that goes out (morning run and evening run) is also publishe
 - **Long single posts now beat threads** for opinion and analysis (dwell time is scored on the whole post). Threads still work for step-by-step lists, but 5–9 posts minimum.
 - **Hashtags: 1–2, never more.** Zero is fine for strong posts.
 - **No external links in the post.** Links are still downranked. If a source link is genuinely needed, put it in a reply, never the main post.
+- **Refresh 6 Dec 2026:** posts are first tested with ~5–15% of followers. A reply is ~27x a like, and an author-answered reply ~150x. Premium gets ~10x the reach per post, and regular accounts mostly stay under ~100 impressions. Weekday mornings are strongest ([Buffer 2026](https://buffer.com/library/twitter-timeline-algorithm/)). Our first 2 days: 4 posts, 22 impressions, 0 replies. Buffer now reads the channel as Premium (`subscriptionType: Premium`, checked 6 Dec), so long posts are fine.
 - **Native media helps.** Upload images/video directly. Multi-image posts show as a swipe carousel (up to 20 images).
 
 ## What to post, per LinkedIn post

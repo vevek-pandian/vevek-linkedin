@@ -1,6 +1,42 @@
 {
-  "review_week": "Baseline: 2 Nov to 1 Dec 2026",
+  "review_week": "30 Nov to 6 Dec 2026",
   "lessons": [
+    {
+      "week": "30 Nov-6 Dec",
+      "kind": "Win",
+      "lesson": "Monday's crypto-rumour card was the week's best post: 499 impressions, 358 reach and 2 of the week's 3 comments, with a reversal hook on a live debate.",
+      "action": "Favour formulas 1, 5 (reversal) and 7, and keep the strongest story for Monday morning."
+    },
+    {
+      "week": "30 Nov-6 Dec",
+      "kind": "Win",
+      "lesson": "Image cards held up best: median 154 impressions vs 74.5 for carousels. The 2-hashtag '$45 billion out. $35 billion in.' card did 224.",
+      "action": "Tue, Wed, Thu, Sun and all evening posts are image or Unsplash photo cards next week."
+    },
+    {
+      "week": "30 Nov-6 Dec",
+      "kind": "Fix",
+      "lesson": "Carousels: all 6 got under 101 impressions (median 74.5) and 0 comments in their first full week.",
+      "action": "Experiment: only 3 carousels (Mon 7, Fri 11, Sat 12). Under 70% of the card median for a 2nd week cuts them to Saturday Lab."
+    },
+    {
+      "week": "30 Nov-6 Dec",
+      "kind": "Fix",
+      "lesson": "Reach fell 57% week on week (1,612 vs 3,759 impressions); median post 88 vs 236 over the previous 4 weeks. Evenings: median 73 and 0 comments from 9 posts in 5 weeks. Posts 2 minutes apart on 2 Dec got 61 and 43.",
+      "action": "At most 2 evening posts, one post per slot 8+ hours apart, and Vevek replies to every comment in the first 60 minutes."
+    },
+    {
+      "week": "30 Nov-6 Dec",
+      "kind": "Test",
+      "lesson": "2-hashtag experiment: no penalty seen. The 2-tag image card did 224 vs a 141 median for 4-5-tag cards, but most 2-tag posts were carousels.",
+      "action": "Keep 2 hashtags (TAGS default) and compare cards again next week."
+    },
+    {
+      "week": "30 Nov-6 Dec",
+      "kind": "Test",
+      "lesson": "X's first 2 days: 4 posts, 22 impressions, 0 replies. The skip-night X-only short did 4 vs a 1.5 median for shared posts.",
+      "action": "Keep X-only skip-night shorts; Saturday 12 Dec is the first thread; Vevek posts 3-5 replies a day on big AI accounts."
+    },
     {
       "week": "Nov 2026",
       "kind": "Win",
@@ -30,44 +66,32 @@
       "kind": "Fix",
       "lesson": "Question-led and abstract hooks underperformed (about 68 to 107 reach).",
       "action": "Retired: line 1 always has a precise number or a named company."
-    },
-    {
-      "week": "Dec 2026",
-      "kind": "Test",
-      "lesson": "First true PDF carousels started on 2 December; no carousel data before that.",
-      "action": "Compare carousel reach with image cards in the next review."
-    },
-    {
-      "week": "Dec 2026",
-      "kind": "Test",
-      "lesson": "X (@vevek_pandian) started on 5 December with X Plus long-form posts.",
-      "action": "Compare long posts, swipe carousels and the Saturday thread."
     }
   ],
   "plan": [
     {
       "n": 1,
-      "item": "GITEX week (7 to 11 Dec), mornings: every LinkedIn and X morning post covers GITEX GLOBAL for the UAE audience, as commentary, never claiming attendance."
+      "item": "GITEX mornings (Mon 7 to Fri 11) on LinkedIn and X: commentary for the UAE audience, never attendance; #JaggedMap #GITEX2026 #UAE."
     },
     {
       "n": 2,
-      "item": "Carousels on Monday, Wednesday and Thursday mornings plus the Friday wrap-up; the review compares their reach with image cards."
+      "item": "Format experiment: carousels only Mon 7, Fri 11 and Sat 12 (Lab); every other post is an image or Unsplash photo card."
     },
     {
       "n": 3,
-      "item": "Hooks: favour formulas 1, 7 and 2. No question hooks."
+      "item": "Evenings: at most 2 this week, strong US stories only, never GITEX; on other nights, the X-only short."
     },
     {
       "n": 4,
-      "item": "Evenings: never GITEX. The day's most viral AI story for the US audience on LinkedIn and X, 3 to 4 this week, strong stories only."
+      "item": "One post per slot, 8+ hours apart: no second morning or one-off posts."
     },
     {
       "n": 5,
-      "item": "Experiment: 2 hashtags on every post, compared with November's 5-hashtag posts."
+      "item": "Hooks: a named company or entity plus tension (formulas 1, 5, 7); no abstract or acronym line 1s; log the checklist score as [S##]."
     },
     {
       "n": 6,
-      "item": "X: GITEX long posts in the morning with #GITEX2026 #UAE; the evening's AI story at night; Saturday thread as the weekly format test."
+      "item": "X: morning long posts mirror LinkedIn, the first Saturday thread on 12 Dec, and the skip-night X-only shorts continue. Medium: keep the M01/M02 title patterns until there is read-ratio data."
     }
   ],
   "hooks": [
@@ -93,11 +117,25 @@
       "engagement": 0.22
     },
     {
+      "week": "30 Nov-6 Dec",
+      "hook": "The internet decided AI had broken encryption.",
+      "formula": "5 · reversal",
+      "reach": 358,
+      "engagement": 2.0
+    },
+    {
       "week": "Nov 2026",
       "hook": "1 engineer. A team of AI agents. 10 weeks.",
       "formula": "1 · number + twist",
       "reach": 314,
       "engagement": 5.11
+    },
+    {
+      "week": "30 Nov-6 Dec",
+      "hook": "$45 billion out. $35 billion in.",
+      "formula": "1 · number + twist",
+      "reach": 175,
+      "engagement": 0.45
     }
   ]
 }

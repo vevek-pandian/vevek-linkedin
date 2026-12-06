@@ -1,6 +1,6 @@
 # VIRAL.md: what makes a post travel on LinkedIn and X
 
-Researched 5 Dec 2026. Every morning and evening run reads this before writing, and scores the draft with the **pre-publish checklist** (section 4) before it goes out. The Sunday weekly review checks the week's posts against it, updates section 6 ("Our own data") and changes the rules here only when our own numbers repeat across weeks.
+Researched 5 Dec 2026; monthly refresh and our-data update 6 Dec 2026. Every morning and evening run reads this before writing, and scores the draft with the **pre-publish checklist** (section 4) before it goes out. The Sunday weekly review checks the week's posts against it, updates section 6 ("Our own data") and changes the rules here only when our own numbers repeat across weeks.
 
 Where outside studies disagree with our own Buffer data, **our data wins**, but only once it repeats across at least 2–3 weeks.
 
@@ -14,6 +14,7 @@ Where outside studies disagree with our own Buffer data, **our data wins**, but 
 4. **Topic authority.** LinkedIn reads the full text and ranks you higher on topics you post about consistently. Staying on "Jagged Intelligence" (AI capability vs failure, engineering leadership) builds this. Off-topic posts reset it.
 5. **What gets pushed down:** engagement bait ("comment YES", "agree?"), generic AI-sounding text, posts sent twice within a few hours, unrelated tags and hashtag stuffing. External links: studies disagree on how much (from ~19% to ~60% less reach), and putting the link in the first comment no longer helps. Our rule stays: no links in posts or first comments.
 6. **Hashtags barely matter now.** They are a light topic signal, not a reach driver; 10+ looks spammy. Keep 2 (our current experiment), never more than 3.
+7. **Monthly refresh, 6 Dec 2026:** SocialPilot's 2026 guide (updated Sep 2026) still puts document posts top at ~6.6% engagement, weighs saves well above likes, puts the deciding window at the first 30–60 minutes, and advises 2–5 posts a week for personal profiles. Fully AI-generated posts get ~2.8x less reach (van der Blom 2025). Nothing contradicts sections 1–3, but our own carousels are far below the benchmark (section 6). ([SocialPilot](https://www.socialpilot.co/?p=694640))
 
 ## 2. How X decides reach
 
@@ -23,6 +24,7 @@ Where outside studies disagree with our own Buffer data, **our data wins**, but 
 4. **Premium (X Plus) helps replies most.** X lists reply prioritization for Premium; Buffer's analysis of 18.8M posts found Premium accounts got far more reach per post. Vevek's replies on big accounts' posts now rank higher: use that.
 5. **Dwell and bookmarks matter.** A long post that people expand and read, or save for later, is rewarded. Our long single posts (600–1,400 characters) are built for this.
 6. **Links in the main post suppress reach;** hashtag stuffing and timing tricks matter less now that a learned model does the ranking.
+7. **Monthly refresh, 6 Dec 2026 (Buffer, 2026):** new posts are tested with ~5–15% of followers first. A reply is worth ~27x a like, and a reply the author answers ~150x. Premium accounts get ~10x the reach per post (18.8M posts). Regular accounts mostly stay under ~100 impressions per post. Link posts from regular accounts get ~0% engagement. Weekday mornings are strongest. For a new account, replies on bigger accounts' posts are the fastest lever. ([Buffer](https://buffer.com/library/twitter-timeline-algorithm/))
 
 ## 3. What this means for us (the rules)
 
@@ -72,13 +74,18 @@ The algorithms reward the author's own replies more than anything else, so this 
 
 ## 6. Our own data (updated every Sunday by the weekly review)
 
-Baseline, 60 days to 5 Dec 2026, LinkedIn medians:
-- Format: Text 330 impressions (9 posts), Image card 223 (30), Video 108 (3), Carousel 60 (5). **Carousels underperform the outside benchmarks so far:** small sample, all in the last few days, metrics still filling in. Judge after 2 full weeks.
-- Weekday: Monday (454) and Saturday (539, 4 posts) lead; Tuesday and Sunday trail.
-- Slot: Afternoon (UAE) 357, Morning 192, Evening 108.
-- Hooks that won: a named company plus a shocking number (Nvidia $500B, 1,625 reach; Uber "4 rides out of 320 million", 1,428).
-- Two posts a day cut impressions per post from ~720 to ~235.
-- X: started 5 Dec 2026, no data yet.
+**Updated 6 Dec 2026** (Buffer, LinkedIn 2 Nov–6 Dec, 41 posts with metrics; full review in `logs/weekly/2026-12-06.md`). Medians of impressions per post:
+
+- **Trend:** weekly median 252 → 1,428 → 246 → 141 → **88** (week of 30 Nov). Totals for that week: 1,612 impressions, 1,172 reach, 18 reactions, 3 comments, 1.30% ER.
+- **Format (5 weeks):** Text 331 (7 posts, all in Nov), Image card 210 (26), Video 108 (3), **Carousel 74.5 (6, all in week of 30 Nov, 0 comments)**. Week of 30 Nov alone: image card 154 vs carousel 74.5. One week, so a strong signal, not yet a rule. Test running 7–13 Dec (see `logs/next-week.md`).
+- **Slot (5 weeks):** Afternoon UAE 357 (10, 36 comments), Morning 141 (23, 20 comments), Evening 110 (9, **0 comments**). Week of 30 Nov: morning 97.5, evening 73.
+- **Weekday:** Monday leads two periods running (483 over 2–29 Nov; 298.5 week of 30 Nov, with the week's best post). Others swing week to week.
+- **Spacing:** posts within 8 h of another post lose. On 2 Dec two posts 2 min apart got 61 and 43. Two posts a day cut impressions per post from ~720 to ~235 (Nov).
+- **Hooks:** wins came from a named company plus a shocking number (Nvidia $500B 1,625 reach; "4 rides out of 320 million" 1,428) and, week of 30 Nov, a reversal on a live debate ("The internet decided AI had broken encryption." 499 impressions, no number). Flops: abstract line 1s with no name or number, and acronyms in line 1.
+- **Hashtags:** among image cards, 2 tags (224) ≈ 3 tags (236) > 4–5 tags (141). No penalty for fewer tags, so keep 2.
+- **Topic:** global stories with a UAE angle did best in the week of 30 Nov (145.5 vs 86.5 global, 71.5 UAE-focused, n = 2–6). Mixed in November. Signal only.
+- **Pre-publish checklist score:** not yet logged anywhere, so its link to reach is untested. Runs now log it as `[S##]`.
+- **X (from 5 Dec):** 4 posts, 22 impressions, 0 likes or replies. X-only long 15, X-only skip-night short 4, shared long 3 (provisional), shared short 0 (stale). New-account numbers. Keep the skip-night shorts while they meet the half-of-shared-median rule.
 
 ## Sources
 
