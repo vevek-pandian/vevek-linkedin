@@ -203,5 +203,6 @@ Vevek wants beautiful, relevant HD photos, mostly of people, on Medium, LinkedIn
   - Image-card posts: `photo_card(photo_url, kicker, headline_html, sub, source)` in `toolkit/cards/make_cards.py` (full-bleed photo, dark fade, headline and footer on top).
   - Carousels: add `"photo": "<unsplash url>"` (and optionally `"photo_pos"`) to the cover slide in the JSON spec.
   - If the photo can't be downloaded in the run (the cloud workspace needs `images.unsplash.com` on its network allowlist), the tools fall back to the standard design automatically. Then attach the photo itself to the Buffer post as the first image (the `download_asset` URL plus `&w=2000&fit=max`) and the normal card after it.
+- If the Unsplash connector isn't available in a run, use the standard design (no photo) and mention it in the report.
 - **Credit:** Medium captions end with "Photo by <name> on Unsplash". On LinkedIn and X no credit is needed in the image; credit is appreciated but optional.
 - Vevek's own headshot stays in the footer of every card and slide.
