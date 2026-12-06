@@ -1,0 +1,27 @@
+Alibaba's free Qwen4 runs on a 24 GB laptop.
+Brilliant at code. Still not a drop-in for the cloud.
+
+Qwen4-35B-A3B dropped on 4 Dec under Apache 2.0. 35B parameters, ~3B active per token.
+
+Where it shines:
+61.8 on DeepSWE coding (Qwen3.8-27B: 42.2)
+4-bit build: 95.2% vs 95.3% for the full model on Unsloth's 300-question check
+No per-token bill on your own machine
+
+Where it breaks:
+~1.8x the output tokens of a typical model in its class
+Tiny 1-bit builds can loop on the same sentence
+Cloud flagships still lead on hard science
+
+My take: for students, this is the best AI teacher you can own. Not because it matches the cloud. Because you can watch exactly where it breaks.
+
+✅ Run the 4-bit build, not the smallest
+✅ Pick 20 tasks from your own work
+✅ Run each locally and in the cloud
+✅ Log every disagreement. That log is a portfolio piece.
+
+A model you can run is a model you can study.
+
+What would you test first locally: code, maths or long docs?
+
+#JaggedMap #OpenSourceAI
