@@ -1,0 +1,22 @@
+GITEX opens today with 6,000+ exhibitors.
+But 88% of UAE executives say switching the AI they already use would be hard.
+
+That's from IBM's Institute for Business Value (UAE results). 96% don't fully understand their AI dependencies. 80% say moving core AI systems would take 6+ months.
+
+Brilliant on stage: Dubai RTA is targeting agentic AI across 50% of its operations by end-2027, and 50+ Dubai entities are showing agentic AI in one pavilion.
+
+Quietly jagged: lock-in, ungoverned data, and no exit plan.
+
+My take: the most important AI feature this week won't be on any stage. It's the exit.
+
+Ask every vendor:
+✅ Can we leave in 90 days?
+✅ Where does our data live?
+✅ What happens when it's wrong?
+✅ What does it cost per task in month 12?
+
+Judge every AI demo by its exit, not its entrance.
+
+Which would you ask first: exit, data, misses or bill?
+
+#GITEX2026 #UAE
