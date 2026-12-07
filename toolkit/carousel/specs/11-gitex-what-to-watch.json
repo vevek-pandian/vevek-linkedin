@@ -1,0 +1,57 @@
+{
+ "slides": [
+  {"type": "cover", "kicker": "gitex 2026 · what to watch",
+   "title": "6,000+ exhibitors. 88% would ==struggle to switch.==",
+   "sub": "Where AI is brilliant at GITEX, and where it stumbles<br>// 88% = UAE executives, IBM study",
+   "photo": "https://images.unsplash.com/photo-1560439514-4e9645039924?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000&fit=max",
+   "photo_pos": "50% 40%"},
+  {"type": "context", "kicker": "what's happening",
+   "title": "GITEX opens today. ==Infrastructure== is the story.",
+   "paras": [
+    "GITEX SUMMIT opens today at Dubai World Trade Centre. The expo runs **8–11 December** at Expo City Dubai.",
+    "**6,000+ exhibitors**, says the organiser. New this year: **GITEX Super Data Centre**, a show just for AI infrastructure.",
+    "The buyer's question: **can you run it, govern it, and leave it?**"
+   ],
+   "source": "GITEX, Gulf News, tbreak"},
+  {"type": "number", "kicker": "the number to watch",
+   "big": "88%",
+   "caption": "of UAE executives say switching their main AI vendor or model would be ==difficult today.==",
+   "tiles": [["96%", "don't fully understand their AI dependencies"], ["80%", "say moving core AI systems takes 6+ months"]],
+   "source": "IBM Institute for Business Value, Jul 2026"},
+  {"type": "ticks", "kicker": "where it's brilliant",
+   "title": "Where AI looks ==brilliant== this week",
+   "items": [
+    ["Agentic government", "Dubai RTA targets agentic AI in 50% of its operations by end-2027."],
+    ["Autonomous transport", "Glydways trials: 3,000+ km autonomous, 99% readiness."],
+    ["50+ entities, one pavilion", "Government of Dubai pavilion is built around agentic AI."],
+    ["A show for data centres", "GITEX Super Data Centre debuts for AI infrastructure."]
+   ],
+   "source": "Gulf News, 6 Dec 2026"},
+  {"type": "flow", "kicker": "where it stumbles",
+   "title": "Where it ==quietly stumbles==",
+   "note": "the demo never shows the exit.",
+   "nodes": [
+    ["data", "Data", "91% trust their data. 26% call it fully governed."],
+    ["lock", "Lock-in", "88% would struggle to switch AI vendor or model", true],
+    ["warn", "Outage", "84% say a 7-day vendor outage = severe disruption"]
+   ],
+   "tip": "Ask every vendor: how would we leave you in 90 days?",
+   "source": "Cloudera (EMEA IT leaders); IBM IBV (UAE)"},
+  {"type": "grid", "kicker": "the framework",
+   "title": "4 questions for ==any demo==",
+   "sub": "Every AI demo is brilliant on stage. Ask what happens after.",
+   "tiles": [
+    ["Q1 · THE EXIT", "Can we leave?", "Export the data, swap the model, a 90-day plan."],
+    ["Q2 · THE DATA", "Where does it live?", "Residency, governance, who can see it."],
+    ["Q3 · THE MISS", "What if it's wrong?", "Error rate, human override, audit log."],
+    ["Q4 · THE BILL", "Cost per task?", "Not the pilot price. Month 12 at full scale."]
+   ],
+   "hi": 0,
+   "footer": "save this for GITEX week"},
+  {"type": "keyline", "kicker": "the key line",
+   "text": "Judge every AI demo by its ==exit==, not its entrance."},
+  {"type": "close",
+   "question": "Which would you ask a vendor ==first?==",
+   "sub": "exit, data, misses or bill?"}
+ ]
+}

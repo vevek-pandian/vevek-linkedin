@@ -1,0 +1,30 @@
+GITEX opens today with 6,000+ exhibitors.
+88% of UAE executives say switching the AI they already use would be hard.
+
+That second number is from IBM's Institute for Business Value (UAE results, July 2026). It's the lens I'd use to read every GITEX announcement this week.
+
+GITEX SUMMIT opens today at Dubai World Trade Centre. The expo runs 8–11 December at Expo City Dubai, with a new show just for AI data centres.
+
+Where AI looks brilliant this week:
+✅ Dubai RTA is targeting agentic AI across 50% of its operations and services by end-2027
+✅ The Government of Dubai pavilion brings 50+ entities together around agentic AI
+✅ Glydways autonomous trials: 3,000+ km, 99% readiness
+
+Where it quietly stumbles:
+✅ 96% of UAE executives don't fully understand their AI dependencies
+✅ 80% say moving core AI systems would take 6+ months
+✅ In Cloudera's study, 91% of EMEA IT leaders trust their data. Only 26% call it fully governed.
+
+My take: the most important AI feature this week won't be on any stage. It's the exit.
+
+Before signing anything, ask 4 questions:
+1. Can we leave in 90 days?
+2. Where does our data live?
+3. What happens when it's wrong?
+4. What does it cost per task in month 12?
+
+Judge every AI demo by its exit, not its entrance.
+
+Which would you ask a vendor first: exit, data, misses or bill?
+
+#JaggedMap #GITEX2026 #UAE
