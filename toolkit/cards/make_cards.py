@@ -70,7 +70,7 @@ def photo_card(photo, kicker, headline, sub, src, tag="Jagged Map", pos="50% 35%
     if not path:
         return card("dark", kicker, f'<div style="display:flex;flex-direction:column;gap:34px"><h1 style="font-size:96px;line-height:1.04">{headline}</h1><p class="code" style="font-size:30px;line-height:1.5">{sub}</p></div><div></div>', src, tag)
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>{BASE}{EXTRA}
-.pc{{position:relative;width:1080px;height:1350px;overflow:hidden;color:#F3F1EA;background:#0D1117}}
+.pc{{position:relative;width:1080px;height:1350px;overflow:hidden;color:#F3F1EA;background:#0D1117;font-family:'IN',sans-serif}}
 .pc img.bg{{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:{pos}}}
 .pc .shade{{position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,17,23,.55) 0%,rgba(13,17,23,0) 22%,rgba(13,17,23,.15) 45%,rgba(13,17,23,.88) 68%,#0D1117 100%)}}
 .pc .inner{{position:absolute;inset:0;padding:64px 70px 56px;display:flex;flex-direction:column;justify-content:space-between}}

@@ -1,0 +1,24 @@
+Pipedream links AI agents to 3,000+ apps.
+Attackers didn't touch the AI. They took the keys, and the whole service went dark.
+
+What Pipedream says happened:
+Dec 2: attacker gets into its dev environment.
+Dec 3: a workspace-invite flaw lets them pull static API keys and call other apps on behalf of end users.
+Dec 4: more attempts to get back in. Pipedream takes the entire service offline.
+
+Perplexity switched off the Pipedream connectors in its Computer agent as a precaution.
+
+Agents are brilliant at reaching thousands of apps in seconds. The access layer still runs on long-lived keys in someone else's workspace. And attackers move at agent speed now.
+
+The riskiest part of most agent stacks isn't the model. It's the connector layer nobody owns.
+
+✅ Short-lived, scoped tokens, not static keys
+✅ One agent, one set of credentials
+✅ Log every call made in a user's name
+✅ A kill switch per connector
+
+Your agent is only as safe as the keys it carries.
+
+Fix first: static keys or the missing kill switch?
+
+#JaggedMap #AIAgents
