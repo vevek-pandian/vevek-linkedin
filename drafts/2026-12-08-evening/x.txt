@@ -1,0 +1,24 @@
+Anthropic gave 400 researchers Claude Code.
+They started 14% more projects. Finished papers barely moved.
+
+A 6-month randomized trial: 400 social scientists got free Claude Max, 560 didn't.
+
+Coding-agent use: 46% vs 27%.
+Projects started: +14%.
+Papers submitted or posted: +4%, not statistically significant.
+
+The researchers' real bottlenecks: data availability and writing. Not coding.
+
+That's jagged intelligence. AI made one step brilliant, and the constraint moved to the next one.
+
+My take: most AI rollouts are measured at the wrong step. Started work is activity. Shipped work is the result.
+
+✅ Time every step from idea to shipped
+✅ Find where work waits now: data, review, writing
+✅ Measure finished work, not started work
+
+A faster step is not a faster system.
+
+Your new bottleneck since AI sped up coding: data, review or writing?
+
+#JaggedMap #AIProductivity

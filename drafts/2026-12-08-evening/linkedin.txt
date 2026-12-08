@@ -1,0 +1,29 @@
+Anthropic gave 400 researchers Claude Code.
+They started 14% more projects. Finished papers barely moved.
+
+The randomized trial, published yesterday by Anthropic's Economics team (it began as an MIT research project), followed 960 social scientists for six months. 400 got two months of free Claude Max. 560 didn't.
+
+What the trial found:
+✅ Regular coding-agent use: 46% of the treated group by October, vs 27% of controls
+✅ More AI in data cleaning (34% vs 25%) and robustness checks (39% vs 28%)
+✅ 14% more empirical projects started
+✅ Papers submitted or posted: +4%, too small to tell apart from zero
+
+Quality and effort, scored by an AI grader, showed no meaningful difference either.
+
+The researchers named their real bottlenecks: data availability and writing. Not coding.
+
+That's jagged intelligence at the team level. AI made one step brilliant. The constraint simply moved to the next one.
+
+My take: most companies are measuring their AI rollout at the wrong step. Projects started, lines of code and tickets opened are activity. Shipped work is the result.
+
+A faster step is not a faster system.
+
+What I'd do this quarter:
+1. Map the path from idea to shipped and time every step
+2. Find where work now waits: data access, review, writing, approvals
+3. Measure finished work, not started work
+
+Since AI sped up your coding, which step became the bottleneck: data, review or writing?
+
+#JaggedMap #AIProductivity
