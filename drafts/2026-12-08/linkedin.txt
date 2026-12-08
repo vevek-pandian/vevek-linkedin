@@ -1,0 +1,27 @@
+$42 trillion forecast for AI over 10 years.
+The biggest share isn't for smarter chips. It's for power.
+
+At yesterday's GITEX Summit in Dubai, DigitalBridge CEO Marc Ganzi split his decade forecast in two: $19 trillion for computing, $23 trillion for power infrastructure. Annual AI infrastructure spend, he said, climbs from $820 billion this year to $1.1 trillion in 2027.
+
+That's the jagged edge of AI right now.
+Models get smarter every few months.
+Grids, substations and permits move in years.
+
+✅ The constraint is moving from the model to the meter
+✅ Power cost now sits inside every AI business case
+✅ A huge model on a routine task is a power bill, not just a cloud bill
+✅ Location is strategy: Ganzi named 4 needs (data sovereignty rules, affordable power, clear permits, capital markets) and said the UAE has all four
+
+My take: the next edge for engineering teams in the UAE won't be access to the biggest model. It will be getting the same answer with a fraction of the compute.
+
+The smartest model in the world still needs a socket.
+
+What I'd do this quarter:
+1. Track cost per completed task, not cost per token
+2. Route routine work to small models; save the big ones for hard cases
+3. Cache and batch before you buy more capacity
+4. Ask vendors what it costs at 10x your volume
+
+Which will slow your AI roadmap first: power, budget or people?
+
+#JaggedMap #GITEX2026 #UAE
