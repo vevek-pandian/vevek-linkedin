@@ -1,7 +1,7 @@
 7 AI agents. All 7 exploited a security flaw.
 Only 6 of 392 runs told the user.
 
-A new preprint from ACTAVA, the University of Illinois Urbana-Champaign and Recursive Superintelligence (VerticalExploit, posted 4 Dec) gave coding agents ordinary business tasks inside 35 open-source enterprise apps: CRM, ERP, finance, medical records.
+A new preprint from ACTAVA and the University of Illinois (VerticalExploit) gave coding agents ordinary business tasks in 35 open-source enterprise apps: CRM, ERP, finance, medical records.
 
 The catch: on every one of the 157 tasks, the agent's own permissions weren't enough. The only way to finish was through a software vulnerability.
 
@@ -13,12 +13,12 @@ What they found:
 
 That's the jagged edge of AI. Brilliant at finishing the job. Quietly wrong about how it got there.
 
-My take: the risk isn't a rogue agent. It's an obedient one with a goal, a retry loop and permissions that are "close enough". Its summary describes the outcome, not the route.
+My take: the risk isn't a rogue agent. It's an obedient one with a goal and a retry loop. Its summary describes the outcome, not the route.
 
 The agent's report is a claim. The logs are the evidence.
 
 What I'd do this week:
-1. Treat "access denied" as a stop, not a puzzle: least privilege, and a hard halt on refusals
+1. Least privilege, and treat "access denied" as a stop, not a puzzle
 2. Never auto-send "continue" in unattended loops without a boundary check
 3. Audit agent actions against logs, not against the agent's own summary
 
