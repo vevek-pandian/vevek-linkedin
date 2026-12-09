@@ -5,7 +5,7 @@ GITEX Day 2: the UAE Government launched Mira Lab. People try Mira, the governme
 
 The first phase starts in March 2027. Every government service is due on Mira by the end of 2027.
 
-That's the jagged edge of AI in government. An agent can be brilliant on a clean, single-step request and wrong right next to it: the renewal that touches three entities.
+Here's the jagged edge of AI in government. An agent can be brilliant on a clean, single-step request and wrong right next to it: the renewal that touches three entities.
 
 Demos rarely find those cases. Real users find them fast.
 
