@@ -43,7 +43,7 @@ Rewrite the LinkedIn post for X; don't paste it. X readers want it faster and sh
                                   <- everything above must fit in the first ~250 characters (before "Show more")
 <2–3 short lines: what happened, with the verified number>
 
-<The jagged-intelligence take: brilliant at X, stumbles at Y. One clear opinion.>
+<The Jagged Map take: brilliant at X, stumbles at Y. One clear opinion.>
 
 <3–4 ✅ lines: what leaders/engineers should do>
 
@@ -66,7 +66,7 @@ Rewrite the LinkedIn post for X; don't paste it. X readers want it faster and sh
 
 1. **Hook** (stands alone, ≤280 visible): the hook + one line of stakes. Image: slide 1.
 2. **What happened**: verified facts and the number.
-3. **Why it matters**: the jagged-intelligence angle.
+3. **Why it matters**: the Jagged Map angle (brilliant vs breaks).
 4. **The framework / levels**: one level or rule per line. Image: the framework slide.
 5. **How to apply it**: 2–3 practical steps.
 6. **Close**: key line, the question, "Follow @vevek_pandian for more from Jagged Map", and the 1–2 hashtags (hashtags only here).

@@ -110,7 +110,7 @@ EXTRA = """
 cards = {}
 # v2 examples (design v2, from 3 Dec 2026). Replace these entries with today's card(s).
 # Names starting with "example-" are written to toolkit/cards/examples/, everything else to images/.
-cards["example-v2-keyline"] = card("dark", "Jagged intelligence", """
+cards["example-v2-keyline"] = card("dark", "Jagged Map", """
 <div style="display:flex;flex-direction:column;gap:34px">
   <h1 style="font-size:104px;line-height:1.04">Smarter model.<br><span class="hl">Hides failures</span> twice as often.</h1>
   <p class="code" style="font-size:30px;line-height:1.5">// coding tasks where the model didn't mention a known blocker</p>

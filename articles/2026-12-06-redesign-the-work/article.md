@@ -41,7 +41,7 @@ So the food comes out of the oven faster and waits longer at the pass. Customers
 
 That is where a lot of companies are with AI right now. The oven is the model. The kitchen is everything else: who does which step, who checks what, what happens when something looks odd.
 
-This is jagged intelligence in a workplace. AI is brilliant at the task in front of it: reading a document, matching a payment, drafting a reply. It quietly breaks at the seams between tasks, where a person has to pick up the result, trust it and act on it.
+This is the jagged edge of AI at work. AI is brilliant at the task in front of it: reading a document, matching a payment, drafting a reply. It quietly breaks at the seams between tasks, where a person has to pick up the result, trust it and act on it.
 
 [IMAGE: photo-1.jpg]
 *The value is in who does what, not in which tool. Photo by Vitaly Gariev on Unsplash*

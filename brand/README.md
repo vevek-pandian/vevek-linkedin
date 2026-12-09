@@ -11,7 +11,7 @@ Rebranded from "Jagged Intelligence" on 5 December 2026. Everything you need to 
 | **Name** | Jagged Map |
 | **Domain** | JaggedMap.com (write it with capital J and M in visuals and bios) |
 | **Tagline** | Where AI is brilliant, where it breaks, and how to build for both. |
-| **The idea behind it** | *Jagged intelligence*: AI is superhuman at some tasks and quietly wrong at the one right next to it. Jagged Map is about mapping that edge. Keep using "jagged intelligence" when you explain the idea; use "Jagged Map" as the name. |
+| **The idea behind it** | *Jagged intelligence*: AI is superhuman at some tasks and quietly wrong at the one right next to it. Jagged Map is about mapping that edge. Since 9 Dec 2026 we never write "jagged intelligence" in anything published: say "the jagged edge of AI" for the idea and "Jagged Map" for the name. |
 | **Brand hashtag** | `#JaggedMap` (replaces `#JaggedIntelligence` from today) |
 | **Sign-off** | "Follow Vevek Pandian for more from Jagged Map" |
 | **Colours and fonts** | Unchanged: ink `#0D1117`, blue `#5AA9FF`, Space Grotesk, Inter, JetBrains Mono |
@@ -47,7 +47,7 @@ Profile → Edit intro → **Website**: `https://jaggedmap.com`, link text **Jag
 ```
 AI can beat researchers at their own work, then confidently get an easy question wrong.
 
-That uneven edge is called jagged intelligence. It's where AI projects quietly succeed or fail, and it's what I write about at Jagged Map.
+That uneven edge is where AI projects quietly succeed or fail. Mapping it is what I write about at Jagged Map.
 
 I'm an AI engineering leader in the UAE. Every day I break down one AI story that matters for tech leaders, engineers and students:
 ✅ Where AI is genuinely brilliant

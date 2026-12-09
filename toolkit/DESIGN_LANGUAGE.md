@@ -157,10 +157,10 @@ Top-right label reads "Jagged Map". Alternate dark/light across the week.
 ## 8. Video template (standard)
 
 - **Format:** 1080 × 1920 vertical, 30 fps, H.264 + AAC, 25–35 seconds. All text on screen (works muted).
-- **Framing:** always through Jagged Intelligence: where AI (or its rollout) is brilliant vs where it quietly stumbles.
+- **Framing:** always through the Jagged Map lens (never write "jagged intelligence"): where AI (or its rollout) is brilliant vs where it quietly stumbles.
 - **Persistent elements:** zigzag "jagged map" kicker top-left, small context tag top-right (e.g. "New study · Nov 2026"), thin blue progress bar under it, photo footer (104 px photo, name, "AI Engineering Leader · UAE") with the source on the right.
 - **6 scenes:**
-  1. Hook (dark): white line + blue punchline + one jagged-intelligence sentence
+  1. Hook (dark): white line + blue punchline + one jagged-edge sentence
   2. Big number (dark): counts up in blue, the comparison number in grey `#4A5563`
   3. Bar comparison (dark): blue bar vs grey bar, growing to the real values
   4. Supporting stat (dark): second comparison plus one "yet…" line

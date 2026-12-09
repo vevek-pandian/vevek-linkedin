@@ -11,7 +11,7 @@ Where outside studies disagree with our own Buffer data, **our data wins**, but 
 1. **A small seed test first.** A new post goes to a small slice of your network. What they do in roughly the first 60–90 minutes decides whether it is shown wider. (LinkedIn confirms it ranks on engagement; "golden hour" is the creators' name for this window.)
 2. **Dwell time is the quality signal.** How long people stop on the post matters more than likes. Posts nobody finishes stop early. Aim for 30+ seconds: a 900–1,300-character post or a swipeable carousel does this.
 3. **Comments beat likes, and threads beat comments.** Comments are the strongest public signal in every credible study; an author reply that turns a comment into a thread counts for more again. Saves and private shares (send) also rank above reactions.
-4. **Topic authority.** LinkedIn reads the full text and ranks you higher on topics you post about consistently. Staying on "Jagged Intelligence" (AI capability vs failure, engineering leadership) builds this. Off-topic posts reset it.
+4. **Topic authority.** LinkedIn reads the full text and ranks you higher on topics you post about consistently. Staying on the Jagged Map theme (AI capability vs failure, engineering leadership) builds this. Off-topic posts reset it.
 5. **What gets pushed down:** engagement bait ("comment YES", "agree?"), generic AI-sounding text, posts sent twice within a few hours, unrelated tags and hashtag stuffing. External links: studies disagree on how much (from ~19% to ~60% less reach), and putting the link in the first comment no longer helps. Our rule stays: no links in posts or first comments.
 6. **Hashtags barely matter now.** They are a light topic signal, not a reach driver; 10+ looks spammy. Keep 2 (our current experiment), never more than 3.
 7. **Monthly refresh, 6 Dec 2026:** SocialPilot's 2026 guide (updated Sep 2026) still puts document posts top at ~6.6% engagement, weighs saves well above likes, puts the deciding window at the first 30–60 minutes, and advises 2–5 posts a week for personal profiles. Fully AI-generated posts get ~2.8x less reach (van der Blom 2025). Nothing contradicts sections 1–3, but our own carousels are far below the benchmark (section 6). ([SocialPilot](https://www.socialpilot.co/?p=694640))
@@ -58,7 +58,7 @@ Where outside studies disagree with our own Buffer data, **our data wins**, but 
 | 5 | One save-worthy element (framework, checklist, steps, quotable number) | |
 | 6 | Every fact verified (primary source or two reputable outlets) | |
 | 7 | Closing question answerable in one line, no bait | |
-| 8 | On-brand: jagged intelligence angle, on topic | |
+| 8 | On-brand: Jagged Map angle (brilliant vs breaks), on topic, never the words "jagged intelligence" | |
 | 9 | Sounds human: no generic AI phrases, short sentences | |
 | 10 | Format rules met (length, 2 hashtags, no links, visual matches the hook) | |
 

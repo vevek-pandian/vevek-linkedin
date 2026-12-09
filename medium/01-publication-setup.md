@@ -51,7 +51,7 @@ Two rules to remember:
 
 > **Jagged Map** is about the shape of AI that nobody draws on the slide.
 >
-> Today's AI can beat researchers at their own work and still miss something a junior engineer would catch. Researchers call this *jagged intelligence*: brilliant here, quietly wrong right next to it. That edge is where projects succeed or fail, so we map it.
+> Today's AI can beat researchers at their own work and still miss something a junior engineer would catch. Brilliant here, quietly wrong right next to it: that's the jagged edge of AI. That edge is where projects succeed or fail, so we map it.
 >
 > Each week: one deep dive for engineering leaders, builders and students on where AI is brilliant, where it stumbles, and how to build teams and systems that work with both. Every number is sourced. No hype, no doom.
 >

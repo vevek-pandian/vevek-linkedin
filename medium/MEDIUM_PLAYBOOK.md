@@ -34,7 +34,7 @@ Strip every AI tell before publishing (see §6).
 
 ## 2. Topics that work for us
 
-Pick stories where **AI is brilliant at one thing and breaks on the next**, told through something people already heard about this month.
+Pick stories where **AI is brilliant at one thing and breaks on the next** (the Jagged Map lens; never write "jagged intelligence" in a story), told through something people already heard about this month.
 
 Good shapes:
 - **"I tried it" experiments:** Vevek (or his team) tried an AI tool on real work. What happened, the surprise, what he changed. (Example from the study: "I Hired a Team of AI Agents. I Became Their Worst Manager.")

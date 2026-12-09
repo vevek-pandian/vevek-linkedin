@@ -25,7 +25,7 @@ Build article.html with Python `markdown` (see the 2026-12-agent-rules folder fo
 - **Title:** under 70 characters (LinkedIn truncates near 100), containing the main keyword, written with the HOOKS.md rules: specific, tension, no question.
 - **Opening:** hook the reader in the first 40–60 words with a concrete scene or number, then give a **one-sentence plain definition** of the topic (AI search engines lift these).
 - **Structure:** an H2 every 200–300 words, paragraphs of 2–4 sentences, bold key lines, one framework the reader can save, and a practical plan (e.g. "30-day plan").
-- **Jagged Intelligence angle:** where AI is brilliant vs where it stumbles, plus one clear expert opinion. Never invent personal anecdotes, meetings, or "teams I've worked with".
+- **Jagged Map angle** (never write "jagged intelligence"; say "the jagged edge of AI"): where AI is brilliant vs where it stumbles, plus one clear expert opinion. Never invent personal anecdotes, meetings, or "teams I've worked with".
 - **UAE angle** where genuine.
 - **Links are fine inside articles** (no feed penalty there): cite primary sources in a Sources list at the end.
 - **SEO:** set the SEO title and description in LinkedIn's publishing settings. Google usually indexes articles within 1–2 days.
