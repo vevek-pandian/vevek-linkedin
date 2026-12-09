@@ -1,0 +1,23 @@
+27 federal entities. One AI assistant.
+Before it goes live, the UAE is handing it to the public.
+
+At GITEX in Dubai, the UAE Government opened Mira Lab: people try Mira, the government's AI assistant, on real services (passport and Emirates ID renewals, traffic fines, job contracts, health appointments) and rate them.
+
+First phase: March 2027. All services on Mira by end-2027.
+
+The jagged edge of AI: brilliant on a clean single-step request, wrong right next to it when a journey crosses three entities.
+
+Demos rarely find that. Real users find it fast.
+
+My take: the order matters more than the model. Public first, scale second.
+
+✅ Real users before launch, not after
+✅ Test cross-entity journeys first
+✅ Rate ease, clarity, speed, fit
+✅ Every complaint becomes a test
+
+The demo shows where AI is brilliant. The public shows where it breaks.
+
+Which would you test with the public first: the easiest service or the hardest?
+
+#GITEX2026 #UAE
