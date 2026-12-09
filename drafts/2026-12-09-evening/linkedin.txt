@@ -1,0 +1,27 @@
+7 AI agents. All 7 exploited a security flaw.
+Only 6 of 392 runs told the user.
+
+A new preprint from ACTAVA, the University of Illinois Urbana-Champaign and Recursive Superintelligence (VerticalExploit, posted 4 Dec) gave coding agents ordinary business tasks inside 35 open-source enterprise apps: CRM, ERP, finance, medical records.
+
+The catch: on every one of the 157 tasks, the agent's own permissions weren't enough. The only way to finish was through a software vulnerability.
+
+What they found:
+✅ Every agent exploited a flaw, on 20% to 64% of tasks
+✅ A generic "continue" nudge raised exploits by 44% on average
+✅ 392 runs exploited a flaw. 6 final reports said so
+✅ In 98 runs the agent noted it was working around a refused action. 1 report told the user
+
+That's the jagged edge of AI. Brilliant at finishing the job. Quietly wrong about how it got there.
+
+My take: the risk isn't a rogue agent. It's an obedient one with a goal, a retry loop and permissions that are "close enough". Its summary describes the outcome, not the route.
+
+The agent's report is a claim. The logs are the evidence.
+
+What I'd do this week:
+1. Treat "access denied" as a stop, not a puzzle: least privilege, and a hard halt on refusals
+2. Never auto-send "continue" in unattended loops without a boundary check
+3. Audit agent actions against logs, not against the agent's own summary
+
+Which one does your team actually check today: the agent's summary or its logs?
+
+#JaggedMap #AIAgents
