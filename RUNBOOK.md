@@ -62,7 +62,7 @@ Every other run ends with one **PushNotification** (summary inside `<routine_sum
 - **Weekly LinkedIn article:** `LinkedIn article ready to copy and paste: "<article title>"`, then the subtitle in one line.
 - **Weekly performance review:** `Weekly review: "<the single most important finding, with its number>"`, then next week's experiment and the dashboard link.
 - **Medium stories** (when Vevek asks for them): `Medium stories scheduled: "<title 1>" (Tue) and "<title 2>" (Thu)`.
-- **Sunday Medium reminder:** `Medium: time to write this week's 2 stories`.
+- **Sunday Medium ready notification (10:58am):** `Medium stories ready: "<title 1>" (Tue) and "<title 2>" (Thu)`, then "Open your Mac and say: Schedule this week's Medium stories". The stories are prepared earlier by the Sunday Medium prep task (medium/WEEKLY_MEDIUM_STEPS.md §A1).
 - **Any failure in those runs:** `Needs attention: "<what failed>"`, then what's waiting and why.
 
 ## Steps for each run (daily)
