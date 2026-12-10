@@ -1,0 +1,29 @@
+UAE target: 50% of government services on AI agents.
+Its new law says the agent can prepare. A human still decides.
+
+GITEX Day 3. The Government of Dubai alone brought 50+ entities to show AI services. The rule that matters most wasn't on a stand.
+
+On 8 December the UAE issued a Federal Decree-Law on AI use by federal entities. Read these twice:
+
+✅ AI can analyse and recommend. It cannot exercise discretionary powers.
+✅ AI that only drafts or suggests, and can't act, is out of scope. The law targets systems that act.
+✅ Risk is assessed before use and during use, not once at launch.
+✅ Human review scales with risk and autonomy.
+✅ If AI materially shaped a decision with legal effect on a person, they must be told.
+
+That's the jagged edge of AI, written into law. Brilliant at the prep work. Not trusted with the judgment call.
+
+My take: disclosure is the hard engineering part. You can't disclose what your system never logged.
+
+Building for government?
+1. Log the AI's role on every decision.
+2. Set review by autonomy, not benchmarks.
+3. Re-check risk after every change.
+
+The agent drafts the answer. The person who signs owns it.
+
+Harder for your team: the audit trail or the human review?
+
+Follow Vevek Pandian for more from Jagged Map
+
+#JaggedMap #GITEX2026 #UAE

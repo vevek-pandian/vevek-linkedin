@@ -1,0 +1,23 @@
+UAE target: 50% of government services on AI agents.
+This week it wrote the rule: the agent prepares, a human decides.
+
+The UAE's new Federal Decree-Law on AI in federal entities (8 Dec), in plain words:
+
+AI can analyse and recommend. It can't exercise discretionary powers.
+Risk is classified before use and during use.
+Human review scales with risk and autonomy.
+If AI materially shaped a decision with legal effect on you, you must be told.
+
+That's the jagged edge of AI, now in law: brilliant at the prep, not trusted with the call.
+
+My take: disclosure is the hard engineering part. You can't disclose what your system never logged.
+
+✅ Log the AI's role on every decision
+✅ Tie review level to autonomy, not benchmarks
+✅ Re-check risk after every change, not just at launch
+
+The agent drafts. The person who signs owns it.
+
+Harder for your team: the audit trail or the human review?
+
+#GITEX2026 #UAE
