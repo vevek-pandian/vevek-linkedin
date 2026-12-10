@@ -112,7 +112,16 @@ MSTRIP = f'''<div class="dark" style="width:3000px;height:375px;position:relativ
 <div style="position:absolute;right:260px;top:50%;transform:translateY(-50%);opacity:.6">{mark(360, stroke=1.8)}</div>
 <span style="position:absolute;right:270px;bottom:34px;font-family:JB;font-weight:600;font-size:30px;color:#5AA9FF;opacity:.9">JaggedMap.com</span></div>'''
 
+# YouTube channel banner: 2560x1440, everything inside the 1546x423 centre safe area (visible on phones).
+YT = f'''<div class="dark" style="width:2560px;height:1440px;display:flex;align-items:center;justify-content:center;font-family:IN">
+<div style="width:1546px;height:423px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:26px;text-align:center">
+<div style="display:flex;align-items:center;gap:26px">{mark(110)}{WORD(104)}</div>
+<p style="font-size:38px;color:#C9CED6;margin:0;line-height:1.3">Where AI is brilliant, where it breaks, and how to build for both.</p>
+<div style="display:flex;gap:14px;justify-content:center">{chips(22)}</div>
+<span style="font-family:JB;font-weight:600;font-size:28px;color:{BLUE}">New Shorts daily · JaggedMap.com</span></div></div>'''
+
 JOBS = [
+    ("youtube-banner-2560x1440", YT, 2560, 1440, 1, False),
     ("medium-header-strip-3000x375", MSTRIP, 3000, 375, 1, False),
     ("medium-header-bg-2000x1000", MHEADBG, 2000, 1000, 1, False),
     ("linkedin-profile-banner-1584x396", LI, 1584, 396, 1, False),
