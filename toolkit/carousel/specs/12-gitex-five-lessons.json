@@ -1,0 +1,130 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "gitex 2026 · the wrap",
+   "title": "5 GITEX lessons. Every AI agent needs ==an ID and a boss.==",
+   "sub": "What engineering leaders should take home<br>// 5 days · 6,000+ exhibitors",
+   "photo": "https://images.unsplash.com/photo-1789386932786-c778ad0674c6?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000&fit=max",
+   "photo_pos": "40% 30%"
+  },
+  {
+   "type": "context",
+   "kicker": "what changed this week",
+   "title": "GITEX closes today. ==The question changed.==",
+   "paras": [
+    "**5 days, 6,000+ exhibitors.** AI agents were everywhere: government services, courts, hospital claims.",
+    "Early in the week the question was **what can the agent do?**",
+    "By Day 4 it was **who answers for it when it's wrong?**"
+   ],
+   "source": "GITEX, WAM, Gulf News"
+  },
+  {
+   "type": "number",
+   "kicker": "the number that stuck",
+   "big": "8",
+   "caption": "AI systems shown by the UAE Ministry of Justice. Judges keep ==the final say.==",
+   "tiles": [
+    [
+     "380 hrs",
+     "saved in 3 months on claims at Emirates Insurance, per Snowflake"
+    ],
+    [
+     "88%",
+     "of UAE executives say switching AI vendor would be hard"
+    ]
+   ],
+   "source": "UAE Ministry of Justice; Gulf News; IBM IBV"
+  },
+  {
+   "type": "ticks",
+   "kicker": "lessons 1 to 4",
+   "title": "4 lessons from ==the week==",
+   "items": [
+    [
+     "1. Judge the exit, not the demo",
+     "88% of UAE executives say switching their AI would be hard."
+    ],
+    [
+     "2. Let the public break it first",
+     "UAE Mira Lab: people test the government assistant before rollout."
+    ],
+    [
+     "3. AI prepares, a human signs",
+     "The UAE inheritance system builds the file. A specialist approves it."
+    ],
+    [
+     "4. Measure value, not usage",
+     "Usage tracks \"curiosity\" more than value, Snowflake warned."
+    ]
+   ],
+   "source": "IBM IBV; WAM; Gulf News, Dec 2026"
+  },
+  {
+   "type": "flow",
+   "kicker": "lesson 5 · where it's won",
+   "title": "5/ Every agent needs ==an ID and a boss.==",
+   "note": "a demo shows what it can do. a boss decides what it may do.",
+   "nodes": [
+    [
+     "robot",
+     "Identity",
+     "its own ID, never a shared login"
+    ],
+    [
+     "lock",
+     "Permissions",
+     "only what the task needs"
+    ],
+    [
+     "user",
+     "A boss",
+     "one named human answers for it",
+     true
+    ]
+   ],
+   "tip": "Before go-live, write down the human who answers for each agent.",
+   "source": "Snowflake, Soika Labs, Rapid7 at GITEX"
+  },
+  {
+   "type": "grid",
+   "kicker": "the framework",
+   "title": "The agent ==ID card==",
+   "sub": "4 fields every AI agent should have before it goes live.",
+   "tiles": [
+    [
+     "FIELD 1 · NAME",
+     "Identity",
+     "Its own credentials. Never a shared account."
+    ],
+    [
+     "FIELD 2 · SCOPE",
+     "Permissions",
+     "Least access. Short-lived. Easy to revoke."
+    ],
+    [
+     "FIELD 3 · TRAIL",
+     "Action log",
+     "Every action recorded and reviewable."
+    ],
+    [
+     "FIELD 4 · WHERE IT'S WON",
+     "A boss",
+     "One named human who answers for it."
+    ]
+   ],
+   "hi": 3,
+   "footer": "save this before your next agent goes live"
+  },
+  {
+   "type": "keyline",
+   "kicker": "the key line",
+   "text": "The demo shows what an agent ==can== do. Its boss decides what it may do."
+  },
+  {
+   "type": "close",
+   "question": "Which field is missing on your agents ==today?==",
+   "sub": "identity, scope, trail or boss?"
+  }
+ ]
+}

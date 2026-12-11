@@ -1,0 +1,23 @@
+GITEX 2026: 5 days, 6,000+ exhibitors.
+The lesson that matters most: every AI agent needs an ID and a boss.
+
+GITEX closes today. AI agents were on almost every stand: government services, courts, hospital claims. The demos showed what agents can do. The smarter conversations were about who answers for them.
+
+The UAE Ministry of Justice showed 8 AI systems, including one that builds an inheritance file as soon as a death is registered. A specialist still approves it. The Minister's words: "to assist judges, not replace them."
+
+5 lessons I'd take home:
+✅ Judge the exit, not the demo. 88% of UAE executives say switching their AI would be hard (IBM).
+✅ Let the public break it first, as UAE Mira Lab does before rollout.
+✅ AI prepares, a human signs.
+✅ Measure value, not usage. Usage tracks "curiosity", Snowflake warned.
+✅ Give every agent an ID and a boss. Snowflake, Soika Labs and Rapid7 all said: treat agents like staff.
+
+My take: the next AI incident in your company won't start with a bad model. It will start with an agent nobody owns.
+
+Before your next agent goes live, fill in 4 fields: identity, scope, trail, boss. Slide 6 has the card.
+
+The demo shows what an agent can do. Its boss decides what it may do.
+
+Which field is missing on your agents today: identity, scope, trail or boss?
+
+#JaggedMap #GITEX2026 #UAE

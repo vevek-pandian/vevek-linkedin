@@ -1,0 +1,21 @@
+GITEX 2026 closes today. 6,000+ exhibitors.
+The lesson that stuck: every AI agent needs an ID and a boss.
+
+The UAE Ministry of Justice showed 8 AI systems. One builds an inheritance file as soon as a death is registered. A specialist still approves it.
+
+Brilliant at assembling the work. The accountability stays with a person.
+
+5 lessons for teams in the UAE:
+✅ Judge the exit, not the demo (88% of UAE executives say switching their AI would be hard)
+✅ Let the public break it first, like UAE Mira Lab
+✅ AI prepares, a human signs
+✅ Measure value, not usage
+✅ Give every agent an ID, a scope, a log and a named boss
+
+My take: the next AI incident won't start with a bad model. It will start with an agent nobody owns.
+
+The demo shows what an agent can do. Its boss decides what it may do.
+
+Which is missing on your agents: ID, scope, log or boss?
+
+#GITEX2026 #UAE
